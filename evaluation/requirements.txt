@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers>=4.37
+peft
+huggingface_hub
+numpy
+pandas
+opencv-python
+pillow
+librosa
+soundfile
+tqdm
+tabulate

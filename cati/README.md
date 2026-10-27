@@ -15,15 +15,6 @@ Reference implementation of the data pipeline: one script, three stages.
     <out-root>/<aid>/ref.wav                  manipulated reference stem
     <out-root>/<aid>/audio.wav                the mixture the model consumes
 
-## Selection files
-
-These decide which samples are intervened on; the script applies no filtering
-of its own. Required columns are `vid`, `fid`, `subcategory`. `split` is carried
-through to the output.
-
-On the sampling path the reference category is another category appearing in the
-same video, so the pair is within-scene.
-
 ## Run
 
     python cati.py separate --media-root ./media --videos data/videos.csv
