@@ -1,5 +1,7 @@
 # MISA
 
+Our training pipeline was adopted from Sa2VA.
+
 ## Prerequisite
 - Installation via `pip install -r requirements.txt`
 - Search `TODO` for config and model files to change dataset path, model path, etc.
