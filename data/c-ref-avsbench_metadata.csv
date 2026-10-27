@@ -1,0 +1,919 @@
+vid,uid,split,fid,exp,subcategory,category,mod_split,audio_subset
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_piano_1,test_s,1,The object that keeps making sound at all times.,piano,music,Audio-Centric,NA
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_piano_2,test_s,1,The sounding object on the right of the woman.,piano,music,AV-Grounded,NA
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_woman_1,test_s,0,The object making a sound by singing a song.,woman,human,Audio-Centric,NA
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_woman_2,test_s,0,The sounding object on the left of the piano.,woman,human,AV-Grounded,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_1,test_s,0,The sounding object.,handpan,music,Audio-Centric,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_2,test_s,0,The object that keeps making sound at all times.,handpan,music,Audio-Centric,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_3,test_s,0,The object making a sound by being slapped.,handpan,music,Audio-Centric,NA
+-FfYTvz5tFE_96000_106000,-FfYTvz5tFE_96000_106000_girl_1,test_s,0,The object making the longest sound duration.,girl,human,Audio-Centric,Temporal
+-FfYTvz5tFE_96000_106000,-FfYTvz5tFE_96000_106000_girl_2,test_s,0,The object making a sound by speaking and playing the ukulele.,girl,human,AV-Grounded,NA
+-FfYTvz5tFE_96000_106000,-FfYTvz5tFE_96000_106000_girl_3,test_s,0,The object wearing glasses.,girl,human,Visual-Centric,NA
+-FfYTvz5tFE_96000_106000,-FfYTvz5tFE_96000_106000_ukulele_1,test_s,1,The object making the shortest sound duration.,ukulele,music,Audio-Centric,Temporal
+-FfYTvz5tFE_96000_106000,-FfYTvz5tFE_96000_106000_ukulele_2,test_s,1,The object making a sound by being played by the girl.,ukulele,music,AV-Grounded,NA
+-FfYTvz5tFE_96000_106000,-FfYTvz5tFE_96000_106000_ukulele_3,test_s,1,The object held by the girl.,ukulele,music,Visual-Centric,NA
+0LrcdibGaLI_20000_30000,0LrcdibGaLI_20000_30000_keyboard_1,test_s,0,The sounding object under the finger.,keyboard,machine,AV-Grounded,NA
+0LrcdibGaLI_20000_30000,0LrcdibGaLI_20000_30000_keyboard_2,test_s,0,The sounding object.,keyboard,machine,Audio-Centric,NA
+0LrcdibGaLI_20000_30000,0LrcdibGaLI_20000_30000_keyboard_3,test_s,0,The object that keeps making sound at all times.,keyboard,machine,Audio-Centric,NA
+2GSMIkobu5A_50000_60000,2GSMIkobu5A_50000_60000_harp_1,test_s,0,The object making a sound by being played by the woman.,harp,music,AV-Grounded,NA
+2GSMIkobu5A_50000_60000,2GSMIkobu5A_50000_60000_harp_2,test_s,0,The sounding object on the left of the marimba.,harp,music,AV-Grounded,NA
+2GSMIkobu5A_50000_60000,2GSMIkobu5A_50000_60000_harp_3,test_s,0,The sounding object on the left of the piano.,harp,music,AV-Grounded,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_boy_1,test_s,0,The object making the loudest sound.,boy,human,Audio-Centric,Volume
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_boy_2,test_s,0,The object making a sound by singing and playing the ukulele.,boy,human,AV-Grounded,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_boy_3,test_s,0,The object wearing a vest.,boy,human,Visual-Centric,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_ukulele_1,test_s,1,The object making a sound by being played by the boy.,ukulele,music,AV-Grounded,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_ukulele_2,test_s,1,the object making the lowest sound.,ukulele,music,Audio-Centric,Volume
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_ukulele_3,test_s,1,The object held by the boy.,ukulele,music,Visual-Centric,NA
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_1,test_s,1,The sounding object.,clock,machine,Audio-Centric,NA
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_2,test_s,1,The object that keeps making sound at all times.,clock,machine,Audio-Centric,NA
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_3,test_s,1,The object making a sound by chiming.,clock,machine,Audio-Centric,NA
+3P8y-mw3-RU_45000_55000,3P8y-mw3-RU_45000_55000_boy_1,test_s,0,The object making a sound by singing and playing ukulele.,boy,human,AV-Grounded,NA
+3P8y-mw3-RU_45000_55000,3P8y-mw3-RU_45000_55000_boy_2,test_s,0,The object holding a ukulele.,boy,human,Visual-Centric,NA
+3P8y-mw3-RU_45000_55000,3P8y-mw3-RU_45000_55000_boy_3,test_s,0,The sounding object behind the ukulele.,boy,human,AV-Grounded,NA
+3v7QC6Bl_7E_2000_12000,3v7QC6Bl_7E_2000_12000_marimba_1,test_s,0,The sounding object.,marimba,music,Audio-Centric,NA
+3v7QC6Bl_7E_2000_12000,3v7QC6Bl_7E_2000_12000_marimba_2,test_s,0,The object making a sound by being played by the man.,marimba,music,AV-Grounded,NA
+3v7QC6Bl_7E_2000_12000,3v7QC6Bl_7E_2000_12000_marimba_3,test_s,0,The object that keeps making sound at all times.,marimba,music,Audio-Centric,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_guzheng_1,test_s,1,The object making a sound by being played by the woman on the right.,guzheng,music,AV-Grounded,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_guzheng_2,test_s,1,The object making a sound by being played by the woman standing.,guzheng,music,AV-Grounded,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_guzheng_3,test_s,1,The sounding object on the right of the pipa.,guzheng,music,AV-Grounded,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_pipa_1,test_s,0,The object making a sound by being played by a sitting woman.,pipa,music,AV-Grounded,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_pipa_2,test_s,0,The object making a sound by being played by the woman in black.,pipa,music,AV-Grounded,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_pipa_3,test_s,0,The sounding object on the left of the guzheng.,pipa,music,AV-Grounded,NA
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_handpan_1,test_s,0,The object making a sound by being played by the man on the right.,handpan,music,AV-Grounded,NA
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_handpan_2,test_s,4,The object making the fastest rhythm.,handpan,music,Audio-Centric,Rhythm
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_handpan_3,test_s,0,The object making a sound by being played by the man seated.,handpan,music,AV-Grounded,NA
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_violin_1,test_s,9,The object making a sound by being played by the man on the left.,violin,music,AV-Grounded,NA
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_violin_2,test_s,9,The object rhythm is slower over the time.,violin,music,Audio-Centric,Rhythm
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_violin_3,test_s,9,The object making a sound by being played by the man standing.,violin,music,AV-Grounded,NA
+4tASCYb3ySA_1000_11000,4tASCYb3ySA_1000_11000_keyboard_1,test_s,0,The object that keeps making sound at all times.,keyboard,machine,Audio-Centric,NA
+4tASCYb3ySA_1000_11000,4tASCYb3ySA_1000_11000_keyboard_2,test_s,0,The object making a sound by being tapped on by the people.,keyboard,machine,AV-Grounded,NA
+4tASCYb3ySA_1000_11000,4tASCYb3ySA_1000_11000_keyboard_3,test_s,0,The sounding object.,keyboard,machine,Audio-Centric,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_guzheng_1,test_s,2,The object making a sound by being played by the woman on the right.,guzheng,music,AV-Grounded,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_guzheng_2,test_s,2,The sounding object on the right of the pipa.,guzheng,music,AV-Grounded,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_guzheng_3,test_s,2,The sounding object near the woman on the right.,guzheng,music,AV-Grounded,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_pipa_1,test_s,0,The object making a sound by being played by the woman on the left.,pipa,music,AV-Grounded,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_pipa_2,test_s,0,The object being held by the person on the left.,pipa,music,Visual-Centric,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_pipa_3,test_s,0,The sounding object near the woman on the left.,pipa,music,AV-Grounded,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_guzheng_1,test_s,1,The object making a sound by being played by the woman on the right.,guzheng,music,AV-Grounded,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_guzheng_2,test_s,1,The sounding object on the right of the pipa.,guzheng,music,AV-Grounded,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_guzheng_3,test_s,1,The sounding object near the woman on the right.,guzheng,music,AV-Grounded,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_pipa_1,test_s,0,The object making a sound by being played by the woman on the left.,pipa,music,AV-Grounded,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_pipa_2,test_s,0,The sounding object on the left of the guzheng.,pipa,music,AV-Grounded,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_pipa_3,test_s,0,The sounding object near the woman on the left.,pipa,music,AV-Grounded,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_couch_1,test_s,1,The object with two men on it.,couch,static,Visual-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_couch_2,test_s,1,The object with two person on it.,couch,static,Visual-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_1,test_s,0,The object making the loudest sound.,hair-dryer,machine,Audio-Centric,Volume
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_2,test_s,0,The object that keeps making sound at all times.,hair-dryer,machine,Audio-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_3,test_s,0,The sounding object.,hair-dryer,machine,Audio-Centric,NA
+6aeLYISKUw8_50000_60000,6aeLYISKUw8_50000_60000_vacuum-cleaner_1,test_s,0,The sounding object.,vacuum-cleaner,machine,Audio-Centric,NA
+6aeLYISKUw8_50000_60000,6aeLYISKUw8_50000_60000_vacuum-cleaner_2,test_s,0,The object that keeps making sound at all times.,vacuum-cleaner,machine,Audio-Centric,NA
+6aeLYISKUw8_50000_60000,6aeLYISKUw8_50000_60000_vacuum-cleaner_3,test_s,0,The vacuum-cleaner appearing through the entire video.,vacuum-cleaner,machine,Visual-Centric,NA
+6oHMyrDEtmM_90000_100000,6oHMyrDEtmM_90000_100000_handpan_1,test_s,3,The object being held by a woman.,handpan,music,Visual-Centric,NA
+6oHMyrDEtmM_90000_100000,6oHMyrDEtmM_90000_100000_handpan_2,test_s,3,The sounding object near the woman.,handpan,music,AV-Grounded,NA
+6oHMyrDEtmM_90000_100000,6oHMyrDEtmM_90000_100000_handpan_3,test_s,2,The object rhythm is faster over the time.,handpan,music,Audio-Centric,Rhythm
+6tTLxIKVtfE_26000_36000,6tTLxIKVtfE_26000_36000_flute_1,test_s,2,The object making a sound by being played by the man on the right.,flute,music,AV-Grounded,NA
+6tTLxIKVtfE_26000_36000,6tTLxIKVtfE_26000_36000_flute_2,test_s,2,The sounding object in front of the man on the right.,flute,music,AV-Grounded,NA
+6tTLxIKVtfE_26000_36000,6tTLxIKVtfE_26000_36000_flute_3,test_s,2,The object that keeps making sound at all times.,flute,music,Audio-Centric,NA
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_1,test_s,0,The object that keeps making sound at all times.,vacuum-cleaner,machine,Audio-Centric,NA
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_2,test_s,0,The object making the loudest sound.,vacuum-cleaner,machine,Audio-Centric,Volume
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_3,test_s,0,The first object to make a sound.,vacuum-cleaner,machine,Audio-Centric,Temporal
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_boy_1,test_s,0,The object that making a sound before the woman.,boy,human,AV-Grounded,NA
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_boy_2,test_s,0,The object making a sound by talking to the woman.,boy,human,AV-Grounded,NA
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_boy_3,test_s,0,The first object to make a sound.,boy,human,Audio-Centric,Temporal
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_couch_1,test_s,2,The couch staying still.,couch,static,Visual-Centric,NA
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_couch_2,test_s,3,The brown couch.,couch,static,Visual-Centric,NA
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_couch_3,test_s,3,The farbic couch.,couch,static,Visual-Centric,NA
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_woman_1,test_s,1,The sounding object on the right of the boy.,woman,human,AV-Grounded,NA
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_boy_1,test_s,0,The object making a sound by playing ukulele and singing.,boy,human,AV-Grounded,NA
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_boy_2,test_s,0,The object that making a sound after the ukulele.,boy,human,AV-Grounded,NA
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_boy_3,test_s,0,the object making the shortest sound duration.,boy,human,Audio-Centric,Temporal
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_ukulele_1,test_s,1,The first sounding object held by a boy.,ukulele,music,AV-Grounded,NA
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_ukulele_2,test_s,1,The first object to make a sound.,ukulele,music,Audio-Centric,Temporal
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_boy_1,test_s,0,The object making a sound by singing a song.,boy,human,Audio-Centric,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_boy_2,test_s,0,The object making a sound by singing and playing the ukulele.,boy,human,AV-Grounded,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_boy_3,test_s,0,The sounding object behind the ukulele.,boy,human,AV-Grounded,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_ukulele_1,test_s,1,The first object to make a sound.,ukulele,music,Audio-Centric,Temporal
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_ukulele_2,test_s,1,The object making a sound by being played by the boy.,ukulele,music,AV-Grounded,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_ukulele_3,test_s,1,The sounding object in front of the boy.,ukulele,music,AV-Grounded,NA
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_couch_1,test_s,0,the couch.,couch,static,Visual-Centric,NA
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_couch_2,test_s,0,The couch sit by a woman.,couch,static,Visual-Centric,NA
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_couch_3,test_s,0,The object being sat on by the woman.,couch,static,Visual-Centric,NA
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_hair-dryer_1,test_s,1,The first object to make a sound.,hair-dryer,machine,Audio-Centric,Temporal
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_hair-dryer_2,test_s,1,The sounding object.,hair-dryer,machine,Audio-Centric,NA
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_hair-dryer_3,test_s,1,The object that keeps making sound at all times.,hair-dryer,machine,Audio-Centric,NA
+8cmMa2PUnvQ_30000_40000,8cmMa2PUnvQ_30000_40000_chair_1,test_s,1,The chair being sat on by a woman.,chair,static,Visual-Centric,NA
+8cmMa2PUnvQ_30000_40000,8cmMa2PUnvQ_30000_40000_chair_2,test_s,1,The object under the woman.,chair,static,Visual-Centric,NA
+8cmMa2PUnvQ_30000_40000,8cmMa2PUnvQ_30000_40000_harp_1,test_s,0,The sounding object.,harp,music,Audio-Centric,NA
+8cmMa2PUnvQ_30000_40000,8cmMa2PUnvQ_30000_40000_harp_2,test_s,0,The sounding object on the left of the woman.,harp,music,AV-Grounded,NA
+8cmMa2PUnvQ_30000_40000,8cmMa2PUnvQ_30000_40000_harp_3,test_s,0,The object making a sound by being played by the woman.,harp,music,AV-Grounded,NA
+948s7w-mFs8_457000_467000,948s7w-mFs8_457000_467000_razor_1,test_s,0,The first object to make a sound.,razor,machine,Audio-Centric,Temporal
+948s7w-mFs8_457000_467000,948s7w-mFs8_457000_467000_razor_2,test_s,0,The sounding object.,razor,machine,Audio-Centric,NA
+948s7w-mFs8_457000_467000,948s7w-mFs8_457000_467000_razor_3,test_s,0,The object making the loudest sound.,razor,machine,Audio-Centric,Volume
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_girl_1,test_s,0,The object making the loudest sound.,girl,human,Audio-Centric,Volume
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_girl_2,test_s,0,The object making a sound by singing and playing the ukulele.,girl,human,AV-Grounded,NA
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_girl_3,test_s,0,The object holding a ukulele.,girl,human,Visual-Centric,NA
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_ukulele_1,test_s,1,The object making a sound by being played by a girl.,ukulele,music,AV-Grounded,NA
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_ukulele_2,test_s,1,The object held by the girl.,ukulele,music,Visual-Centric,NA
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_ukulele_3,test_s,1,The sounding object in front of the girl.,ukulele,music,AV-Grounded,NA
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_guzheng_1,test_s,3,The object making a sound by the woman sitting on the right.,guzheng,music,AV-Grounded,NA
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_guzheng_2,test_s,3,The sounding object on the right of the pipa.,guzheng,music,AV-Grounded,NA
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_guzheng_3,test_s,3,The object making the lowest sound.,guzheng,music,Audio-Centric,Volume
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_pipa_1,test_s,0,The sounding object on the left of the guzheng.,pipa,music,AV-Grounded,NA
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_pipa_2,test_s,0,The first object to make a sound.,pipa,music,Audio-Centric,Temporal
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_pipa_3,test_s,0,The object making the loudest sound.,pipa,music,Audio-Centric,Volume
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_guzheng_1,test_s,2,The object making a sound by being played by the woman on the right.,guzheng,music,AV-Grounded,NA
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_guzheng_2,test_s,2,The sounding object on the right of the pipa.,guzheng,music,AV-Grounded,NA
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_guzheng_3,test_s,2,The object making a sound by being played by the person on the right.,guzheng,music,AV-Grounded,NA
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_pipa_1,test_s,0,The object making a sound by being played by the woman on the left.,pipa,music,AV-Grounded,NA
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_pipa_2,test_s,0,The sounding object on the left of the guzheng.,pipa,music,AV-Grounded,NA
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_pipa_3,test_s,0,The object being held by the person on the left.,pipa,music,Visual-Centric,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_chair_1,test_s,9,The chair being sat on by the woman.,chair,static,Visual-Centric,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_chair_2,test_s,9,The chair seated by the woman playing the harp.,chair,static,Visual-Centric,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_chair_3,test_s,9,the chair being sat on by a woman.,chair,static,Visual-Centric,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_harp_1,test_s,1,The object making a sound by being played by the woman.,harp,music,AV-Grounded,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_harp_2,test_s,1,The sounding object on the left of the woman wearing the glasses.,harp,music,AV-Grounded,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_harp_3,test_s,3,The object that keeps making sound at all times.,harp,music,Audio-Centric,NA
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_clarinet_1,test_s,0,The object making the loudest sound.,clarinet,music,Audio-Centric,Volume
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_clarinet_2,test_s,0,The object making faster rhythm than the piano.,clarinet,music,AV-Grounded,NA
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_clarinet_3,test_s,0,The object making a sound by being played by a standing man.,clarinet,music,AV-Grounded,NA
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_piano_1,test_s,4,The object making the lowest sound.,piano,music,Audio-Centric,Volume
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_piano_2,test_s,4,The object making slower rhythm than the clarinet.,piano,music,AV-Grounded,NA
+CPiOGMl59L4_30000_40000,CPiOGMl59L4_30000_40000_guitar_1,test_s,0,The object making a sound by being played by the man.,guitar,music,AV-Grounded,NA
+CPiOGMl59L4_30000_40000,CPiOGMl59L4_30000_40000_guitar_2,test_s,0,The sounding object in front of the man.,guitar,music,AV-Grounded,NA
+CPiOGMl59L4_30000_40000,CPiOGMl59L4_30000_40000_guitar_3,test_s,0,The sounding object near the man.,guitar,music,AV-Grounded,NA
+CPiOGMl59L4_30000_40000,CPiOGMl59L4_30000_40000_man_1,test_s,1,The object making a sound by singing and playing.,man,human,AV-Grounded,NA
+CPiOGMl59L4_30000_40000,CPiOGMl59L4_30000_40000_man_2,test_s,1,The sounding object behind the guitar.,man,human,AV-Grounded,NA
+CPiOGMl59L4_30000_40000,CPiOGMl59L4_30000_40000_man_3,test_s,1,The sounding object held the guitar.,man,human,AV-Grounded,NA
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_clarinet_1,test_s,0,The clarinet being played by a man.,clarinet,music,Visual-Centric,NA
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_clarinet_2,test_s,0,The sounding object in front of the sounding piano.,clarinet,music,AV-Grounded,NA
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_clarinet_3,test_s,0,The object volume is louder over the time.,clarinet,music,Audio-Centric,Volume
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_piano_1,test_s,4,The object making lower sound than the clarinet.,piano,music,AV-Grounded,NA
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_piano_2,test_s,4,The object making a sound by being played by the woman.,piano,music,AV-Grounded,NA
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_piano_3,test_s,4,The sounding object behind the man.,piano,music,AV-Grounded,NA
+CpCubAYD3ic_225000_235000,CpCubAYD3ic_225000_235000_man_1,test_s,0,The object making a sound by speaking and using the razor.,man,human,AV-Grounded,NA
+CpCubAYD3ic_225000_235000,CpCubAYD3ic_225000_235000_razor_1,test_s,1,The object that making a sound after the man.,razor,machine,AV-Grounded,NA
+CpCubAYD3ic_225000_235000,CpCubAYD3ic_225000_235000_razor_2,test_s,1,The object that making a sound after the man.,razor,machine,AV-Grounded,NA
+CpCubAYD3ic_225000_235000,CpCubAYD3ic_225000_235000_razor_3,test_s,1,The object behind the sounding man.,razor,machine,AV-Grounded,NA
+D7ooQu528mk_30000_40000,D7ooQu528mk_30000_40000_keyboard_1,test_s,0,The object making a sound by being tapped by the people.,keyboard,machine,AV-Grounded,NA
+D7ooQu528mk_30000_40000,D7ooQu528mk_30000_40000_keyboard_2,test_s,0,The sounding object.,keyboard,machine,Audio-Centric,NA
+D7ooQu528mk_30000_40000,D7ooQu528mk_30000_40000_keyboard_3,test_s,0,The object that keeps making sound at all times.,keyboard,machine,Audio-Centric,NA
+D8H9mRHTvso_30000_40000,D8H9mRHTvso_30000_40000_clarinet_1,test_s,3,The sounding object on the left of the piano.,clarinet,music,AV-Grounded,NA
+D8H9mRHTvso_30000_40000,D8H9mRHTvso_30000_40000_clarinet_2,test_s,3,The object making a sound by being played by the man wearing the glasses.,clarinet,music,AV-Grounded,NA
+D8H9mRHTvso_30000_40000,D8H9mRHTvso_30000_40000_clarinet_3,test_s,3,The sounding object near the man.,clarinet,music,AV-Grounded,NA
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_1,test_s,1,The object making the longest sound duration.,clock,machine,Audio-Centric,Temporal
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_2,test_s,1,The sounding object.,clock,machine,Audio-Centric,NA
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_3,test_s,1,The object making the loudest sound.,clock,machine,Audio-Centric,Volume
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_ukulele_1,test_s,1,The object making the longest sound duration.,ukulele,music,Audio-Centric,Temporal
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_ukulele_2,test_s,1,The object that keeps making sound at all times.,ukulele,music,Audio-Centric,NA
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_woman_1,test_s,0,The object making the shortest sound duration.,woman,human,Audio-Centric,Temporal
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_woman_2,test_s,0,The object making shorter sound duration than the ukulele.,woman,human,AV-Grounded,NA
+EQWvv8WbU04_22000_32000,EQWvv8WbU04_22000_32000_marimba_1,test_s,1,The object making a sound by being played by the man.,marimba,music,AV-Grounded,NA
+EQWvv8WbU04_22000_32000,EQWvv8WbU04_22000_32000_marimba_2,test_s,1,The object making a sound by being beaten with sticks.,marimba,music,Audio-Centric,NA
+EQWvv8WbU04_22000_32000,EQWvv8WbU04_22000_32000_marimba_3,test_s,1,The sounding object in front of the man.,marimba,music,AV-Grounded,NA
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_clarinet_1,test_s,2,The object making the loudest sound.,clarinet,music,Audio-Centric,Volume
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_clarinet_2,test_s,2,The object making a sound by being played by the woman with long hair.,clarinet,music,AV-Grounded,NA
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_clarinet_3,test_s,2,The object making shorter sound duration than the piano.,clarinet,music,AV-Grounded,NA
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_piano_1,test_s,0,The object making the longest sound duration.,piano,music,Audio-Centric,Temporal
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_piano_2,test_s,0,The object making a sound by being played by the woman with short hair.,piano,music,AV-Grounded,NA
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_piano_3,test_s,0,The sounding object behind the clarinet.,piano,music,AV-Grounded,NA
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_flute_1,test_s,2,flute.,flute,music,Visual-Centric,NA
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_flute_2,test_s,2,The object that making a sound before the ukulele.,flute,music,AV-Grounded,NA
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_flute_3,test_s,2,The object rhythm is slower over the time.,flute,music,Audio-Centric,Rhythm
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_ukulele_1,test_s,3,ukulele.,ukulele,music,Visual-Centric,NA
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_ukulele_2,test_s,3,The object that making a sound after the flute.,ukulele,music,AV-Grounded,NA
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_ukulele_3,test_s,3,The object that keeps making sound at all times.,ukulele,music,Audio-Centric,NA
+EnMdx6V5e6A_22000_32000,EnMdx6V5e6A_22000_32000_hair-dryer_1,test_s,0,The sounding object.,hair-dryer,machine,Audio-Centric,NA
+EnMdx6V5e6A_22000_32000,EnMdx6V5e6A_22000_32000_hair-dryer_2,test_s,0,The object that keeps making sound at all times.,hair-dryer,machine,Audio-Centric,NA
+EnMdx6V5e6A_22000_32000,EnMdx6V5e6A_22000_32000_hair-dryer_3,test_s,0,The hair-dryer being held by the woman.,hair-dryer,machine,Visual-Centric,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_cello_1,test_s,1,The sounding cello.,cello,music,AV-Grounded,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_cello_2,test_s,1,The object making louder sound than the piano.,cello,music,AV-Grounded,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_cello_3,test_s,1,The object making longer sound duration than the piano.,cello,music,AV-Grounded,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_piano_1,test_s,0,The sounding piano.,piano,music,AV-Grounded,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_piano_2,test_s,0,The first object to make a sound.,piano,music,Audio-Centric,Temporal
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_piano_3,test_s,0,The object making the intermittent sound.,piano,music,Audio-Centric,NA
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_clock_1,test_s,0,The first object to make a sound.,clock,machine,Audio-Centric,Temporal
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_clock_2,test_s,0,The clock in front of a couch.,clock,machine,Visual-Centric,NA
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_clock_3,test_s,0,The object making the lowest sound.,clock,machine,Audio-Centric,Volume
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_couch_1,test_s,1,The brown couch.,couch,static,Visual-Centric,NA
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_couch_2,test_s,1,The couch behind a clock.,couch,static,Visual-Centric,NA
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_couch_3,test_s,1,The object behind the sounding clock.,couch,static,AV-Grounded,NA
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_ukulele_1,test_s,1,The object making the fastest rhythm.,ukulele,music,Audio-Centric,Rhythm
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_ukulele_2,test_s,1,The object that keeps making sound at all times.,ukulele,music,Audio-Centric,NA
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_ukulele_3,test_s,1,The sounding object near the woman.,ukulele,music,AV-Grounded,NA
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_woman_1,test_s,0,The object making a sound by singing a song.,woman,human,Audio-Centric,NA
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_woman_2,test_s,0,The woman singing and playing a musical instrument.,woman,human,AV-Grounded,NA
+J4VeWujsLJg_32000_42000,J4VeWujsLJg_32000_42000_keyboard_1,test_s,0,The object that keeps making sound at all times.,keyboard,machine,Audio-Centric,NA
+J4VeWujsLJg_32000_42000,J4VeWujsLJg_32000_42000_keyboard_2,test_s,0,The object making the longest sound duration.,keyboard,machine,Audio-Centric,Temporal
+J4VeWujsLJg_32000_42000,J4VeWujsLJg_32000_42000_keyboard_3,test_s,0,The object making a sound by being tapped by a person.,keyboard,machine,AV-Grounded,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_flute_1,test_s,2,The object making the loudest sound.,flute,music,Audio-Centric,Volume
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_flute_2,test_s,2,The object making a sound by being played by a woman.,flute,music,AV-Grounded,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_flute_3,test_s,2,The sounding object on the right of the ukulele.,flute,music,AV-Grounded,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_ukulele_1,test_s,3,The sounding object on the left of the flute.,ukulele,music,AV-Grounded,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_ukulele_2,test_s,3,The object making a sound by being played by a man.,ukulele,music,AV-Grounded,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_ukulele_3,test_s,3,The sounding object in front of the man.,ukulele,music,AV-Grounded,NA
+K3_JNw7Jqyw_70000_80000,K3_JNw7Jqyw_70000_80000_flute_1,test_s,0,The sounding object.,flute,music,Audio-Centric,NA
+K3_JNw7Jqyw_70000_80000,K3_JNw7Jqyw_70000_80000_flute_2,test_s,0,The object that keeps making sound at all times.,flute,music,Audio-Centric,NA
+K3_JNw7Jqyw_70000_80000,K3_JNw7Jqyw_70000_80000_flute_3,test_s,0,The object making a sound by being played by the man.,flute,music,AV-Grounded,NA
+LIUU1ZmIljc_270000_280000,LIUU1ZmIljc_270000_280000_marimba_1,test_s,5,The object making faster rhythm than the piano.,marimba,music,AV-Grounded,NA
+LIUU1ZmIljc_270000_280000,LIUU1ZmIljc_270000_280000_marimba_2,test_s,5,The object making the fastest rhythm.,marimba,music,Audio-Centric,Rhythm
+LIUU1ZmIljc_270000_280000,LIUU1ZmIljc_270000_280000_marimba_3,test_s,5,The object making a sound by being played by a standing woman.,marimba,music,AV-Grounded,NA
+LIUU1ZmIljc_480000_490000,LIUU1ZmIljc_480000_490000_marimba_1,test_s,3,The object making the loudest sound.,marimba,music,Audio-Centric,Volume
+LIUU1ZmIljc_480000_490000,LIUU1ZmIljc_480000_490000_marimba_2,test_s,3,The object making louder sound than the piano.,marimba,music,AV-Grounded,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_girl_1,test_s,0,The object making a sound by singing and playing the guitar.,girl,human,AV-Grounded,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_girl_2,test_s,0,The object making the longest sound duration.,girl,human,Audio-Centric,Temporal
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_girl_3,test_s,0,The object making a sound by singing a song.,girl,human,Audio-Centric,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_ukulele_1,test_s,1,The sounding object in front of the girl.,ukulele,music,AV-Grounded,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_ukulele_2,test_s,1,The object making a sound by being played by the girl.,ukulele,music,AV-Grounded,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_ukulele_3,test_s,1,The object held by the girl.,ukulele,music,Visual-Centric,NA
+LxIi6zy5zJ4_0_10000,LxIi6zy5zJ4_0_10000_cat_1,test_s,0,The cat with three different colors of fur.,cat,animal,Visual-Centric,NA
+LxIi6zy5zJ4_0_10000,LxIi6zy5zJ4_0_10000_cat_2,test_s,0,The orange black and sounding cat.,cat,animal,AV-Grounded,NA
+LxIi6zy5zJ4_0_10000,LxIi6zy5zJ4_0_10000_cat_3,test_s,0,The first object to make a sound.,cat,animal,Audio-Centric,Temporal
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_car_1,test_s,1,The object behind the cat.,car,machine,Visual-Centric,NA
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_car_3,test_s,1,The car appearing through the entire video.,car,machine,Visual-Centric,NA
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_cat_1,test_s,0,The first object to make a sound.,cat,animal,Audio-Centric,Temporal
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_cat_3,test_s,0,the sounding object.,cat,animal,Audio-Centric,NA
+M6vnA5H5R1M_85000_95000,M6vnA5H5R1M_85000_95000_table_1,test_s,0,The object behind the sounding erhu.,table,static,AV-Grounded,NA
+M6vnA5H5R1M_85000_95000,M6vnA5H5R1M_85000_95000_table_2,test_s,0,The black table.,table,static,Visual-Centric,NA
+M6vnA5H5R1M_85000_95000,M6vnA5H5R1M_85000_95000_table_3,test_s,0,The object with a computer on it.,table,static,Visual-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_guitar_1,test_s,2,The brown guitar.,guitar,music,Visual-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_guitar_3,test_s,2,The bigger and brown guitar.,guitar,music,Visual-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_man_1,test_s,0,The object making a sound by playing the ukulele.,man,human,AV-Grounded,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_man_2,test_s,0,The wearing the glasses man near the sounding object.,man,human,AV-Grounded,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_man_3,test_s,0,The man playing the ukulele.,man,human,Visual-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_ukulele_1,test_s,1,The object making the continuous sound.,ukulele,music,Audio-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_ukulele_2,test_s,1,The sounding object near the man.,ukulele,music,AV-Grounded,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_ukulele_3,test_s,1,The object making the continuous sound.,ukulele,music,Audio-Centric,NA
+Maa21OL-40Q_20000_30000,Maa21OL-40Q_20000_30000_marimba_2,test_s,0,The sounding object on the left of the harp.,marimba,music,AV-Grounded,NA
+OMYuLiqSUxE_180000_190000,OMYuLiqSUxE_180000_190000_clarinet_1,test_s,0,The object that keeps making sound at all times.,clarinet,music,Audio-Centric,NA
+OMYuLiqSUxE_180000_190000,OMYuLiqSUxE_180000_190000_clarinet_2,test_s,0,The object making a sound by being played by the man.,clarinet,music,AV-Grounded,NA
+OMYuLiqSUxE_180000_190000,OMYuLiqSUxE_180000_190000_clarinet_3,test_s,0,The object making a sound by being played by the standing man.,clarinet,music,AV-Grounded,NA
+OMYuLiqSUxE_30000_40000,OMYuLiqSUxE_30000_40000_clarinet_1,test_s,0,The clarinet being played by a man.,clarinet,music,Visual-Centric,NA
+OMYuLiqSUxE_30000_40000,OMYuLiqSUxE_30000_40000_clarinet_2,test_s,0,The object that keeps making sound at all times.,clarinet,music,Audio-Centric,NA
+OMYuLiqSUxE_30000_40000,OMYuLiqSUxE_30000_40000_clarinet_3,test_s,0,The object making a sound by being played by the standing man.,clarinet,music,AV-Grounded,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_1,test_s,0,The sounding object.,vacuum-cleaner,machine,Audio-Centric,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_2,test_s,0,The object that keeps making sound at all times.,vacuum-cleaner,machine,Audio-Centric,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_3,test_s,0,The object making the loudest sound.,vacuum-cleaner,machine,Audio-Centric,Volume
+Pg2qk3mNSoc_66000_76000,Pg2qk3mNSoc_66000_76000_guitar_1,test_s,0,The object making a sound by being played by the man in blue.,guitar,music,AV-Grounded,NA
+Pg2qk3mNSoc_66000_76000,Pg2qk3mNSoc_66000_76000_handpan_1,test_s,2,The object making sound by being played by the man sitting by the window.,handpan,music,AV-Grounded,NA
+Pg2qk3mNSoc_66000_76000,Pg2qk3mNSoc_66000_76000_handpan_2,test_s,2,The object making a sound by being played by the man seated.,handpan,music,AV-Grounded,NA
+Pg2qk3mNSoc_66000_76000,Pg2qk3mNSoc_66000_76000_handpan_3,test_s,2,The sounding object on the legs of the sitting man.,handpan,music,AV-Grounded,NA
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_man_1,test_s,0,The object making a sound by use a saw.,man,human,AV-Grounded,NA
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_man_2,test_s,0,The object that making a sound after the saw.,man,human,AV-Grounded,NA
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_man_3,test_s,0,The object making a sound by saying and using a saw.,man,human,AV-Grounded,NA
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_saw_1,test_s,1,The sounding saw.,saw,machine,AV-Grounded,NA
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_saw_2,test_s,1,The first object to make a sound.,saw,machine,Audio-Centric,Temporal
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_saw_3,test_s,1,The object making the continuous sound.,saw,machine,Audio-Centric,NA
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_cello_1,test_s,1,The object making the shortest sound duration.,cello,music,Audio-Centric,Temporal
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_cello_2,test_s,1,The object making a sound by being played by the man on the right.,cello,music,AV-Grounded,NA
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_cello_3,test_s,1,The object held by the man on the right.,cello,music,Visual-Centric,NA
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_saxophone_1,test_s,0,The object making the fastest rhythm.,saxophone,music,Audio-Centric,Rhythm
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_saxophone_2,test_s,0,The object making a sound by being played by the man on the left.,saxophone,music,AV-Grounded,NA
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_saxophone_3,test_s,0,The object held by the man on the left.,saxophone,music,Visual-Centric,NA
+QMj7FbST_v0_0_10000,QMj7FbST_v0_0_10000_accordion_1,test_s,0,The object making a sound by being played by the man.,accordion,music,AV-Grounded,NA
+QMj7FbST_v0_0_10000,QMj7FbST_v0_0_10000_accordion_2,test_s,0,The sounding object in front of the man.,accordion,music,AV-Grounded,NA
+QMj7FbST_v0_0_10000,QMj7FbST_v0_0_10000_accordion_3,test_s,0,The object that keeps making sound at all times.,accordion,music,Audio-Centric,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_chair_1,test_s,0,The object on the right of the sounding marimba.,chair,static,AV-Grounded,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_chair_2,test_s,0,The chair appearing through the entire video.,chair,static,Visual-Centric,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_chair_3,test_s,0,The object on the right of the sounding object.,chair,static,AV-Grounded,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_marimba_1,test_s,1,The sounding object.,marimba,music,Audio-Centric,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_marimba_2,test_s,1,The first object to make a sound.,marimba,music,Audio-Centric,Temporal
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_marimba_3,test_s,1,The object making a sound by being beaten with sticks.,marimba,music,Audio-Centric,NA
+QfQGMj0Mpes_25000_35000,QfQGMj0Mpes_25000_35000_man_1,test_s,0,The man wearing black clothes and playing the musical instrument.,man,human,Visual-Centric,NA
+QfQGMj0Mpes_25000_35000,QfQGMj0Mpes_25000_35000_man_2,test_s,0,The object making a sound by singing and playing ukulele.,man,human,AV-Grounded,NA
+QfQGMj0Mpes_25000_35000,QfQGMj0Mpes_25000_35000_ukulele_1,test_s,1,The object making a sound by being played by the singing man.,ukulele,music,AV-Grounded,NA
+QfQGMj0Mpes_25000_35000,QfQGMj0Mpes_25000_35000_ukulele_2,test_s,1,The object making a sound by being played by the man.,ukulele,music,AV-Grounded,NA
+Ru7m8PyMlVM_120000_130000,Ru7m8PyMlVM_120000_130000_clock_1,test_s,2,The object making the fastest rhythm.,clock,machine,Audio-Centric,Rhythm
+Ru7m8PyMlVM_120000_130000,Ru7m8PyMlVM_120000_130000_clock_2,test_s,2,The sounding object.,clock,machine,Audio-Centric,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_man_1,test_s,0,The object making louder sound than the razor.,man,human,AV-Grounded,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_man_2,test_s,0,The object making shorter sound duration than the razor.,man,human,AV-Grounded,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_1,test_s,1,The object that keeps making sound at all times.,razor,machine,Audio-Centric,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_2,test_s,1,The first object to make a sound.,razor,machine,Audio-Centric,Temporal
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_3,test_s,1,The object making the longest sound duration.,razor,machine,Audio-Centric,Temporal
+URUkK0bzULI_20000_30000,URUkK0bzULI_20000_30000_marimba_1,test_s,1,The sounding object.,marimba,music,Audio-Centric,NA
+URUkK0bzULI_20000_30000,URUkK0bzULI_20000_30000_marimba_2,test_s,1,The object that keeps making sound at all times.,marimba,music,Audio-Centric,NA
+URUkK0bzULI_20000_30000,URUkK0bzULI_20000_30000_marimba_3,test_s,1,The object making a sound by being beaten with sticks.,marimba,music,Audio-Centric,NA
+URZyjoh9lbc_500000_510000,URZyjoh9lbc_500000_510000_chair_1,test_s,1,The chair.,chair,static,Visual-Centric,NA
+URZyjoh9lbc_500000_510000,URZyjoh9lbc_500000_510000_chair_2,test_s,1,The chair behind a woman.,chair,static,Visual-Centric,NA
+URZyjoh9lbc_500000_510000,URZyjoh9lbc_500000_510000_chair_3,test_s,1,The object behind the sounding woman.,chair,static,AV-Grounded,NA
+URZyjoh9lbc_500000_510000,URZyjoh9lbc_500000_510000_dog_1,test_s,0,The object sitting by the woman.,dog,animal,Visual-Centric,NA
+URZyjoh9lbc_500000_510000,URZyjoh9lbc_500000_510000_dog_2,test_s,0,The dog in front of a woman.,dog,animal,Visual-Centric,NA
+URZyjoh9lbc_500000_510000,URZyjoh9lbc_500000_510000_dog_3,test_s,0,The object on the left of the sounding woman.,dog,animal,AV-Grounded,NA
+URZyjoh9lbc_560000_570000,URZyjoh9lbc_560000_570000_chair_1,test_s,1,The object with a white cushion on it,chair,static,Visual-Centric,NA
+URZyjoh9lbc_560000_570000,URZyjoh9lbc_560000_570000_chair_2,test_s,1,The brown chair,chair,static,Visual-Centric,NA
+URZyjoh9lbc_560000_570000,URZyjoh9lbc_560000_570000_chair_3,test_s,1,The chair is setting around the corner.,chair,static,Visual-Centric,NA
+UlYU9z7Y8jY_68000_78000,UlYU9z7Y8jY_68000_78000_marimba_2,test_s,1,The object that keeps making sound at all times.,marimba,music,Audio-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_girl_1,test_s,0,The object making a sound by singing.,girl,human,Audio-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_girl_2,test_s,0,The girl holding an ukulele.,girl,human,Visual-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_girl_3,test_s,0,The object making a sound by singing and playing the ukulele.,girl,human,AV-Grounded,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_ukulele_1,test_s,1,The object making a sound by being played by girl.,ukulele,music,AV-Grounded,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_ukulele_2,test_s,1,The ukulele held by the girl.,ukulele,music,Visual-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_ukulele_3,test_s,1,The first object to make a sound.,ukulele,music,Audio-Centric,Temporal
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_girl_1,test_s,0,The first object to make a sound.,girl,human,Audio-Centric,Temporal
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_girl_2,test_s,0,The object making a sound by singing a song.,girl,human,Audio-Centric,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_girl_3,test_s,0,The object sitting on the sofa.,girl,human,Visual-Centric,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_ukulele_1,test_s,1,The object that making a sound after the girl.,ukulele,music,AV-Grounded,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_ukulele_2,test_s,1,The object making longer sound duration than the girl.,ukulele,music,AV-Grounded,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_ukulele_3,test_s,1,The object making a sound by being played by the girl.,ukulele,music,AV-Grounded,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_accordion_1,test_s,0,The object making a sound by being played by the man.,accordion,music,AV-Grounded,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_accordion_2,test_s,0,The object that keeps making sound at all times.,accordion,music,Audio-Centric,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_accordion_3,test_s,0,The sounding object.,accordion,music,Audio-Centric,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_chair_1,test_s,2,The object being seated by the man.,chair,static,Visual-Centric,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_chair_2,test_s,2,The object under the sounding man playing accordion.,chair,static,AV-Grounded,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_chair_3,test_s,2,The object under the sounding accordion.,chair,static,AV-Grounded,NA
+WntoBYXpcF8_5000_15000,WntoBYXpcF8_5000_15000_boy_1,test_s,0,The object that making a sound after the ukulele.,boy,human,AV-Grounded,NA
+WntoBYXpcF8_5000_15000,WntoBYXpcF8_5000_15000_boy_2,test_s,0,The object making a sound by playing the ukulele and singing.,boy,human,AV-Grounded,NA
+WntoBYXpcF8_5000_15000,WntoBYXpcF8_5000_15000_boy_3,test_s,0,The boy playing a ukulele.,boy,human,Visual-Centric,NA
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_1,test_s,0,The sounding object.,clock,machine,Audio-Centric,NA
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_2,test_s,0,The object making the loudest sound.,clock,machine,Audio-Centric,Volume
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_3,test_s,0,The object making the longest sound duration.,clock,machine,Audio-Centric,Temporal
+YAW2vMKV9pw_50000_60000,YAW2vMKV9pw_50000_60000_keyboard_1,test_s,0,The object making the fastest rhythm.,keyboard,machine,Audio-Centric,Rhythm
+YAW2vMKV9pw_50000_60000,YAW2vMKV9pw_50000_60000_keyboard_2,test_s,0,The sounding object.,keyboard,machine,Audio-Centric,NA
+YAW2vMKV9pw_50000_60000,YAW2vMKV9pw_50000_60000_keyboard_3,test_s,0,The object making a sound by being tapped on by the man.,keyboard,machine,AV-Grounded,NA
+YAW2vMKV9pw_50000_60000,YAW2vMKV9pw_50000_60000_table_2,test_s,1,The yellow table.,table,static,Visual-Centric,NA
+YAW2vMKV9pw_50000_60000,YAW2vMKV9pw_50000_60000_table_3,test_s,1,The object under the sounding keyboard.,table,static,AV-Grounded,NA
+ZLQy1AM27U4_1000_11000,ZLQy1AM27U4_1000_11000_boy_1,test_s,0,The object making a sound by singing.,boy,human,Audio-Centric,NA
+ZLQy1AM27U4_1000_11000,ZLQy1AM27U4_1000_11000_boy_2,test_s,0,The object holding a ukulele.,boy,human,Visual-Centric,NA
+ZLQy1AM27U4_1000_11000,ZLQy1AM27U4_1000_11000_boy_3,test_s,0,The sounding object behind the ukulele.,boy,human,AV-Grounded,NA
+ZU0JSxWk1Po_16000_26000,ZU0JSxWk1Po_16000_26000_guzheng_1,test_s,1,The object making a sound by being played by the woman on the right.,guzheng,music,AV-Grounded,NA
+ZU0JSxWk1Po_16000_26000,ZU0JSxWk1Po_16000_26000_guzheng_2,test_s,1,The sounding object on the right of the pipa.,guzheng,music,AV-Grounded,NA
+ZU0JSxWk1Po_16000_26000,ZU0JSxWk1Po_16000_26000_guzheng_3,test_s,1,The sounding object in front of the woman on the right.,guzheng,music,AV-Grounded,NA
+ZU0JSxWk1Po_16000_26000,ZU0JSxWk1Po_16000_26000_pipa_1,test_s,0,The object making a sound by being played by the woman on the left.,pipa,music,AV-Grounded,NA
+ZU0JSxWk1Po_16000_26000,ZU0JSxWk1Po_16000_26000_pipa_2,test_s,0,The object held by the woman on the left.,pipa,music,Visual-Centric,NA
+ZU0JSxWk1Po_16000_26000,ZU0JSxWk1Po_16000_26000_pipa_3,test_s,0,The pipa held by the woman on the left.,pipa,music,Visual-Centric,NA
+ZU0JSxWk1Po_2000_12000,ZU0JSxWk1Po_2000_12000_guzheng_1,test_s,1,The object making a sound by being played by the woman on the right.,guzheng,music,AV-Grounded,NA
+ZU0JSxWk1Po_2000_12000,ZU0JSxWk1Po_2000_12000_guzheng_2,test_s,1,The sounding object on the right of the pipa.,guzheng,music,AV-Grounded,NA
+ZU0JSxWk1Po_2000_12000,ZU0JSxWk1Po_2000_12000_guzheng_3,test_s,1,The object making a sound by being played by the woman wearing trousers.,guzheng,music,AV-Grounded,NA
+ZU0JSxWk1Po_2000_12000,ZU0JSxWk1Po_2000_12000_pipa_1,test_s,0,The object making a sound by being played by the woman on the left.,pipa,music,AV-Grounded,NA
+ZU0JSxWk1Po_2000_12000,ZU0JSxWk1Po_2000_12000_pipa_2,test_s,0,The sounding object in front of the piano.,pipa,music,AV-Grounded,NA
+ZU0JSxWk1Po_2000_12000,ZU0JSxWk1Po_2000_12000_pipa_3,test_s,0,The object making a sound by being played by the woman wearing shorts.,pipa,music,AV-Grounded,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_boy_1,test_s,1,The object making a sound by singing a song and playing the ukulele.,boy,human,AV-Grounded,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_boy_2,test_s,1,The object wearing black clothes.,boy,human,Visual-Centric,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_boy_3,test_s,1,The first object to make a sound.,boy,human,Audio-Centric,Temporal
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_ukulele_1,test_s,0,The object making a sound by being played by the boy.,ukulele,music,AV-Grounded,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_ukulele_2,test_s,0,The sounding object near the boy.,ukulele,music,AV-Grounded,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_ukulele_3,test_s,0,The object making shorter sound duration than the boy.,ukulele,music,AV-Grounded,NA
+aZenX0O9A7A_91000_101000,aZenX0O9A7A_91000_101000_bass_1,test_s,2,The object making a sound by being played by the man.,bass,music,AV-Grounded,NA
+aZenX0O9A7A_91000_101000,aZenX0O9A7A_91000_101000_bass_2,test_s,0,The object making the fastest rhythm.,bass,music,Audio-Centric,Rhythm
+aZenX0O9A7A_91000_101000,aZenX0O9A7A_91000_101000_bass_3,test_s,0,The object making a sound by being played by the woman.,bass,music,AV-Grounded,NA
+bOk44oZePqw_290000_300000,bOk44oZePqw_290000_300000_hair-dryer_1,test_s,1,The object making the longest sound duration.,hair-dryer,machine,Audio-Centric,Temporal
+bOk44oZePqw_290000_300000,bOk44oZePqw_290000_300000_hair-dryer_2,test_s,1,The object making a sound by held by the man.,hair-dryer,machine,AV-Grounded,NA
+bOk44oZePqw_290000_300000,bOk44oZePqw_290000_300000_hair-dryer_3,test_s,1,The object that keeps making sound at all times.,hair-dryer,machine,Audio-Centric,NA
+bcGfmy0X-CQ_30000_40000,bcGfmy0X-CQ_30000_40000_chair_1,test_s,0,The chair on the right of the man.,chair,static,Visual-Centric,NA
+bcGfmy0X-CQ_30000_40000,bcGfmy0X-CQ_30000_40000_chair_2,test_s,0,The empty chair.,chair,static,Visual-Centric,NA
+bcGfmy0X-CQ_30000_40000,bcGfmy0X-CQ_30000_40000_chair_3,test_s,1,The chair being seated by the man wearing glasses.,chair,static,Visual-Centric,NA
+blcLDWUs3Os_30000_40000,blcLDWUs3Os_30000_40000_marimba_1,test_s,0,The sounding object in front of the man.,marimba,music,AV-Grounded,NA
+blcLDWUs3Os_30000_40000,blcLDWUs3Os_30000_40000_marimba_2,test_s,0,The object making a sound by being played by the man.,marimba,music,AV-Grounded,NA
+blcLDWUs3Os_30000_40000,blcLDWUs3Os_30000_40000_marimba_3,test_s,0,The object making a sound by being played by the man in black.,marimba,music,AV-Grounded,NA
+c3enHqIWN3c_20000_30000,c3enHqIWN3c_20000_30000_ukulele_1,test_s,0,The sounding object.,ukulele,music,Audio-Centric,NA
+c3enHqIWN3c_20000_30000,c3enHqIWN3c_20000_30000_ukulele_2,test_s,0,The object that keeps making sound at all times.,ukulele,music,Audio-Centric,NA
+c3enHqIWN3c_20000_30000,c3enHqIWN3c_20000_30000_ukulele_3,test_s,0,The object making a sound by being played by the people.,ukulele,music,AV-Grounded,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_clarinet_1,test_s,0,The object making a sound by bing played by the man.,clarinet,music,AV-Grounded,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_clarinet_2,test_s,0,The object valume is louder over the time.,clarinet,music,Audio-Centric,Volume
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_clarinet_3,test_s,0,The clarinet in front of the sounding piano.,clarinet,music,AV-Grounded,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_man_1,test_s,3,The object making a sound by playing the clarinet.,man,human,AV-Grounded,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_piano_1,test_s,2,The object making a sound by bing played by the woman.,piano,music,AV-Grounded,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_piano_2,test_s,2,The object valume is lower over the time.,piano,music,Audio-Centric,Volume
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_piano_3,test_s,2,The piano being played by a woman.,piano,music,Visual-Centric,NA
+dk_xhLkWyDo_30000_40000,dk_xhLkWyDo_30000_40000_piano_1,test_s,1,The object making a sound by being played by the woman.,piano,music,AV-Grounded,NA
+dk_xhLkWyDo_30000_40000,dk_xhLkWyDo_30000_40000_piano_2,test_s,1,The sounding object on the left of the woman.,piano,music,AV-Grounded,NA
+dk_xhLkWyDo_30000_40000,dk_xhLkWyDo_30000_40000_woman_1,test_s,0,The object singing a song.,woman,human,Audio-Centric,NA
+dk_xhLkWyDo_30000_40000,dk_xhLkWyDo_30000_40000_woman_2,test_s,0,The object making a sound by singing a song and playing the piano.,woman,human,AV-Grounded,NA
+ds3RKnNB-cY_8000_18000,ds3RKnNB-cY_8000_18000_couch_3,test_s,1,The couch seated by the man and the woman.,couch,static,Visual-Centric,NA
+ds3RKnNB-cY_8000_18000,ds3RKnNB-cY_8000_18000_hair-dryer_1,test_s,0,The object that keeps making sound at all times.,hair-dryer,machine,Audio-Centric,NA
+ds3RKnNB-cY_8000_18000,ds3RKnNB-cY_8000_18000_hair-dryer_2,test_s,0,The sounding object.,hair-dryer,machine,Audio-Centric,NA
+ds3RKnNB-cY_8000_18000,ds3RKnNB-cY_8000_18000_hair-dryer_3,test_s,0,The object making a sound by being held by the woman.,hair-dryer,machine,AV-Grounded,NA
+eK12jfQSnRQ_90000_100000,eK12jfQSnRQ_90000_100000_cello_1,test_s,1,The object making a sound by being played by the woman.,cello,music,AV-Grounded,NA
+eK12jfQSnRQ_90000_100000,eK12jfQSnRQ_90000_100000_cello_2,test_s,1,The sounding object near the woman.,cello,music,AV-Grounded,NA
+eK12jfQSnRQ_90000_100000,eK12jfQSnRQ_90000_100000_cello_3,test_s,1,The sounding object on the left of the saxophone.,cello,music,AV-Grounded,NA
+eK12jfQSnRQ_90000_100000,eK12jfQSnRQ_90000_100000_saxophone_1,test_s,0,The object making a sound by being played by the man.,saxophone,music,AV-Grounded,NA
+eK12jfQSnRQ_90000_100000,eK12jfQSnRQ_90000_100000_saxophone_2,test_s,0,The sounding object near the man.,saxophone,music,AV-Grounded,NA
+eK12jfQSnRQ_90000_100000,eK12jfQSnRQ_90000_100000_saxophone_3,test_s,0,The sounding object on the right of the cello.,saxophone,music,AV-Grounded,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_boy_1,test_s,0,The object making a sound by singing a song and playing the ukulele.,boy,human,AV-Grounded,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_boy_2,test_s,0,The object making a sound by singing and playing the ukulele.,boy,human,AV-Grounded,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_boy_3,test_s,0,The object sitting on the chair.,boy,human,Visual-Centric,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_ukulele_1,test_s,1,The object making a sound by being played by the boy.,ukulele,music,AV-Grounded,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_ukulele_2,test_s,1,the object making the lowest sound.,ukulele,music,Audio-Centric,Volume
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_ukulele_3,test_s,1,The object held by the boy.,ukulele,music,Visual-Centric,NA
+k7hhqVlTUvM_150000_160000,k7hhqVlTUvM_150000_160000_cat_1,test_s,0,The object making a sound by eating the meat.,cat,animal,Audio-Centric,NA
+k7hhqVlTUvM_150000_160000,k7hhqVlTUvM_150000_160000_cat_2,test_s,0,The cat eating.,cat,animal,Visual-Centric,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_girl_1,test_s,0,The object making a sound by speaking and playing.,girl,human,AV-Grounded,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_girl_2,test_s,0,The object making a sound by talking and playing ukulele.,girl,human,AV-Grounded,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_girl_3,test_s,0,The object making the shortest sound duration.,girl,human,Audio-Centric,Temporal
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_ukulele_1,test_s,1,The first object to make a sound.,ukulele,music,Audio-Centric,Temporal
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_ukulele_2,test_s,1,The object making a sound by being played by the girl.,ukulele,music,AV-Grounded,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_ukulele_3,test_s,1,The object making the longest sound duration.,ukulele,music,Audio-Centric,Temporal
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_girl_1,test_s,0,The first object to make a sound.,girl,human,Audio-Centric,Temporal
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_girl_2,test_s,0,The object making a sound by speaking and plying the ukulele.,girl,human,AV-Grounded,NA
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_girl_3,test_s,0,The girl talking and playing ukulele.,girl,human,Visual-Centric,NA
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_ukulele_1,test_s,1,The object making a sound by being played by a girl.,ukulele,music,AV-Grounded,NA
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_ukulele_2,test_s,1,The object held by the girl.,ukulele,music,Visual-Centric,NA
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_ukulele_3,test_s,1,The ukulele being played by the girl.,ukulele,music,Visual-Centric,NA
+kNVFsDnePrM_30000_40000,kNVFsDnePrM_30000_40000_ukulele_1,test_s,1,The ukulele.,ukulele,music,Visual-Centric,NA
+kNVFsDnePrM_30000_40000,kNVFsDnePrM_30000_40000_ukulele_2,test_s,1,The object making a sound by being played by the woman,ukulele,music,AV-Grounded,NA
+kNVFsDnePrM_30000_40000,kNVFsDnePrM_30000_40000_ukulele_3,test_s,1,The ukulele held by a woman.,ukulele,music,Visual-Centric,NA
+kNVFsDnePrM_30000_40000,kNVFsDnePrM_30000_40000_woman_1,test_s,0,The woman is singing.,woman,human,AV-Grounded,NA
+kNVFsDnePrM_30000_40000,kNVFsDnePrM_30000_40000_woman_2,test_s,0,The object making a sound by singing.,woman,human,Audio-Centric,NA
+l5bjljDHFK0_67000_77000,l5bjljDHFK0_67000_77000_guzheng_1,test_s,0,The object that keeps making sound at all times.,guzheng,music,Audio-Centric,NA
+l5bjljDHFK0_67000_77000,l5bjljDHFK0_67000_77000_guzheng_2,test_s,0,The object making a sound by being played by the woman.,guzheng,music,AV-Grounded,NA
+lzzMHoi3r2w_50000_60000,lzzMHoi3r2w_50000_60000_marimba_1,test_s,2,The object that keeps making sound at all times.,marimba,music,Audio-Centric,NA
+lzzMHoi3r2w_50000_60000,lzzMHoi3r2w_50000_60000_marimba_2,test_s,2,The sounding object.,marimba,music,Audio-Centric,NA
+lzzMHoi3r2w_50000_60000,lzzMHoi3r2w_50000_60000_marimba_3,test_s,2,The object making a sound by being played by the people.,marimba,music,AV-Grounded,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_boy_1,test_s,0,The object making a sound by saying and playing the ukulele.,boy,human,AV-Grounded,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_boy_2,test_s,0,The first object to make a sound.,boy,human,Audio-Centric,Temporal
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_boy_3,test_s,0,The sounding object held the ukulele.,boy,human,AV-Grounded,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_ukulele_1,test_s,1,The sounding object near the boy.,ukulele,music,AV-Grounded,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_ukulele_2,test_s,1,The last object to make a sound.,ukulele,music,Audio-Centric,Temporal
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_ukulele_3,test_s,1,The object making a sound by being played by boy.,ukulele,music,AV-Grounded,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_cello_1,test_s,1,The object making a sound by being played by the man in the middle.,cello,music,AV-Grounded,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_cello_2,test_s,1,The object making a sound by being played by the man with long hair.,cello,music,AV-Grounded,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_cello_3,test_s,1,the cello.,cello,music,Visual-Centric,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_saxophone_1,test_s,2,The object making a sound by being played by the man on the left.,saxophone,music,AV-Grounded,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_saxophone_2,test_s,0,The object making a sound by being played by the man on the right.,saxophone,music,AV-Grounded,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_saxophone_3,test_s,2,the object making a sound by being played by the person on the far left.,saxophone,music,AV-Grounded,NA
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_cello_1,test_s,2,The object making a sound by being played by the woman.,cello,music,AV-Grounded,NA
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_cello_2,test_s,1,The sounding object near the woman.,cello,music,AV-Grounded,NA
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_cello_3,test_s,1,The object making the longest sound duration.,cello,music,Audio-Centric,Temporal
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_saxophone_1,test_s,0,The object making a sound by being played by the man.,saxophone,music,AV-Grounded,NA
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_saxophone_2,test_s,0,The sounding object near the man.,saxophone,music,AV-Grounded,NA
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_saxophone_3,test_s,0,The object making the shortest sound duration.,saxophone,music,Audio-Centric,Temporal
+pG1aSAUbf4I_150000_160000,pG1aSAUbf4I_150000_160000_handpan_1,test_s,0,The sounding object near the man wearing a black hat.,handpan,music,AV-Grounded,NA
+pG1aSAUbf4I_150000_160000,pG1aSAUbf4I_150000_160000_handpan_2,test_s,0,The handpan being played by a man in a black hat.,handpan,music,Visual-Centric,NA
+pG1aSAUbf4I_150000_160000,pG1aSAUbf4I_150000_160000_handpan_3,test_s,1,The sounding object on the legs of the man on the right.,handpan,music,AV-Grounded,NA
+pIp-fSFvipo_235000_245000,pIp-fSFvipo_235000_245000_vacuum-cleaner_1,test_s,0,The sounding object.,vacuum-cleaner,machine,Audio-Centric,NA
+pIp-fSFvipo_235000_245000,pIp-fSFvipo_235000_245000_vacuum-cleaner_2,test_s,0,The object that keeps making sound at all times.,vacuum-cleaner,machine,Audio-Centric,NA
+pIp-fSFvipo_235000_245000,pIp-fSFvipo_235000_245000_vacuum-cleaner_3,test_s,0,The object making the longest sound duration.,vacuum-cleaner,machine,Audio-Centric,Temporal
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_girl_1,test_s,0,The object making a sound by singing a song.,girl,human,Audio-Centric,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_girl_2,test_s,0,The sounding object behind the ukulele.,girl,human,AV-Grounded,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_girl_3,test_s,0,The object making a sound by singing and playing the ukulele.,girl,human,AV-Grounded,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_ukulele_1,test_s,1,The object making a sound by being played by the girl.,ukulele,music,AV-Grounded,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_ukulele_2,test_s,1,The object in front of the sounding girl.,ukulele,music,AV-Grounded,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_ukulele_3,test_s,1,The sounding object in front of the girl.,ukulele,music,AV-Grounded,NA
+qYtrnr4chfU_2000_12000,qYtrnr4chfU_2000_12000_marimba_1,test_s,0,The sounding object.,marimba,music,Audio-Centric,NA
+qYtrnr4chfU_2000_12000,qYtrnr4chfU_2000_12000_marimba_2,test_s,0,The object making a sound by being played by the men.,marimba,music,AV-Grounded,NA
+qYtrnr4chfU_2000_12000,qYtrnr4chfU_2000_12000_marimba_3,test_s,0,The object that keeps making sound at all times.,marimba,music,Audio-Centric,NA
+r4NdM595K5c_40000_50000,r4NdM595K5c_40000_50000_flute_1,test_s,2,The sounding object on the left of the guitar.,flute,music,AV-Grounded,NA
+r4NdM595K5c_40000_50000,r4NdM595K5c_40000_50000_flute_2,test_s,2,The object making the longest sound duration.,flute,music,Audio-Centric,Temporal
+r4NdM595K5c_40000_50000,r4NdM595K5c_40000_50000_flute_3,test_s,2,The object making a sound by being played by the man in black.,flute,music,AV-Grounded,NA
+r4NdM595K5c_40000_50000,r4NdM595K5c_40000_50000_guitar_1,test_s,0,The sounding object on the right of the flute.,guitar,music,AV-Grounded,NA
+rNqsEu5o3q0_0_10000,rNqsEu5o3q0_0_10000_clock_1,test_s,0,The sounding object.,clock,machine,Audio-Centric,NA
+rNqsEu5o3q0_0_10000,rNqsEu5o3q0_0_10000_clock_2,test_s,0,The object that keeps making sound at all times.,clock,machine,Audio-Centric,NA
+rNqsEu5o3q0_0_10000,rNqsEu5o3q0_0_10000_clock_3,test_s,0,The sounding object on the table.,clock,machine,AV-Grounded,NA
+rUuwFzXrrM8_250000_260000,rUuwFzXrrM8_250000_260000_hair-dryer_1,test_s,1,The object making a sound by being held by a man.,hair-dryer,machine,AV-Grounded,NA
+rUuwFzXrrM8_250000_260000,rUuwFzXrrM8_250000_260000_hair-dryer_2,test_s,1,The object that making a sound after the speaking sound.,hair-dryer,machine,Audio-Centric,Temporal
+rUuwFzXrrM8_250000_260000,rUuwFzXrrM8_250000_260000_hair-dryer_3,test_s,1,The object making longer sound duration than the man.,hair-dryer,machine,AV-Grounded,NA
+sFAMC_KKp_g_30000_40000,sFAMC_KKp_g_30000_40000_hair-dryer_1,test_s,0,The sounding object.,hair-dryer,machine,Audio-Centric,NA
+sFAMC_KKp_g_30000_40000,sFAMC_KKp_g_30000_40000_hair-dryer_2,test_s,0,The object that keeps making sound at all times.,hair-dryer,machine,Audio-Centric,NA
+sHyhvtLTCbo_10000_20000,sHyhvtLTCbo_10000_20000_chair_1,test_s,1,The chair being sat on by the man.,chair,static,Visual-Centric,NA
+sHyhvtLTCbo_10000_20000,sHyhvtLTCbo_10000_20000_chair_3,test_s,1,The chair seated by the man playing the piano.,chair,static,Visual-Centric,NA
+sHyhvtLTCbo_10000_20000,sHyhvtLTCbo_10000_20000_piano_1,test_s,0,The object making a sound by being played by the man sitting on the left of the piano.,piano,music,AV-Grounded,NA
+sMsrz5VqchQ_130000_140000,sMsrz5VqchQ_130000_140000_piano_1,test_s,0,The object making a sound by being played by the woman.,piano,music,AV-Grounded,NA
+sMsrz5VqchQ_130000_140000,sMsrz5VqchQ_130000_140000_piano_3,test_s,0,The sounding object near the woman.,piano,music,AV-Grounded,NA
+sMsrz5VqchQ_130000_140000,sMsrz5VqchQ_130000_140000_woman_1,test_s,1,The object making a sound by playing the piano.,woman,human,AV-Grounded,NA
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_boy_1,test_s,0,The object making a sound by playing the ukulele and speaking.,boy,human,AV-Grounded,NA
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_boy_2,test_s,0,The last object to make a sound.,boy,human,Audio-Centric,Temporal
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_boy_3,test_s,0,The object holding a ukulele.,boy,human,Visual-Centric,NA
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_ukulele_1,test_s,1,The object making a sound by being played by the boy.,ukulele,music,AV-Grounded,NA
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_ukulele_2,test_s,1,The first object to make a sound.,ukulele,music,Audio-Centric,Temporal
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_ukulele_3,test_s,1,The object being held by a boy.,ukulele,music,Visual-Centric,NA
+vVJ-Zhj2HvU_22000_32000,vVJ-Zhj2HvU_22000_32000_flute_3,test_s,1,The object making louder sound than the piano.,flute,music,AV-Grounded,NA
+vVJ-Zhj2HvU_22000_32000,vVJ-Zhj2HvU_22000_32000_piano_1,test_s,3,The first object to make a sound.,piano,music,Audio-Centric,Temporal
+w7vA5f0vPvQ_15000_25000,w7vA5f0vPvQ_15000_25000_flute_1,test_s,4,The object making a sound by being played by the woman.,flute,music,AV-Grounded,NA
+w7vA5f0vPvQ_15000_25000,w7vA5f0vPvQ_15000_25000_flute_2,test_s,4,The object making a sound by being played by the person on the left.,flute,music,AV-Grounded,NA
+w7vA5f0vPvQ_15000_25000,w7vA5f0vPvQ_15000_25000_flute_3,test_s,4,The object making the loudest sound.,flute,music,Audio-Centric,Volume
+xAjvjVd6Xnk_0_10000,xAjvjVd6Xnk_0_10000_hair-dryer_1,test_s,0,The sounding object.,hair-dryer,machine,Audio-Centric,NA
+xAjvjVd6Xnk_0_10000,xAjvjVd6Xnk_0_10000_hair-dryer_2,test_s,0,The object making the longest sound duration.,hair-dryer,machine,Audio-Centric,Temporal
+xUQ9rDswHdw_140000_150000,xUQ9rDswHdw_140000_150000_guzheng_1,test_s,1,The object making a sound by being played by the woman on the far right.,guzheng,music,AV-Grounded,NA
+xUQ9rDswHdw_140000_150000,xUQ9rDswHdw_140000_150000_guzheng_2,test_s,1,The object making a sound by being played by the first woman from right.,guzheng,music,AV-Grounded,NA
+xUQ9rDswHdw_140000_150000,xUQ9rDswHdw_140000_150000_guzheng_3,test_s,1,The sounding object on the right of the pipa.,guzheng,music,AV-Grounded,NA
+xUQ9rDswHdw_140000_150000,xUQ9rDswHdw_140000_150000_pipa_1,test_s,2,The object making a sound by being played by the woman on the right of the bald man.,pipa,music,AV-Grounded,NA
+xUQ9rDswHdw_140000_150000,xUQ9rDswHdw_140000_150000_pipa_2,test_s,2,The sounding object near the bald man.,pipa,music,AV-Grounded,NA
+xxoFZkWwsvA_90000_100000,xxoFZkWwsvA_90000_100000_cat_1,test_s,0,The object making a sound by eating.,cat,animal,Audio-Centric,NA
+xxoFZkWwsvA_90000_100000,xxoFZkWwsvA_90000_100000_cat_2,test_s,0,The sounding object on the table.,cat,animal,AV-Grounded,NA
+xxoFZkWwsvA_90000_100000,xxoFZkWwsvA_90000_100000_cat_3,test_s,0,The object feeding.,cat,animal,Visual-Centric,NA
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_piano_4,test_s,1,The perpetual noise-emitting entity.,piano,music,Audio-Centric,NA
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_piano_5,test_s,1,The sounding entity adjacent to the woman.,piano,music,AV-Grounded,NA
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_woman_4,test_s,0,The entity emitting sound through vocal melody.,woman,human,Audio-Centric,NA
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_woman_5,test_s,0,The sounding entity beside the piano.,woman,human,AV-Grounded,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_4,test_s,0,The source of the audio.,handpan,music,Audio-Centric,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_5,test_s,0,The continuous noise-emitting object.,handpan,music,Audio-Centric,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_6,test_s,0,The entity producing sound via slapping.,handpan,music,Audio-Centric,NA
+0LrcdibGaLI_20000_30000,0LrcdibGaLI_20000_30000_keyboard_4,test_s,0,The sounding object beneath the finger.,keyboard,machine,AV-Grounded,NA
+0LrcdibGaLI_20000_30000,0LrcdibGaLI_20000_30000_keyboard_5,test_s,0,The source of the audio.,keyboard,machine,Audio-Centric,NA
+0LrcdibGaLI_20000_30000,0LrcdibGaLI_20000_30000_keyboard_6,test_s,0,The incessantly noise-producing entity.,keyboard,machine,Audio-Centric,NA
+2GSMIkobu5A_50000_60000,2GSMIkobu5A_50000_60000_harp_4,test_s,0,The entity producing sound through the woman's manipulation.,harp,music,AV-Grounded,NA
+2GSMIkobu5A_50000_60000,2GSMIkobu5A_50000_60000_harp_5,test_s,0,The sounding entity to the left of the marimba.,harp,music,AV-Grounded,NA
+2GSMIkobu5A_50000_60000,2GSMIkobu5A_50000_60000_harp_6,test_s,0,The sounding entity to the left of the piano.,harp,music,AV-Grounded,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_boy_4,test_s,0,The entity emitting the most robust sound.,boy,human,Audio-Centric,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_boy_5,test_s,0,The entity vocalizing and playing the ukulele.,boy,human,AV-Grounded,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_boy_6,test_s,0,The entity adorned with a vest.,boy,human,Visual-Centric,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_ukulele_4,test_s,1,The entity manipulated by the boy.,ukulele,music,Visual-Centric,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_ukulele_5,test_s,1,The entity emitting the lowest sound.,ukulele,music,Audio-Centric,Volume
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_4,test_s,1,The source of the audio.,clock,machine,Audio-Centric,NA
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_5,test_s,1,The perpetually noise-emitting object.,clock,machine,Audio-Centric,NA
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_6,test_s,1,The entity producing sound through chiming.,clock,machine,Audio-Centric,NA
+3P8y-mw3-RU_45000_55000,3P8y-mw3-RU_45000_55000_boy_4,test_s,0,The entity vocalizing and ukulele playing.,boy,human,AV-Grounded,NA
+3P8y-mw3-RU_45000_55000,3P8y-mw3-RU_45000_55000_boy_5,test_s,0,The entity possessing a ukulele.,boy,human,AV-Grounded,NA
+3P8y-mw3-RU_45000_55000,3P8y-mw3-RU_45000_55000_boy_6,test_s,0,The sounding entity behind the ukulele.,boy,human,AV-Grounded,NA
+3v7QC6Bl_7E_2000_12000,3v7QC6Bl_7E_2000_12000_marimba_4,test_s,0,The source of the audio.,marimba,music,Audio-Centric,NA
+3v7QC6Bl_7E_2000_12000,3v7QC6Bl_7E_2000_12000_marimba_5,test_s,0,The entity manipulated by the man.,marimba,music,Visual-Centric,NA
+3v7QC6Bl_7E_2000_12000,3v7QC6Bl_7E_2000_12000_marimba_6,test_s,0,The perpetual noise-emitting object.,marimba,music,Audio-Centric,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_guzheng_4,test_s,1,The entity manipulated by the woman on the right.,guzheng,music,Visual-Centric,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_guzheng_5,test_s,1,The entity manipulated by the standing woman.,guzheng,music,Visual-Centric,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_guzheng_6,test_s,1,The sounding entity to the right of the pipa.,guzheng,music,AV-Grounded,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_pipa_4,test_s,0,The entity manipulated by a seated woman.,pipa,music,Visual-Centric,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_pipa_5,test_s,0,The entity manipulated by the woman in black.,pipa,music,Visual-Centric,NA
+4DCxlVTWN8g_3000_13000,4DCxlVTWN8g_3000_13000_pipa_6,test_s,0,The sounding entity to the left of the guzheng.,pipa,music,AV-Grounded,NA
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_handpan_4,test_s,0,The entity manipulated by the man on the right.,handpan,music,Visual-Centric,NA
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_handpan_5,test_s,4,The entity with the swiftest rhythm.,handpan,music,Audio-Centric,Rhythm
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_handpan_6,test_s,0,The entity manipulated by the seated man.,handpan,music,Visual-Centric,NA
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_violin_4,test_s,9,The entity manipulated by the man on the left.,violin,music,Visual-Centric,NA
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_violin_5,test_s,9,The entity's rhythm decelerates gradually.,violin,music,Audio-Centric,Rhythm
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_violin_6,test_s,9,The entity manipulated by the standing man.,violin,music,Visual-Centric,NA
+4tASCYb3ySA_1000_11000,4tASCYb3ySA_1000_11000_keyboard_4,test_s,0,The consistent noise-emitting object.,keyboard,machine,Audio-Centric,NA
+4tASCYb3ySA_1000_11000,4tASCYb3ySA_1000_11000_keyboard_5,test_s,0,The object emitting sound through tapping by individuals.,keyboard,machine,Audio-Centric,NA
+4tASCYb3ySA_1000_11000,4tASCYb3ySA_1000_11000_keyboard_6,test_s,0,The source of the audio.,keyboard,machine,Audio-Centric,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_guzheng_4,test_s,2,The object being played by the woman on the right.,guzheng,music,Visual-Centric,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_guzheng_5,test_s,2,The sounding entity to the right of the pipa.,guzheng,music,AV-Grounded,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_guzheng_6,test_s,2,The sounding entity near the woman on the right.,guzheng,music,AV-Grounded,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_pipa_4,test_s,0,The object being played by the woman on the left.,pipa,music,Visual-Centric,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_pipa_5,test_s,0,The object held by the individual on the left.,pipa,music,Visual-Centric,NA
+56_Unf49ZyM_27000_37000,56_Unf49ZyM_27000_37000_pipa_6,test_s,0,The sounding entity near the woman on the left.,pipa,music,AV-Grounded,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_guzheng_4,test_s,1,The object being played by the woman on the right.,guzheng,music,Visual-Centric,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_guzheng_5,test_s,1,The sounding entity to the right of the pipa.,guzheng,music,AV-Grounded,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_guzheng_6,test_s,1,The sounding entity near the woman on the right.,guzheng,music,AV-Grounded,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_pipa_4,test_s,0,The object being played by the woman on the left.,pipa,music,Visual-Centric,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_pipa_5,test_s,0,The sounding entity to the left of the guzheng.,pipa,music,AV-Grounded,NA
+56_Unf49ZyM_50000_60000,56_Unf49ZyM_50000_60000_pipa_6,test_s,0,The sounding entity near the woman on the left.,pipa,music,AV-Grounded,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_couch_4,test_s,1,The object occupied by two men.,couch,static,Visual-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_couch_5,test_s,1,The object occupied by two individuals.,couch,static,Visual-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_4,test_s,0,The entity emitting the most intense sound.,hair-dryer,machine,Audio-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_5,test_s,0,The perpetual noise-emitting object.,hair-dryer,machine,Audio-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_6,test_s,0,The source of the audio.,hair-dryer,machine,Audio-Centric,NA
+6aeLYISKUw8_50000_60000,6aeLYISKUw8_50000_60000_vacuum-cleaner_4,test_s,0,The source of the audio.,vacuum-cleaner,machine,Audio-Centric,NA
+6aeLYISKUw8_50000_60000,6aeLYISKUw8_50000_60000_vacuum-cleaner_5,test_s,0,The perpetual noise-emitting object.,vacuum-cleaner,machine,Audio-Centric,NA
+6aeLYISKUw8_50000_60000,6aeLYISKUw8_50000_60000_vacuum-cleaner_6,test_s,0,The vacuum cleaner appearing throughout the entire video.,vacuum-cleaner,machine,Visual-Centric,NA
+6oHMyrDEtmM_90000_100000,6oHMyrDEtmM_90000_100000_handpan_4,test_s,3,The item being held by a woman.,handpan,music,Visual-Centric,NA
+6oHMyrDEtmM_90000_100000,6oHMyrDEtmM_90000_100000_handpan_5,test_s,3,The sounding entity near the woman.,handpan,music,AV-Grounded,NA
+6oHMyrDEtmM_90000_100000,6oHMyrDEtmM_90000_100000_handpan_6,test_s,2,The tempo of the entity increases over time.,handpan,music,Audio-Centric,Rhythm
+6tTLxIKVtfE_26000_36000,6tTLxIKVtfE_26000_36000_flute_4,test_s,2,The object being played by the man on the right.,flute,music,Visual-Centric,NA
+6tTLxIKVtfE_26000_36000,6tTLxIKVtfE_26000_36000_flute_5,test_s,2,The sounding entity in front of the man on the right.,flute,music,AV-Grounded,NA
+6tTLxIKVtfE_26000_36000,6tTLxIKVtfE_26000_36000_flute_6,test_s,2,The perpetual noise-emitting object.,flute,music,Audio-Centric,NA
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_4,test_s,0,The perpetual noise-emitting object.,vacuum-cleaner,machine,Audio-Centric,NA
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_5,test_s,0,The entity emitting the most intense sound.,vacuum-cleaner,machine,Audio-Centric,NA
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_6,test_s,0,The initial sound-producing entity.,vacuum-cleaner,machine,Audio-Centric,NA
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_boy_4,test_s,0,The entity emitting sound prior to the woman.,boy,human,AV-Grounded,NA
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_boy_5,test_s,0,The entity emitting sound through interaction with the woman.,boy,human,AV-Grounded,NA
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_boy_6,test_s,0,The initial sound-producing entity.,boy,human,Audio-Centric,NA
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_couch_4,test_s,2,The couch remains stationary.,couch,static,Visual-Centric,NA
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_woman_4,test_s,1,The sounding entity to the right of the boy.,woman,human,AV-Grounded,NA
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_boy_4,test_s,0,The entity playing ukulele and singing.,boy,human,AV-Grounded,NA
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_boy_5,test_s,0,The entity following the ukulele in sound production.,boy,human,AV-Grounded,NA
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_boy_6,test_s,0,The entity with the briefest duration of sound.,boy,human,Audio-Centric,Temporal
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_ukulele_4,test_s,1,The initial sounding entity held by a boy.,ukulele,music,AV-Grounded,NA
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_ukulele_5,test_s,1,The initial sound-producing entity.,ukulele,music,Audio-Centric,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_boy_4,test_s,0,The entity emitting sound through vocal melody.,boy,human,Audio-Centric,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_boy_5,test_s,0,The entity emitting sound through vocal melody and ukulele play.,boy,human,AV-Grounded,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_boy_6,test_s,0,The sounding entity behind the ukulele.,boy,human,AV-Grounded,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_ukulele_4,test_s,1,The initial sound-producing entity.,ukulele,music,Audio-Centric,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_ukulele_5,test_s,1,The object being played by the boy.,ukulele,music,Visual-Centric,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_ukulele_6,test_s,1,The sounding entity in front of the boy.,ukulele,music,AV-Grounded,NA
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_couch_6,test_s,0,The item being occupied by the woman.,couch,static,Visual-Centric,NA
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_hair-dryer_4,test_s,1,The inaugural sound-producing entity.,hair-dryer,machine,Audio-Centric,NA
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_hair-dryer_6,test_s,1,The perpetual noise-emitting entity.,hair-dryer,machine,Audio-Centric,NA
+8cmMa2PUnvQ_30000_40000,8cmMa2PUnvQ_30000_40000_chair_4,test_s,1,The chair occupied by a woman.,chair,static,Visual-Centric,NA
+8cmMa2PUnvQ_30000_40000,8cmMa2PUnvQ_30000_40000_chair_5,test_s,1,The item beneath the woman.,chair,static,Visual-Centric,NA
+8cmMa2PUnvQ_30000_40000,8cmMa2PUnvQ_30000_40000_harp_5,test_s,0,The sounding object to the left of the woman.,harp,music,AV-Grounded,NA
+8cmMa2PUnvQ_30000_40000,8cmMa2PUnvQ_30000_40000_harp_6,test_s,0,The object being played by the woman.,harp,music,Visual-Centric,NA
+948s7w-mFs8_457000_467000,948s7w-mFs8_457000_467000_razor_4,test_s,0,The initial sound-producing entity.,razor,machine,Audio-Centric,NA
+948s7w-mFs8_457000_467000,948s7w-mFs8_457000_467000_razor_6,test_s,0,The object emitting the most intense sound.,razor,machine,Audio-Centric,NA
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_girl_4,test_s,0,The object emitting the most intense sound.,girl,human,Audio-Centric,NA
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_girl_5,test_s,0,The object emitting sound through vocalization and ukulele play.,girl,human,AV-Grounded,NA
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_girl_6,test_s,0,The object grasping a ukulele.,girl,human,Visual-Centric,NA
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_ukulele_4,test_s,1,The object being played by a girl.,ukulele,music,Visual-Centric,NA
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_ukulele_5,test_s,1,The item held by the girl.,ukulele,music,Visual-Centric,NA
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_guzheng_4,test_s,3,The object being played by the woman seated on the right.,guzheng,music,Visual-Centric,NA
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_guzheng_5,test_s,3,The sounding object to the right of the pipa.,guzheng,music,AV-Grounded,NA
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_guzheng_6,test_s,3,The object emitting the lowest sound.,guzheng,music,Audio-Centric,Volume
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_pipa_4,test_s,0,The sounding object to the left of the guzheng.,pipa,music,AV-Grounded,NA
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_pipa_5,test_s,0,The inaugural sound-producing entity.,pipa,music,Audio-Centric,NA
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_pipa_6,test_s,0,The object emitting the most intense sound.,pipa,music,Audio-Centric,NA
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_guzheng_4,test_s,2,The object being played by the woman on the right.,guzheng,music,Visual-Centric,NA
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_guzheng_5,test_s,2,The sounding object to the right of the pipa.,guzheng,music,AV-Grounded,NA
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_guzheng_6,test_s,2,The object being played by the individual on the right.,guzheng,music,Visual-Centric,NA
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_pipa_4,test_s,0,The object being played by the woman on the left.,pipa,music,Visual-Centric,NA
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_pipa_5,test_s,0,The sounding object to the left of the guzheng.,pipa,music,AV-Grounded,NA
+AxjZti5_t94_90000_100000,AxjZti5_t94_90000_100000_pipa_6,test_s,0,The item being held by the individual on the left.,pipa,music,Visual-Centric,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_chair_4,test_s,9,The chair being occupied by the woman.,chair,static,Visual-Centric,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_chair_5,test_s,9,The chair being seated by the woman playing the harp.,chair,static,Visual-Centric,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_chair_6,test_s,9,The chair being occupied by a woman.,chair,static,Visual-Centric,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_harp_4,test_s,1,The object being played by the woman.,harp,music,Visual-Centric,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_harp_5,test_s,1,The sounding object to the left of the woman wearing glasses.,harp,music,AV-Grounded,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_harp_6,test_s,3,The perpetual noise-emitting entity.,harp,music,Audio-Centric,NA
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_clarinet_4,test_s,0,The object emitting the most intense sound.,clarinet,music,Audio-Centric,NA
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_clarinet_5,test_s,0,The object producing a faster rhythm than the piano.,clarinet,music,AV-Grounded,NA
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_clarinet_6,test_s,0,The object being played by a standing man.,clarinet,music,Visual-Centric,NA
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_piano_4,test_s,4,The object emitting the lowest sound.,piano,music,Audio-Centric,Volume
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_piano_5,test_s,4,The object producing a slower rhythm than the clarinet.,piano,music,AV-Grounded,NA
+CPiOGMl59L4_30000_40000,CPiOGMl59L4_30000_40000_guitar_4,test_s,0,The object being played by the man.,guitar,music,Visual-Centric,NA
+CPiOGMl59L4_30000_40000,CPiOGMl59L4_30000_40000_man_4,test_s,1,The object emitting sound through vocalization and instrumental play.,man,human,Audio-Centric,NA
+CPiOGMl59L4_30000_40000,CPiOGMl59L4_30000_40000_man_6,test_s,1,The sounding object holding the guitar.,man,human,AV-Grounded,NA
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_clarinet_5,test_s,0,The sounding entity positioned in front of the piano.,clarinet,music,AV-Grounded,NA
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_clarinet_6,test_s,0,The volume of the object gradually increases over time.,clarinet,music,Audio-Centric,Volume
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_piano_4,test_s,4,The object emitting a lower sound than the clarinet.,piano,music,AV-Grounded,NA
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_piano_5,test_s,4,The object being played by the woman_producing sound.,piano,music,AV-Grounded,NA
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_piano_6,test_s,4,The sounding entity situated behind the man.,piano,music,AV-Grounded,NA
+CpCubAYD3ic_225000_235000,CpCubAYD3ic_225000_235000_man_4,test_s,0,The object emitting sound through speech and razor usage.,man,human,AV-Grounded,NA
+CpCubAYD3ic_225000_235000,CpCubAYD3ic_225000_235000_razor_4,test_s,1,The object following the man in sound emission.,razor,machine,AV-Grounded,NA
+CpCubAYD3ic_225000_235000,CpCubAYD3ic_225000_235000_razor_5,test_s,1,The object succeeding the man in sound emission.,razor,machine,AV-Grounded,NA
+CpCubAYD3ic_225000_235000,CpCubAYD3ic_225000_235000_razor_6,test_s,1,The object positioned behind the sounding man.,razor,machine,AV-Grounded,NA
+D7ooQu528mk_30000_40000,D7ooQu528mk_30000_40000_keyboard_4,test_s,0,The object emitting sound through tapping by individuals.,keyboard,machine,Audio-Centric,NA
+D7ooQu528mk_30000_40000,D7ooQu528mk_30000_40000_keyboard_5,test_s,0,The source of the audio.,keyboard,machine,Audio-Centric,NA
+D7ooQu528mk_30000_40000,D7ooQu528mk_30000_40000_keyboard_6,test_s,0,The perpetual noise-emitting object.,keyboard,machine,Audio-Centric,NA
+D8H9mRHTvso_30000_40000,D8H9mRHTvso_30000_40000_clarinet_4,test_s,3,The sounding entity to the left of the piano.,clarinet,music,AV-Grounded,NA
+D8H9mRHTvso_30000_40000,D8H9mRHTvso_30000_40000_clarinet_5,test_s,3,The object being played by the man wearing glasses_emitting sound.,clarinet,music,AV-Grounded,NA
+D8H9mRHTvso_30000_40000,D8H9mRHTvso_30000_40000_clarinet_6,test_s,3,The sounding entity near the man.,clarinet,music,AV-Grounded,NA
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_4,test_s,1,The object with the longest duration of sound.,clock,machine,Audio-Centric,Temporal
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_5,test_s,1,The source of the audio.,clock,machine,Audio-Centric,NA
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_6,test_s,1,The object emitting the most intense sound.,clock,machine,Audio-Centric,NA
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_ukulele_4,test_s,1,The object with the longest duration of sound.,ukulele,music,Audio-Centric,Temporal
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_ukulele_5,test_s,1,The perpetual noise-emitting object.,ukulele,music,Audio-Centric,NA
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_woman_4,test_s,0,The object with the shortest duration of sound.,woman,human,Audio-Centric,Temporal
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_woman_5,test_s,0,The object with a shorter duration of sound than the ukulele.,woman,human,AV-Grounded,NA
+EQWvv8WbU04_22000_32000,EQWvv8WbU04_22000_32000_marimba_4,test_s,1,The object being played by the man_producing sound.,marimba,music,AV-Grounded,NA
+EQWvv8WbU04_22000_32000,EQWvv8WbU04_22000_32000_marimba_5,test_s,1,The object being struck with sticks_emitting sound.,marimba,music,AV-Grounded,NA
+EQWvv8WbU04_22000_32000,EQWvv8WbU04_22000_32000_marimba_6,test_s,1,The sounding entity positioned in front of the man.,marimba,music,AV-Grounded,NA
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_clarinet_4,test_s,2,The object emitting the most intense sound.,clarinet,music,Audio-Centric,NA
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_clarinet_5,test_s,2,The object being played by the woman with long hair_producing sound.,clarinet,music,AV-Grounded,NA
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_clarinet_6,test_s,2,The object with a shorter duration of sound than the piano.,clarinet,music,AV-Grounded,NA
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_piano_4,test_s,0,The object with the longest duration of sound.,piano,music,Audio-Centric,Temporal
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_piano_5,test_s,0,The object being played by the woman with short hair_emitting sound.,piano,music,AV-Grounded,NA
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_piano_6,test_s,0,The sounding entity situated behind the clarinet.,piano,music,AV-Grounded,NA
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_flute_5,test_s,2,The object preceding the ukulele in sound emission.,flute,music,AV-Grounded,NA
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_flute_6,test_s,2,The tempo of the object gradually decreases over time.,flute,music,Audio-Centric,Rhythm
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_ukulele_5,test_s,3,The object following the flute in sound emission.,ukulele,music,AV-Grounded,NA
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_ukulele_6,test_s,3,The perpetual noise-emitting object.,ukulele,music,Audio-Centric,NA
+EnMdx6V5e6A_22000_32000,EnMdx6V5e6A_22000_32000_hair-dryer_4,test_s,0,The source of the audio.,hair-dryer,machine,Audio-Centric,NA
+EnMdx6V5e6A_22000_32000,EnMdx6V5e6A_22000_32000_hair-dryer_5,test_s,0,The perpetual noise-emitting object.,hair-dryer,machine,Audio-Centric,NA
+EnMdx6V5e6A_22000_32000,EnMdx6V5e6A_22000_32000_hair-dryer_6,test_s,0,The woman holding the hair-dryer.,hair-dryer,machine,Visual-Centric,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_cello_5,test_s,1,The object emitting a louder sound than the piano.,cello,music,AV-Grounded,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_cello_6,test_s,1,The object with a longer duration of sound than the piano.,cello,music,AV-Grounded,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_piano_5,test_s,0,The initial sound-producing entity.,piano,music,Audio-Centric,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_piano_6,test_s,0,The object emitting intermittent sound.,piano,music,Audio-Centric,NA
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_clock_4,test_s,0,The initial sound-producing entity.,clock,machine,Audio-Centric,NA
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_clock_5,test_s,0,The clock positioned in front of the couch.,clock,machine,Visual-Centric,NA
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_clock_6,test_s,0,The object emitting the lowest sound.,clock,machine,Audio-Centric,Volume
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_couch_5,test_s,1,The couch positioned behind a clock.,couch,static,Visual-Centric,NA
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_couch_6,test_s,1,The object positioned behind the sounding clock.,couch,static,AV-Grounded,NA
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_ukulele_4,test_s,1,The object with the fastest rhythm.,ukulele,music,Audio-Centric,Rhythm
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_ukulele_5,test_s,1,The perpetual noise-emitting object.,ukulele,music,Audio-Centric,NA
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_ukulele_6,test_s,1,The sounding entity near the woman.,ukulele,music,AV-Grounded,NA
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_woman_4,test_s,0,The object emitting sound through vocalization.,woman,human,Audio-Centric,NA
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_woman_5,test_s,0,The woman engaged in singing and playing a musical instrument.,woman,human,AV-Grounded,NA
+J4VeWujsLJg_32000_42000,J4VeWujsLJg_32000_42000_keyboard_4,test_s,0,The perpetually sounding object.,keyboard,machine,Audio-Centric,NA
+J4VeWujsLJg_32000_42000,J4VeWujsLJg_32000_42000_keyboard_5,test_s,0,The entity with the lengthiest duration of sound.,keyboard,machine,AV-Grounded,NA
+J4VeWujsLJg_32000_42000,J4VeWujsLJg_32000_42000_keyboard_6,test_s,0,The object emitting sound through being tapped by a person.,keyboard,machine,AV-Grounded,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_flute_4,test_s,2,The entity producing the most intense sound.,flute,music,Audio-Centric,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_flute_5,test_s,2,The object being played by a woman.,flute,music,Visual-Centric,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_flute_6,test_s,2,The sounding entity to the right of the ukulele.,flute,music,AV-Grounded,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_ukulele_4,test_s,3,The sounding entity to the left of the flute.,ukulele,music,AV-Grounded,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_ukulele_5,test_s,3,The object being played by a man.,ukulele,music,Visual-Centric,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_ukulele_6,test_s,3,The sounding entity in front of the man.,ukulele,music,AV-Grounded,NA
+K3_JNw7Jqyw_70000_80000,K3_JNw7Jqyw_70000_80000_flute_4,test_s,0,The source of the sound.,flute,music,Audio-Centric,NA
+K3_JNw7Jqyw_70000_80000,K3_JNw7Jqyw_70000_80000_flute_5,test_s,0,The perpetually sounding entity.,flute,music,Audio-Centric,NA
+K3_JNw7Jqyw_70000_80000,K3_JNw7Jqyw_70000_80000_flute_6,test_s,0,The object emitting sound through being played by the man.,flute,music,AV-Grounded,NA
+LIUU1ZmIljc_270000_280000,LIUU1ZmIljc_270000_280000_marimba_4,test_s,5,The entity producing a faster rhythm than the piano.,marimba,music,AV-Grounded,NA
+LIUU1ZmIljc_270000_280000,LIUU1ZmIljc_270000_280000_marimba_5,test_s,5,The entity with the swiftest rhythm.,marimba,music,Audio-Centric,Rhythm
+LIUU1ZmIljc_270000_280000,LIUU1ZmIljc_270000_280000_marimba_6,test_s,5,The object being played by a standing woman.,marimba,music,Visual-Centric,NA
+LIUU1ZmIljc_480000_490000,LIUU1ZmIljc_480000_490000_marimba_4,test_s,3,The entity producing the most intense sound.,marimba,music,Audio-Centric,NA
+LIUU1ZmIljc_480000_490000,LIUU1ZmIljc_480000_490000_marimba_5,test_s,3,The entity emitting a louder sound than the piano.,marimba,music,AV-Grounded,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_girl_4,test_s,0,The entity producing sound through singing and guitar play.,girl,human,AV-Grounded,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_girl_5,test_s,0,The entity with the lengthiest duration of sound.,girl,human,AV-Grounded,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_girl_6,test_s,0,The object emitting sound through singing.,girl,human,Audio-Centric,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_ukulele_4,test_s,1,The sounding entity in front of the girl.,ukulele,music,AV-Grounded,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_ukulele_5,test_s,1,The object being played by the girl.,ukulele,music,Visual-Centric,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_ukulele_6,test_s,1,The entity grasped by the girl.,ukulele,music,Visual-Centric,NA
+LxIi6zy5zJ4_0_10000,LxIi6zy5zJ4_0_10000_cat_4,test_s,0,The cat displaying three different colors of fur.,cat,animal,Visual-Centric,NA
+LxIi6zy5zJ4_0_10000,LxIi6zy5zJ4_0_10000_cat_6,test_s,0,The initial sound-producing object.,cat,animal,Audio-Centric,NA
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_car_4,test_s,1,The object positioned behind the cat.,car,machine,Visual-Centric,NA
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_car_6,test_s,1,The car appearing throughout the entire video.,car,machine,Visual-Centric,NA
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_cat_4,test_s,0,The inaugural sound-producing object.,cat,animal,Audio-Centric,NA
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_cat_6,test_s,0,The source of the audio.,cat,animal,Audio-Centric,NA
+M6vnA5H5R1M_85000_95000,M6vnA5H5R1M_85000_95000_table_4,test_s,0,The object positioned behind the sounding erhu.,table,static,AV-Grounded,NA
+M6vnA5H5R1M_85000_95000,M6vnA5H5R1M_85000_95000_table_6,test_s,0,The entity with a computer atop it.,table,static,Visual-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_guitar_6,test_s,2,The larger_brown-toned guitar.,guitar,music,AV-Grounded,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_man_4,test_s,0,The entity producing sound through ukulele play.,man,human,AV-Grounded,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_man_5,test_s,0,The bespectacled man near The source of the sound.,man,human,AV-Grounded,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_man_6,test_s,0,The man strumming the ukulele.,man,human,Visual-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_ukulele_4,test_s,1,The continuously sounding object.,ukulele,music,Audio-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_ukulele_5,test_s,1,The sounding entity near the man.,ukulele,music,AV-Grounded,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_ukulele_6,test_s,1,The continuously sounding object.,ukulele,music,Audio-Centric,NA
+Maa21OL-40Q_20000_30000,Maa21OL-40Q_20000_30000_marimba_5,test_s,0,The sounding entity to the left of the harp.,marimba,music,AV-Grounded,NA
+OMYuLiqSUxE_180000_190000,OMYuLiqSUxE_180000_190000_clarinet_4,test_s,0,The perpetually sounding object.,clarinet,music,Audio-Centric,NA
+OMYuLiqSUxE_180000_190000,OMYuLiqSUxE_180000_190000_clarinet_5,test_s,0,The entity producing sound through being played by the man.,clarinet,music,AV-Grounded,NA
+OMYuLiqSUxE_180000_190000,OMYuLiqSUxE_180000_190000_clarinet_6,test_s,0,The entity producing sound through being played by the standing man.,clarinet,music,AV-Grounded,NA
+OMYuLiqSUxE_30000_40000,OMYuLiqSUxE_30000_40000_clarinet_5,test_s,0,The perpetually sounding object.,clarinet,music,Audio-Centric,NA
+OMYuLiqSUxE_30000_40000,OMYuLiqSUxE_30000_40000_clarinet_6,test_s,0,The entity producing sound through being played by the standing man.,clarinet,music,AV-Grounded,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_4,test_s,0,The source of the sound.,vacuum-cleaner,machine,Audio-Centric,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_5,test_s,0,The perpetually sounding object.,vacuum-cleaner,machine,Audio-Centric,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_6,test_s,0,The entity emitting the most intense sound.,vacuum-cleaner,machine,Audio-Centric,NA
+Pg2qk3mNSoc_66000_76000,Pg2qk3mNSoc_66000_76000_guitar_4,test_s,0,The entity producing sound through being played by the man dressed in blue.,guitar,music,AV-Grounded,NA
+Pg2qk3mNSoc_66000_76000,Pg2qk3mNSoc_66000_76000_handpan_4,test_s,2,The entity producing sound through being played by the man seated by the window.,handpan,music,AV-Grounded,NA
+Pg2qk3mNSoc_66000_76000,Pg2qk3mNSoc_66000_76000_handpan_5,test_s,2,The entity producing sound through being played by the seated man.,handpan,music,AV-Grounded,NA
+Pg2qk3mNSoc_66000_76000,Pg2qk3mNSoc_66000_76000_handpan_6,test_s,2,The sounding entity on the legs of the seated man.,handpan,music,AV-Grounded,NA
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_man_4,test_s,0,The entity producing sound through using a saw.,man,human,AV-Grounded,NA
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_man_5,test_s,0,The entity following the saw in sound production.,man,human,AV-Grounded,NA
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_man_6,test_s,0,The entity producing sound through speaking and using a saw.,man,human,AV-Grounded,NA
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_saw_5,test_s,1,The sound-producing entity at the begining.,saw,machine,Audio-Centric,Temporal
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_saw_6,test_s,1,The continuously sounding object.,saw,machine,Audio-Centric,NA
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_cello_4,test_s,1,The entity producing the shortest sound duration.,cello,music,Audio-Centric,Temporal
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_cello_5,test_s,1,The entity producing sound through being played by the man on the right.,cello,music,AV-Grounded,NA
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_cello_6,test_s,1,The entity held by the man on the right.,cello,music,Visual-Centric,NA
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_saxophone_4,test_s,0,The entity producing the swiftest rhythm.,saxophone,music,Audio-Centric,Rhythm
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_saxophone_5,test_s,0,The entity producing sound through being played by the man on the left.,saxophone,music,AV-Grounded,NA
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_saxophone_6,test_s,0,The entity held by the man on the left.,saxophone,music,Visual-Centric,NA
+QMj7FbST_v0_0_10000,QMj7FbST_v0_0_10000_accordion_4,test_s,0,The object being played by the man.,accordion,music,Visual-Centric,NA
+QMj7FbST_v0_0_10000,QMj7FbST_v0_0_10000_accordion_6,test_s,0,The object that produces sound continuously.,accordion,music,Audio-Centric,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_chair_4,test_s,0,The object positioned to the right of the sounding marimba.,chair,static,AV-Grounded,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_chair_5,test_s,0,The chair consistently visible throughout the video.,chair,static,Visual-Centric,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_chair_6,test_s,0,The object to the right of The source of the sound.,chair,static,AV-Grounded,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_marimba_5,test_s,1,The initial sound-producing object.,marimba,music,Audio-Centric,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_marimba_6,test_s,1,The object producing sound through being struck with sticks.,marimba,music,AV-Grounded,NA
+QfQGMj0Mpes_25000_35000,QfQGMj0Mpes_25000_35000_man_4,test_s,0,The man clad in black clothes and playing the musical instrument.,man,human,Visual-Centric,NA
+QfQGMj0Mpes_25000_35000,QfQGMj0Mpes_25000_35000_man_5,test_s,0,The object producing sound through singing and playing the ukulele.,man,human,AV-Grounded,NA
+QfQGMj0Mpes_25000_35000,QfQGMj0Mpes_25000_35000_ukulele_4,test_s,1,The object producing sound through being played by the singing man.,ukulele,music,AV-Grounded,NA
+QfQGMj0Mpes_25000_35000,QfQGMj0Mpes_25000_35000_ukulele_5,test_s,1,The object being played by the man.,ukulele,music,Visual-Centric,NA
+Ru7m8PyMlVM_120000_130000,Ru7m8PyMlVM_120000_130000_clock_4,test_s,2,The object with the fastest rhythm.,clock,machine,Audio-Centric,Rhythm
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_man_4,test_s,0,The object with a louder sound than the razor.,man,human,AV-Grounded,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_man_5,test_s,0,The object with a shorter sound duration than the razor.,man,human,AV-Grounded,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_4,test_s,1,The object that produces sound continuously.,razor,machine,Audio-Centric,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_5,test_s,1,The initial sound-producing object.,razor,machine,Audio-Centric,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_6,test_s,1,The object with the longest sound duration.,razor,machine,Audio-Centric,Temporal
+URUkK0bzULI_20000_30000,URUkK0bzULI_20000_30000_marimba_5,test_s,1,The object that produces sound continuously.,marimba,music,Audio-Centric,NA
+URUkK0bzULI_20000_30000,URUkK0bzULI_20000_30000_marimba_6,test_s,1,The object producing sound through being struck with sticks.,marimba,music,AV-Grounded,NA
+URZyjoh9lbc_500000_510000,URZyjoh9lbc_500000_510000_dog_4,test_s,0,The object next to the woman.,dog,animal,Visual-Centric,NA
+URZyjoh9lbc_500000_510000,URZyjoh9lbc_500000_510000_dog_6,test_s,0,The object to the left of the sounding woman.,dog,animal,AV-Grounded,NA
+URZyjoh9lbc_560000_570000,URZyjoh9lbc_560000_570000_chair_4,test_s,1,The object with a white cushion on it.,chair,static,Visual-Centric,NA
+URZyjoh9lbc_560000_570000,URZyjoh9lbc_560000_570000_chair_6,test_s,1,The chair positioned around the corner.,chair,static,Visual-Centric,NA
+UlYU9z7Y8jY_68000_78000,UlYU9z7Y8jY_68000_78000_marimba_5,test_s,1,The object that produces sound continuously.,marimba,music,Audio-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_girl_4,test_s,0,The object producing sound through singing.,girl,human,Audio-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_girl_5,test_s,0,The girl holding a ukulele.,girl,human,Visual-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_girl_6,test_s,0,The object producing sound through singing and ukulele playing.,girl,human,AV-Grounded,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_ukulele_4,test_s,1,The object being played by the girl.,ukulele,music,Visual-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_ukulele_6,test_s,1,The initial sound-producing object.,ukulele,music,Audio-Centric,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_girl_4,test_s,0,The initial sound-producing object.,girl,human,Audio-Centric,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_girl_5,test_s,0,The object producing sound through singing a song.,girl,human,Audio-Centric,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_girl_6,test_s,0,The object placed on the sofa.,girl,human,Visual-Centric,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_ukulele_4,test_s,1,The object producing sound after the girl.,ukulele,music,AV-Grounded,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_ukulele_5,test_s,1,The object with a longer sound duration than the girl.,ukulele,music,AV-Grounded,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_ukulele_6,test_s,1,The object being played by the girl.,ukulele,music,Visual-Centric,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_accordion_4,test_s,0,The object being played by the man.,accordion,music,Visual-Centric,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_accordion_5,test_s,0,The continual sound-producing object.,accordion,music,Audio-Centric,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_chair_5,test_s,2,The object beneath the sounding man playing accordion.,chair,static,AV-Grounded,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_chair_6,test_s,2,The object beneath the sounding accordion.,chair,static,AV-Grounded,NA
+WntoBYXpcF8_5000_15000,WntoBYXpcF8_5000_15000_boy_4,test_s,0,The object producing sound after the ukulele.,boy,human,AV-Grounded,NA
+WntoBYXpcF8_5000_15000,WntoBYXpcF8_5000_15000_boy_5,test_s,0,The object producing sound through ukulele playing and singing.,boy,human,AV-Grounded,NA
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_4,test_s,0,The continual sound-producing object.,clock,machine,Audio-Centric,NA
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_5,test_s,0,The object producing the loudest sound.,clock,machine,Audio-Centric,Volume
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_6,test_s,0,The object producing the longest sound duration.,clock,machine,Audio-Centric,Temporal
+YAW2vMKV9pw_50000_60000,YAW2vMKV9pw_50000_60000_keyboard_4,test_s,0,The object producing the fastest rhythm.,keyboard,machine,Audio-Centric,Rhythm
+YAW2vMKV9pw_50000_60000,YAW2vMKV9pw_50000_60000_keyboard_6,test_s,0,The object being tapped by the man.,keyboard,machine,Visual-Centric,NA
+YAW2vMKV9pw_50000_60000,YAW2vMKV9pw_50000_60000_table_6,test_s,1,The object beneath the sounding keyboard.,table,static,AV-Grounded,NA
+ZLQy1AM27U4_1000_11000,ZLQy1AM27U4_1000_11000_boy_4,test_s,0,The object producing sound through singing.,boy,human,Audio-Centric,NA
+ZU0JSxWk1Po_16000_26000,ZU0JSxWk1Po_16000_26000_guzheng_4,test_s,1,The object being played by the woman on the right.,guzheng,music,Visual-Centric,NA
+ZU0JSxWk1Po_16000_26000,ZU0JSxWk1Po_16000_26000_guzheng_5,test_s,1,The sounding object to the right of the pipa.,guzheng,music,AV-Grounded,NA
+ZU0JSxWk1Po_16000_26000,ZU0JSxWk1Po_16000_26000_pipa_4,test_s,0,The object being played by the woman on the left.,pipa,music,Visual-Centric,NA
+ZU0JSxWk1Po_2000_12000,ZU0JSxWk1Po_2000_12000_guzheng_4,test_s,1,The object being played by the woman on the right.,guzheng,music,Visual-Centric,NA
+ZU0JSxWk1Po_2000_12000,ZU0JSxWk1Po_2000_12000_guzheng_5,test_s,1,The sounding object to the right of the pipa.,guzheng,music,AV-Grounded,NA
+ZU0JSxWk1Po_2000_12000,ZU0JSxWk1Po_2000_12000_guzheng_6,test_s,1,The object being played by the woman wearing trousers.,guzheng,music,Visual-Centric,NA
+ZU0JSxWk1Po_2000_12000,ZU0JSxWk1Po_2000_12000_pipa_4,test_s,0,The object being played by the woman on the left.,pipa,music,Visual-Centric,NA
+ZU0JSxWk1Po_2000_12000,ZU0JSxWk1Po_2000_12000_pipa_6,test_s,0,The object being played by the woman wearing shorts.,pipa,music,Visual-Centric,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_boy_4,test_s,1,The object producing sound through ukulele playing and singing.,boy,human,AV-Grounded,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_boy_5,test_s,1,The person wearing black clothes.,boy,human,Visual-Centric,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_boy_6,test_s,1,The initial sound-producing object.,boy,human,Audio-Centric,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_ukulele_4,test_s,0,The object being played by the boy.,ukulele,music,Visual-Centric,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_ukulele_6,test_s,0,The object with a shorter sound duration than the boy.,ukulele,music,AV-Grounded,NA
+aZenX0O9A7A_91000_101000,aZenX0O9A7A_91000_101000_bass_4,test_s,2,The object being played by the man.,bass,music,Visual-Centric,NA
+aZenX0O9A7A_91000_101000,aZenX0O9A7A_91000_101000_bass_5,test_s,0,The object producing the fastest rhythm.,bass,music,Audio-Centric,Rhythm
+aZenX0O9A7A_91000_101000,aZenX0O9A7A_91000_101000_bass_6,test_s,0,The instrument emitting sound as the woman plays it.,bass,music,AV-Grounded,NA
+bOk44oZePqw_290000_300000,bOk44oZePqw_290000_300000_hair-dryer_4,test_s,1,The object with the longest duration of sound.,hair-dryer,machine,Audio-Centric,Temporal
+bOk44oZePqw_290000_300000,bOk44oZePqw_290000_300000_hair-dryer_5,test_s,1,The item creating sound while held by the man.,hair-dryer,machine,AV-Grounded,NA
+bcGfmy0X-CQ_30000_40000,bcGfmy0X-CQ_30000_40000_chair_4,test_s,0,The chair situated to the right of the man.,chair,static,Visual-Centric,NA
+bcGfmy0X-CQ_30000_40000,bcGfmy0X-CQ_30000_40000_chair_6,test_s,1,The chair occupied by the bespectacled man.,chair,static,Visual-Centric,NA
+blcLDWUs3Os_30000_40000,blcLDWUs3Os_30000_40000_marimba_4,test_s,0,The sounding object situated ahead of the man.,marimba,music,AV-Grounded,NA
+blcLDWUs3Os_30000_40000,blcLDWUs3Os_30000_40000_marimba_5,test_s,0,The instrument being played by the man_creating sound.,marimba,music,AV-Grounded,NA
+blcLDWUs3Os_30000_40000,blcLDWUs3Os_30000_40000_marimba_6,test_s,0,The instrument producing sound_played by the man in black.,marimba,music,AV-Grounded,NA
+c3enHqIWN3c_20000_30000,c3enHqIWN3c_20000_30000_ukulele_4,test_s,0,The source of the sound.,ukulele,music,Audio-Centric,NA
+c3enHqIWN3c_20000_30000,c3enHqIWN3c_20000_30000_ukulele_5,test_s,0,The continuously sounding object.,ukulele,music,Audio-Centric,NA
+c3enHqIWN3c_20000_30000,c3enHqIWN3c_20000_30000_ukulele_6,test_s,0,The object being played by the individuals_producing sound.,ukulele,music,AV-Grounded,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_clarinet_4,test_s,0,The instrument played by the man_producing sound.,clarinet,music,AV-Grounded,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_clarinet_5,test_s,0,The volume of the object increases gradually.,clarinet,music,Audio-Centric,Volume
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_clarinet_6,test_s,0,The clarinet positioned in front of the sounding piano.,clarinet,music,AV-Grounded,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_man_4,test_s,3,The instrument creating sound through clarinet play.,man,human,AV-Grounded,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_piano_4,test_s,2,The instrument being played by the woman_emitting sound.,piano,music,AV-Grounded,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_piano_5,test_s,2,The volume of the object decreases gradually.,piano,music,Audio-Centric,Volume
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_piano_6,test_s,2,The piano played by a woman.,piano,music,Visual-Centric,NA
+dk_xhLkWyDo_30000_40000,dk_xhLkWyDo_30000_40000_piano_4,test_s,1,The instrument being played by the woman_emitting sound.,piano,music,AV-Grounded,NA
+dk_xhLkWyDo_30000_40000,dk_xhLkWyDo_30000_40000_piano_5,test_s,1,The sounding object to the left of the woman.,piano,music,AV-Grounded,NA
+dk_xhLkWyDo_30000_40000,dk_xhLkWyDo_30000_40000_woman_5,test_s,0,The object singing a melody and playing the piano.,woman,human,AV-Grounded,NA
+ds3RKnNB-cY_8000_18000,ds3RKnNB-cY_8000_18000_couch_6,test_s,1,The sofa occupied by the man and the woman.,couch,static,Visual-Centric,NA
+ds3RKnNB-cY_8000_18000,ds3RKnNB-cY_8000_18000_hair-dryer_4,test_s,0,The perpetually sounding object.,hair-dryer,machine,Audio-Centric,NA
+ds3RKnNB-cY_8000_18000,ds3RKnNB-cY_8000_18000_hair-dryer_6,test_s,0,The object being held by the woman_producing sound.,hair-dryer,machine,AV-Grounded,NA
+eK12jfQSnRQ_90000_100000,eK12jfQSnRQ_90000_100000_cello_4,test_s,1,The instrument being played by the woman_generating sound.,cello,music,AV-Grounded,NA
+eK12jfQSnRQ_90000_100000,eK12jfQSnRQ_90000_100000_cello_5,test_s,1,The sounding item close to the woman.,cello,music,AV-Grounded,NA
+eK12jfQSnRQ_90000_100000,eK12jfQSnRQ_90000_100000_cello_6,test_s,1,The sounding object to the left of the saxophone.,cello,music,AV-Grounded,NA
+eK12jfQSnRQ_90000_100000,eK12jfQSnRQ_90000_100000_saxophone_4,test_s,0,The instrument being played by the man_emitting sound.,saxophone,music,AV-Grounded,NA
+eK12jfQSnRQ_90000_100000,eK12jfQSnRQ_90000_100000_saxophone_6,test_s,0,The sounding object to the right of the cello.,saxophone,music,AV-Grounded,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_boy_4,test_s,0,The object singing and playing the ukulele.,boy,human,AV-Grounded,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_boy_5,test_s,0,The object performing a song and playing the ukulele.,boy,human,Visual-Centric,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_boy_6,test_s,0,The item seated on the chair.,boy,human,Visual-Centric,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_ukulele_4,test_s,1,The object being played by the boy_emitting sound.,ukulele,music,AV-Grounded,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_ukulele_5,test_s,1,The object with the deepest tone.,ukulele,music,Audio-Centric,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_ukulele_6,test_s,1,The item held by the boy.,ukulele,music,Visual-Centric,NA
+k7hhqVlTUvM_150000_160000,k7hhqVlTUvM_150000_160000_cat_4,test_s,0,The object emitting sound while consuming meat.,cat,animal,Audio-Centric,NA
+k7hhqVlTUvM_150000_160000,k7hhqVlTUvM_150000_160000_cat_5,test_s,0,The cat engaged in eating.,cat,animal,Visual-Centric,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_girl_4,test_s,0,The object vocalizing and playing simultaneously.,girl,human,AV-Grounded,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_girl_5,test_s,0,The object speaking and playing the ukulele.,girl,human,AV-Grounded,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_girl_6,test_s,0,The item with the shortest sound duration.,girl,human,Audio-Centric,Temporal
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_ukulele_4,test_s,1,The initial sound-emitting object.,ukulele,music,Audio-Centric,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_ukulele_5,test_s,1,The instrument being played by the girl_producing sound.,ukulele,music,AV-Grounded,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_ukulele_6,test_s,1,The item with the longest sound duration.,ukulele,music,Audio-Centric,Temporal
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_girl_4,test_s,0,The initial sound-emitting object.,girl,human,Audio-Centric,NA
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_girl_5,test_s,0,The object vocalizing and playing the ukulele.,girl,human,AV-Grounded,NA
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_girl_6,test_s,0,The girl engaging in conversation while playing the ukulele.,girl,human,Visual-Centric,NA
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_ukulele_4,test_s,1,The instrument being played by a girl_producing sound.,ukulele,music,AV-Grounded,NA
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_ukulele_5,test_s,1,The item held by the girl.,ukulele,music,Visual-Centric,NA
+kNVFsDnePrM_30000_40000,kNVFsDnePrM_30000_40000_ukulele_5,test_s,1,The instrument being played by the woman_emitting sound.,ukulele,music,AV-Grounded,NA
+kNVFsDnePrM_30000_40000,kNVFsDnePrM_30000_40000_woman_5,test_s,0,The object emitting sound through singing.,woman,human,Audio-Centric,NA
+l5bjljDHFK0_67000_77000,l5bjljDHFK0_67000_77000_guzheng_4,test_s,0,The perpetually sounding object.,guzheng,music,Audio-Centric,NA
+l5bjljDHFK0_67000_77000,l5bjljDHFK0_67000_77000_guzheng_5,test_s,0,The instrument being played by the woman_emitting sound.,guzheng,music,AV-Grounded,NA
+lzzMHoi3r2w_50000_60000,lzzMHoi3r2w_50000_60000_marimba_4,test_s,2,The perpetually sounding object.,marimba,music,Audio-Centric,NA
+lzzMHoi3r2w_50000_60000,lzzMHoi3r2w_50000_60000_marimba_6,test_s,2,The instrument being played by the people_emitting sound.,marimba,music,AV-Grounded,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_boy_4,test_s,0,The object producing sound through speaking and playing the ukulele.,boy,human,AV-Grounded,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_boy_5,test_s,0,The initial sound-producing object.,boy,human,Audio-Centric,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_boy_6,test_s,0,The ukulele's holder produced resonant tones.,boy,human,AV-Grounded,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_ukulele_4,test_s,1,Adjacent to the boy_the sounding instrument stood.,ukulele,music,AV-Grounded,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_ukulele_5,test_s,1,The final item to emit a sound.,ukulele,music,Audio-Centric,Temporal
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_ukulele_6,test_s,1,The boy played the instrument_creating sound.,ukulele,music,AV-Grounded,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_cello_4,test_s,1,Controlled by the man at the center_the instrument resounded.,cello,music,AV-Grounded,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_cello_5,test_s,1,The man with long hair played the instrument.,cello,music,Visual-Centric,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_cello_6,test_s,1,The cello remained silent.,cello,music,AV-Grounded,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_saxophone_4,test_s,2,Played by the man on the left_the instrument sounded.,saxophone,music,AV-Grounded,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_saxophone_5,test_s,0,Played by the man on the right_the instrument reverberated.,saxophone,music,Visual-Centric,NA
+p2u4OJKqMxE_130000_140000,p2u4OJKqMxE_130000_140000_saxophone_6,test_s,2,Controlled by the person farthest to the left_the instrument echoed.,saxophone,music,Visual-Centric,NA
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_cello_4,test_s,2,The woman played the instrument.,cello,music,Visual-Centric,NA
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_cello_5,test_s,1,Adjacent to the woman_the sounding object rested.,cello,music,AV-Grounded,NA
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_cello_6,test_s,1,The instrument with the lengthiest sustained sound.,cello,music,AV-Grounded,NA
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_saxophone_4,test_s,0,Played by the man_the instrument sounded.,saxophone,music,AV-Grounded,NA
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_saxophone_5,test_s,0,Close to the man_the sounding object stood.,saxophone,music,AV-Grounded,NA
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_saxophone_6,test_s,0,The instrument with the shortest sustained sound.,saxophone,music,Audio-Centric,Temporal
+pG1aSAUbf4I_150000_160000,pG1aSAUbf4I_150000_160000_handpan_4,test_s,0,Near the man in the black hat_the sounding object rested.,handpan,music,AV-Grounded,NA
+pG1aSAUbf4I_150000_160000,pG1aSAUbf4I_150000_160000_handpan_5,test_s,0,A man in a black hat played the handpan.,handpan,music,Visual-Centric,NA
+pG1aSAUbf4I_150000_160000,pG1aSAUbf4I_150000_160000_handpan_6,test_s,1,Positioned on the legs of the man on the right_the sounding object sat.,handpan,music,AV-Grounded,NA
+pIp-fSFvipo_235000_245000,pIp-fSFvipo_235000_245000_vacuum-cleaner_4,test_s,0,A sounding object emitted sound continuously.,vacuum-cleaner,machine,Audio-Centric,NA
+pIp-fSFvipo_235000_245000,pIp-fSFvipo_235000_245000_vacuum-cleaner_5,test_s,0,The instrument with perpetual sound production.,vacuum-cleaner,machine,Audio-Centric,NA
+pIp-fSFvipo_235000_245000,pIp-fSFvipo_235000_245000_vacuum-cleaner_6,test_s,0,The instrument with the lengthiest sustained sound.,vacuum-cleaner,machine,AV-Grounded,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_girl_4,test_s,0,Emitting sound_the object sang a song.,girl,human,Audio-Centric,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_girl_5,test_s,0,Positioned behind the ukulele_the sounding object stood.,girl,human,AV-Grounded,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_girl_6,test_s,0,Played and sung by the girl_the instrument resounded.,girl,human,AV-Grounded,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_ukulele_4,test_s,1,Played by the girl_the sounding object sounded.,ukulele,music,AV-Grounded,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_ukulele_5,test_s,1,In front of the singing girl_the sounding object stood.,ukulele,music,AV-Grounded,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_ukulele_6,test_s,1,Ahead of the girl_the sounding object stood.,ukulele,music,AV-Grounded,NA
+qYtrnr4chfU_2000_12000,qYtrnr4chfU_2000_12000_marimba_4,test_s,0,A sounding object emitted sound continuously.,marimba,music,Audio-Centric,NA
+qYtrnr4chfU_2000_12000,qYtrnr4chfU_2000_12000_marimba_5,test_s,0,Played by the men_the instrument resounded.,marimba,music,AV-Grounded,NA
+qYtrnr4chfU_2000_12000,qYtrnr4chfU_2000_12000_marimba_6,test_s,0,The instrument with perpetual sound production.,marimba,music,Audio-Centric,NA
+r4NdM595K5c_40000_50000,r4NdM595K5c_40000_50000_flute_4,test_s,2,Adjacent to the guitar_the sounding object stood.,flute,music,AV-Grounded,NA
+r4NdM595K5c_40000_50000,r4NdM595K5c_40000_50000_flute_5,test_s,2,The instrument with the lengthiest sustained sound.,flute,music,AV-Grounded,NA
+r4NdM595K5c_40000_50000,r4NdM595K5c_40000_50000_flute_6,test_s,2,Played by the man dressed in black_the instrument resounded.,flute,music,AV-Grounded,NA
+r4NdM595K5c_40000_50000,r4NdM595K5c_40000_50000_guitar_4,test_s,0,To the right of the flute_the sounding object stood.,guitar,music,AV-Grounded,NA
+rNqsEu5o3q0_0_10000,rNqsEu5o3q0_0_10000_clock_4,test_s,0,The instrument with perpetual sound production.,clock,machine,Audio-Centric,NA
+rNqsEu5o3q0_0_10000,rNqsEu5o3q0_0_10000_clock_5,test_s,0,A sounding object emitted sound continuously.,clock,machine,Audio-Centric,NA
+rNqsEu5o3q0_0_10000,rNqsEu5o3q0_0_10000_clock_6,test_s,0,The sounding object rested on the table.,clock,machine,AV-Grounded,NA
+rUuwFzXrrM8_250000_260000,rUuwFzXrrM8_250000_260000_hair-dryer_4,test_s,1,Supported by a man_the object emitted sound.,hair-dryer,machine,AV-Grounded,NA
+rUuwFzXrrM8_250000_260000,rUuwFzXrrM8_250000_260000_hair-dryer_5,test_s,1,Producing sound after the spoken word_the object sounded.,hair-dryer,machine,Audio-Centric,Temporal
+rUuwFzXrrM8_250000_260000,rUuwFzXrrM8_250000_260000_hair-dryer_6,test_s,1,The object with a longer duration of sound than the man.,hair-dryer,machine,AV-Grounded,NA
+sFAMC_KKp_g_30000_40000,sFAMC_KKp_g_30000_40000_hair-dryer_4,test_s,0,A sounding object emitted sound continuously.,hair-dryer,machine,Audio-Centric,NA
+sFAMC_KKp_g_30000_40000,sFAMC_KKp_g_30000_40000_hair-dryer_5,test_s,0,The object with perpetual sound production.,hair-dryer,machine,Audio-Centric,NA
+sHyhvtLTCbo_10000_20000,sHyhvtLTCbo_10000_20000_chair_4,test_s,1,Occupied by the man_the chair emitted sound.,chair,static,AV-Grounded,NA
+sHyhvtLTCbo_10000_20000,sHyhvtLTCbo_10000_20000_chair_6,test_s,1,The man played the piano while seated on the chair.,chair,static,Visual-Centric,NA
+sHyhvtLTCbo_10000_20000,sHyhvtLTCbo_10000_20000_piano_4,test_s,0,Controlled by the man to the left of the piano_the instrument resounded.,piano,music,AV-Grounded,NA
+sMsrz5VqchQ_130000_140000,sMsrz5VqchQ_130000_140000_piano_4,test_s,0,Played by the woman_the sounding object sounded.,piano,music,AV-Grounded,NA
+sMsrz5VqchQ_130000_140000,sMsrz5VqchQ_130000_140000_piano_6,test_s,0,Near the woman_the sounding object stood.,piano,music,AV-Grounded,NA
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_boy_4,test_s,0,The object playing the ukulele and speaking.,boy,human,AV-Grounded,NA
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_boy_5,test_s,0,The final object to emit sound.,boy,human,Audio-Centric,Temporal
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_boy_6,test_s,0,The object that holds a ukulele.,boy,human,Visual-Centric,NA
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_ukulele_4,test_s,1,Played by the boy_the sounding object sounded.,ukulele,music,AV-Grounded,NA
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_ukulele_5,test_s,1,The initial sounding object.,ukulele,music,Audio-Centric,NA
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_ukulele_6,test_s,1,Held by a boy_the sounding object sounded.,ukulele,music,AV-Grounded,NA
+vVJ-Zhj2HvU_22000_32000,vVJ-Zhj2HvU_22000_32000_flute_6,test_s,1,Generating louder sound than the piano_the object sounded.,flute,music,AV-Grounded,NA
+vVJ-Zhj2HvU_22000_32000,vVJ-Zhj2HvU_22000_32000_piano_4,test_s,3,The initial sounding object.,piano,music,Audio-Centric,NA
+w7vA5f0vPvQ_15000_25000,w7vA5f0vPvQ_15000_25000_flute_4,test_s,4,Controlled by the woman_the object sounded.,flute,music,AV-Grounded,NA
+w7vA5f0vPvQ_15000_25000,w7vA5f0vPvQ_15000_25000_flute_5,test_s,4,Controlled by the person on the left_the object sounded.,flute,music,AV-Grounded,NA
+w7vA5f0vPvQ_15000_25000,w7vA5f0vPvQ_15000_25000_flute_6,test_s,4,The loudest sounding object.,flute,music,Audio-Centric,Volume
+xAjvjVd6Xnk_0_10000,xAjvjVd6Xnk_0_10000_hair-dryer_5,test_s,0,The object with the longest sustained sound.,hair-dryer,machine,Audio-Centric,Temporal
+xUQ9rDswHdw_140000_150000,xUQ9rDswHdw_140000_150000_guzheng_4,test_s,1,Controlled by the woman on the far right_the object sounded.,guzheng,music,AV-Grounded,NA
+xUQ9rDswHdw_140000_150000,xUQ9rDswHdw_140000_150000_guzheng_5,test_s,1,Controlled by the first woman from the right_the object sounded.,guzheng,music,AV-Grounded,NA
+xUQ9rDswHdw_140000_150000,xUQ9rDswHdw_140000_150000_pipa_4,test_s,2,To the right of the bald man_the sounding object stood.,pipa,music,AV-Grounded,NA
+xUQ9rDswHdw_140000_150000,xUQ9rDswHdw_140000_150000_pipa_5,test_s,2,Adjacent to the bald man_the sounding object stood.,pipa,music,AV-Grounded,NA
+xxoFZkWwsvA_90000_100000,xxoFZkWwsvA_90000_100000_cat_4,test_s,0,The object emitting sound through eating.,cat,animal,Audio-Centric,NA
+xxoFZkWwsvA_90000_100000,xxoFZkWwsvA_90000_100000_cat_5,test_s,0,Positioned on the table_the sounding object stood.,cat,animal,AV-Grounded,NA
+xxoFZkWwsvA_90000_100000,xxoFZkWwsvA_90000_100000_cat_6,test_s,0,The object being fed.,cat,animal,Visual-Centric,NA

@@ -1,0 +1,309 @@
+vid,uid,split,fid,exp,subcategory,category,mod_split,audio_subset
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_piano_1,test_s,1,The source maintaining a constant acoustic presence.,piano,music,Audio-Centric,NA
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_woman_1,test_s,0,The entity emitting a modulated tonal sound signal.,woman,human,Audio-Centric,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_1,test_s,0,The source of the detected audio.,handpan,music,Audio-Centric,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_2,test_s,0,The source maintaining a constant acoustic presence.,handpan,music,Audio-Centric,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_3,test_s,0,The entity producing an impact-driven sound pulse.,handpan,music,Audio-Centric,NA
+-FfYTvz5tFE_96000_106000,-FfYTvz5tFE_96000_106000_girl_1,test_s,0,The sound source with the maximum temporal persistence.,girl,human,Audio-Centric,Temporal
+-FfYTvz5tFE_96000_106000,-FfYTvz5tFE_96000_106000_ukulele_1,test_s,1,The sound source with the minimum temporal persistence.,ukulele,music,Audio-Centric,Temporal
+0LrcdibGaLI_20000_30000,0LrcdibGaLI_20000_30000_keyboard_2,test_s,0,The source of the detected audio.,keyboard,machine,Audio-Centric,NA
+0LrcdibGaLI_20000_30000,0LrcdibGaLI_20000_30000_keyboard_3,test_s,0,The source maintaining a constant acoustic presence.,keyboard,machine,Audio-Centric,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_boy_1,test_s,0,The entity producing the sound of highest amplitude.,boy,human,Audio-Centric,Volume
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_ukulele_2,test_s,1,The entity producing the sound of lowest amplitude.,ukulele,music,Audio-Centric,Volume
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_1,test_s,1,The source of the detected audio.,clock,machine,Audio-Centric,NA
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_2,test_s,1,The source maintaining a constant acoustic presence.,clock,machine,Audio-Centric,NA
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_3,test_s,1,The source producing a resonant periodic sound.,clock,machine,Audio-Centric,NA
+3v7QC6Bl_7E_2000_12000,3v7QC6Bl_7E_2000_12000_marimba_1,test_s,0,The source of the detected audio.,marimba,music,Audio-Centric,NA
+3v7QC6Bl_7E_2000_12000,3v7QC6Bl_7E_2000_12000_marimba_3,test_s,0,The source maintaining a constant acoustic presence.,marimba,music,Audio-Centric,NA
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_handpan_2,test_s,4,The entity with the most rapid acoustic pulsation.,handpan,music,Audio-Centric,Rhythm
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_violin_2,test_s,9,The tempo of the acoustic signal gradually decelerates.,violin,music,Audio-Centric,Rhythm
+4tASCYb3ySA_1000_11000,4tASCYb3ySA_1000_11000_keyboard_1,test_s,0,The source maintaining a constant acoustic presence.,keyboard,machine,Audio-Centric,NA
+4tASCYb3ySA_1000_11000,4tASCYb3ySA_1000_11000_keyboard_3,test_s,0,The source of the detected audio.,keyboard,machine,Audio-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_1,test_s,0,The entity producing the sound of highest amplitude.,hair-dryer,machine,Audio-Centric,Volume
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_2,test_s,0,The source maintaining a constant acoustic presence.,hair-dryer,machine,Audio-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_3,test_s,0,The source of the detected audio.,hair-dryer,machine,Audio-Centric,NA
+6aeLYISKUw8_50000_60000,6aeLYISKUw8_50000_60000_vacuum-cleaner_1,test_s,0,The source of the detected audio.,vacuum-cleaner,machine,Audio-Centric,NA
+6aeLYISKUw8_50000_60000,6aeLYISKUw8_50000_60000_vacuum-cleaner_2,test_s,0,The source maintaining a constant acoustic presence.,vacuum-cleaner,machine,Audio-Centric,NA
+6oHMyrDEtmM_90000_100000,6oHMyrDEtmM_90000_100000_handpan_3,test_s,2,The tempo of the acoustic signal gradually accelerates.,handpan,music,Audio-Centric,Rhythm
+6tTLxIKVtfE_26000_36000,6tTLxIKVtfE_26000_36000_flute_3,test_s,2,The source maintaining a constant acoustic presence.,flute,music,Audio-Centric,NA
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_1,test_s,0,The source maintaining a constant acoustic presence.,vacuum-cleaner,machine,Audio-Centric,NA
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_2,test_s,0,The entity producing the sound of highest amplitude.,vacuum-cleaner,machine,Audio-Centric,Volume
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_3,test_s,0,The initial source to trigger an acoustic event.,vacuum-cleaner,machine,Audio-Centric,Temporal
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_boy_3,test_s,0,The initial source to trigger an acoustic event.,boy,human,Audio-Centric,Temporal
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_boy_3,test_s,0,The entity producing the briefest sound signal.,boy,human,Audio-Centric,Temporal
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_ukulele_2,test_s,1,The initial source to trigger an acoustic event.,ukulele,music,Audio-Centric,Temporal
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_boy_1,test_s,0,The entity emitting a modulated tonal sound signal.,boy,human,Audio-Centric,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_ukulele_1,test_s,1,The initial source to trigger an acoustic event.,ukulele,music,Audio-Centric,Temporal
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_hair-dryer_1,test_s,1,The initial source to trigger an acoustic event.,hair-dryer,machine,Audio-Centric,Temporal
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_hair-dryer_2,test_s,1,The source of the detected audio.,hair-dryer,machine,Audio-Centric,NA
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_hair-dryer_3,test_s,1,The source maintaining a constant acoustic presence.,hair-dryer,machine,Audio-Centric,NA
+8cmMa2PUnvQ_30000_40000,8cmMa2PUnvQ_30000_40000_harp_1,test_s,0,The source of the detected audio.,harp,music,Audio-Centric,NA
+948s7w-mFs8_457000_467000,948s7w-mFs8_457000_467000_razor_1,test_s,0,The initial source to trigger an acoustic event.,razor,machine,Audio-Centric,Temporal
+948s7w-mFs8_457000_467000,948s7w-mFs8_457000_467000_razor_2,test_s,0,The source of the detected audio.,razor,machine,Audio-Centric,NA
+948s7w-mFs8_457000_467000,948s7w-mFs8_457000_467000_razor_3,test_s,0,The entity producing the sound of highest amplitude.,razor,machine,Audio-Centric,Volume
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_girl_1,test_s,0,The entity producing the sound of highest amplitude.,girl,human,Audio-Centric,Volume
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_guzheng_3,test_s,3,The source with the minimum acoustic intensity.,guzheng,music,Audio-Centric,Volume
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_pipa_2,test_s,0,The initial source to trigger an acoustic event.,pipa,music,Audio-Centric,Temporal
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_pipa_3,test_s,0,The entity producing the sound of highest amplitude.,pipa,music,Audio-Centric,Volume
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_harp_3,test_s,3,The source maintaining a constant acoustic presence.,harp,music,Audio-Centric,NA
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_clarinet_1,test_s,0,The entity producing the sound of highest amplitude.,clarinet,music,Audio-Centric,Volume
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_piano_1,test_s,4,The source with the minimum acoustic intensity.,piano,music,Audio-Centric,Volume
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_clarinet_3,test_s,0,The sound intensity shows a progressive escalation.,clarinet,music,Audio-Centric,Volume
+D7ooQu528mk_30000_40000,D7ooQu528mk_30000_40000_keyboard_2,test_s,0,The source of the detected audio.,keyboard,machine,Audio-Centric,NA
+D7ooQu528mk_30000_40000,D7ooQu528mk_30000_40000_keyboard_3,test_s,0,The source maintaining a constant acoustic presence.,keyboard,machine,Audio-Centric,NA
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_1,test_s,1,The sound source with the maximum temporal persistence.,clock,machine,Audio-Centric,Temporal
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_2,test_s,1,The source of the detected audio.,clock,machine,Audio-Centric,NA
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_3,test_s,1,The entity producing the sound of highest amplitude.,clock,machine,Audio-Centric,Volume
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_ukulele_1,test_s,1,The sound source with the maximum temporal persistence.,ukulele,music,Audio-Centric,Temporal
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_ukulele_2,test_s,1,The source maintaining a constant acoustic presence.,ukulele,music,Audio-Centric,NA
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_woman_1,test_s,0,The sound source with the minimum temporal persistence.,woman,human,Audio-Centric,Temporal
+EQWvv8WbU04_22000_32000,EQWvv8WbU04_22000_32000_marimba_2,test_s,1,The source producing percussive impact sounds.,marimba,music,Audio-Centric,NA
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_clarinet_1,test_s,2,The entity producing the sound of highest amplitude.,clarinet,music,Audio-Centric,Volume
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_piano_1,test_s,0,The sound source with the maximum temporal persistence.,piano,music,Audio-Centric,Temporal
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_flute_3,test_s,2,The tempo of the acoustic signal gradually decelerates.,flute,music,Audio-Centric,Rhythm
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_ukulele_3,test_s,3,The source maintaining a constant acoustic presence.,ukulele,music,Audio-Centric,NA
+EnMdx6V5e6A_22000_32000,EnMdx6V5e6A_22000_32000_hair-dryer_1,test_s,0,The source of the detected audio.,hair-dryer,machine,Audio-Centric,NA
+EnMdx6V5e6A_22000_32000,EnMdx6V5e6A_22000_32000_hair-dryer_2,test_s,0,The source maintaining a constant acoustic presence.,hair-dryer,machine,Audio-Centric,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_piano_2,test_s,0,The initial source to trigger an acoustic event.,piano,music,Audio-Centric,Temporal
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_piano_3,test_s,0,The entity producing an interrupted sound pattern.,piano,music,Audio-Centric,NA
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_clock_1,test_s,0,The initial source to trigger an acoustic event.,clock,machine,Audio-Centric,Temporal
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_clock_3,test_s,0,The source with the minimum acoustic intensity.,clock,machine,Audio-Centric,Volume
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_ukulele_1,test_s,1,The entity with the most rapid acoustic pulsation.,ukulele,music,Audio-Centric,Rhythm
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_ukulele_2,test_s,1,The source maintaining a constant acoustic presence.,ukulele,music,Audio-Centric,NA
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_woman_1,test_s,0,The entity emitting a modulated tonal sound signal.,woman,human,Audio-Centric,NA
+J4VeWujsLJg_32000_42000,J4VeWujsLJg_32000_42000_keyboard_1,test_s,0,The source maintaining a constant acoustic presence.,keyboard,machine,Audio-Centric,NA
+J4VeWujsLJg_32000_42000,J4VeWujsLJg_32000_42000_keyboard_2,test_s,0,The sound source with the maximum temporal persistence.,keyboard,machine,Audio-Centric,Temporal
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_flute_1,test_s,2,The entity producing the sound of highest amplitude.,flute,music,Audio-Centric,Volume
+K3_JNw7Jqyw_70000_80000,K3_JNw7Jqyw_70000_80000_flute_1,test_s,0,The source of the detected audio.,flute,music,Audio-Centric,NA
+K3_JNw7Jqyw_70000_80000,K3_JNw7Jqyw_70000_80000_flute_2,test_s,0,The source maintaining a constant acoustic presence.,flute,music,Audio-Centric,NA
+LIUU1ZmIljc_270000_280000,LIUU1ZmIljc_270000_280000_marimba_2,test_s,5,The entity with the most rapid acoustic pulsation.,marimba,music,Audio-Centric,Rhythm
+LIUU1ZmIljc_480000_490000,LIUU1ZmIljc_480000_490000_marimba_1,test_s,3,The entity producing the sound of highest amplitude.,marimba,music,Audio-Centric,Volume
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_girl_2,test_s,0,The sound source with the maximum temporal persistence.,girl,human,Audio-Centric,Temporal
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_girl_3,test_s,0,The entity emitting a modulated tonal sound signal.,girl,human,Audio-Centric,NA
+LxIi6zy5zJ4_0_10000,LxIi6zy5zJ4_0_10000_cat_3,test_s,0,The initial source to trigger an acoustic event.,cat,animal,Audio-Centric,Temporal
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_cat_1,test_s,0,The initial source to trigger an acoustic event.,cat,animal,Audio-Centric,Temporal
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_cat_3,test_s,0,The primary audio-emitting source.,cat,animal,Audio-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_ukulele_1,test_s,1,The source of a non-interrupted sound signal.,ukulele,music,Audio-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_ukulele_3,test_s,1,The source of a non-interrupted sound signal.,ukulele,music,Audio-Centric,NA
+OMYuLiqSUxE_180000_190000,OMYuLiqSUxE_180000_190000_clarinet_1,test_s,0,The source maintaining a constant acoustic presence.,clarinet,music,Audio-Centric,NA
+OMYuLiqSUxE_30000_40000,OMYuLiqSUxE_30000_40000_clarinet_2,test_s,0,The source maintaining a constant acoustic presence.,clarinet,music,Audio-Centric,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_1,test_s,0,The source of the detected audio.,vacuum-cleaner,machine,Audio-Centric,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_2,test_s,0,The source maintaining a constant acoustic presence.,vacuum-cleaner,machine,Audio-Centric,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_3,test_s,0,The entity producing the sound of highest amplitude.,vacuum-cleaner,machine,Audio-Centric,Volume
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_saw_2,test_s,1,The initial source to trigger an acoustic event.,saw,machine,Audio-Centric,Temporal
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_saw_3,test_s,1,The source of a non-interrupted sound signal.,saw,machine,Audio-Centric,NA
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_cello_1,test_s,1,The sound source with the minimum temporal persistence.,cello,music,Audio-Centric,Temporal
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_saxophone_1,test_s,0,The entity with the most rapid acoustic pulsation.,saxophone,music,Audio-Centric,Rhythm
+QMj7FbST_v0_0_10000,QMj7FbST_v0_0_10000_accordion_3,test_s,0,The source maintaining a constant acoustic presence.,accordion,music,Audio-Centric,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_marimba_1,test_s,1,The source of the detected audio.,marimba,music,Audio-Centric,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_marimba_2,test_s,1,The initial source to trigger an acoustic event.,marimba,music,Audio-Centric,Temporal
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_marimba_3,test_s,1,The source producing percussive impact sounds.,marimba,music,Audio-Centric,NA
+Ru7m8PyMlVM_120000_130000,Ru7m8PyMlVM_120000_130000_clock_1,test_s,2,The entity with the most rapid acoustic pulsation.,clock,machine,Audio-Centric,Rhythm
+Ru7m8PyMlVM_120000_130000,Ru7m8PyMlVM_120000_130000_clock_2,test_s,2,The source of the detected audio.,clock,machine,Audio-Centric,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_1,test_s,1,The source maintaining a constant acoustic presence.,razor,machine,Audio-Centric,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_2,test_s,1,The initial source to trigger an acoustic event.,razor,machine,Audio-Centric,Temporal
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_3,test_s,1,The sound source with the maximum temporal persistence.,razor,machine,Audio-Centric,Temporal
+URUkK0bzULI_20000_30000,URUkK0bzULI_20000_30000_marimba_1,test_s,1,The source of the detected audio.,marimba,music,Audio-Centric,NA
+URUkK0bzULI_20000_30000,URUkK0bzULI_20000_30000_marimba_2,test_s,1,The source maintaining a constant acoustic presence.,marimba,music,Audio-Centric,NA
+URUkK0bzULI_20000_30000,URUkK0bzULI_20000_30000_marimba_3,test_s,1,The source producing percussive impact sounds.,marimba,music,Audio-Centric,NA
+UlYU9z7Y8jY_68000_78000,UlYU9z7Y8jY_68000_78000_marimba_2,test_s,1,The source maintaining a constant acoustic presence.,marimba,music,Audio-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_girl_1,test_s,0,The entity producing a sustained melodic tone.,girl,human,Audio-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_ukulele_3,test_s,1,The initial source to trigger an acoustic event.,ukulele,music,Audio-Centric,Temporal
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_girl_1,test_s,0,The initial source to trigger an acoustic event.,girl,human,Audio-Centric,Temporal
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_girl_2,test_s,0,The entity emitting a modulated tonal sound signal.,girl,human,Audio-Centric,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_accordion_2,test_s,0,The source maintaining a constant acoustic presence.,accordion,music,Audio-Centric,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_accordion_3,test_s,0,The source of the detected audio.,accordion,music,Audio-Centric,NA
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_1,test_s,0,The source of the detected audio.,clock,machine,Audio-Centric,NA
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_2,test_s,0,The entity producing the sound of highest amplitude.,clock,machine,Audio-Centric,Volume
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_3,test_s,0,The sound source with the maximum temporal persistence.,clock,machine,Audio-Centric,Temporal
+YAW2vMKV9pw_50000_60000,YAW2vMKV9pw_50000_60000_keyboard_1,test_s,0,The entity with the most rapid acoustic pulsation.,keyboard,machine,Audio-Centric,Rhythm
+YAW2vMKV9pw_50000_60000,YAW2vMKV9pw_50000_60000_keyboard_2,test_s,0,The source of the detected audio.,keyboard,machine,Audio-Centric,NA
+ZLQy1AM27U4_1000_11000,ZLQy1AM27U4_1000_11000_boy_1,test_s,0,The entity producing a sustained melodic tone.,boy,human,Audio-Centric,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_boy_3,test_s,1,The initial source to trigger an acoustic event.,boy,human,Audio-Centric,Temporal
+aZenX0O9A7A_91000_101000,aZenX0O9A7A_91000_101000_bass_2,test_s,0,The entity with the most rapid acoustic pulsation.,bass,music,Audio-Centric,Rhythm
+bOk44oZePqw_290000_300000,bOk44oZePqw_290000_300000_hair-dryer_1,test_s,1,The sound source with the maximum temporal persistence.,hair-dryer,machine,Audio-Centric,Temporal
+bOk44oZePqw_290000_300000,bOk44oZePqw_290000_300000_hair-dryer_3,test_s,1,The source maintaining a constant acoustic presence.,hair-dryer,machine,Audio-Centric,NA
+c3enHqIWN3c_20000_30000,c3enHqIWN3c_20000_30000_ukulele_1,test_s,0,The source of the detected audio.,ukulele,music,Audio-Centric,NA
+c3enHqIWN3c_20000_30000,c3enHqIWN3c_20000_30000_ukulele_2,test_s,0,The source maintaining a constant acoustic presence.,ukulele,music,Audio-Centric,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_clarinet_2,test_s,0,The signal amplitude increases progressively.,clarinet,music,Audio-Centric,Volume
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_piano_2,test_s,2,The signal amplitude decreases progressively.,piano,music,Audio-Centric,Volume
+dk_xhLkWyDo_30000_40000,dk_xhLkWyDo_30000_40000_woman_1,test_s,0,The source of the melodic vocalized frequency.,woman,human,Audio-Centric,NA
+ds3RKnNB-cY_8000_18000,ds3RKnNB-cY_8000_18000_hair-dryer_1,test_s,0,The source maintaining a constant acoustic presence.,hair-dryer,machine,Audio-Centric,NA
+ds3RKnNB-cY_8000_18000,ds3RKnNB-cY_8000_18000_hair-dryer_2,test_s,0,The source of the detected audio.,hair-dryer,machine,Audio-Centric,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_ukulele_2,test_s,1,The entity producing the sound of lowest amplitude.,ukulele,music,Audio-Centric,Volume
+k7hhqVlTUvM_150000_160000,k7hhqVlTUvM_150000_160000_cat_1,test_s,0,The entity generating sounds of mechanical breakdown.,cat,animal,Audio-Centric,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_girl_3,test_s,0,The sound source with the minimum temporal persistence.,girl,human,Audio-Centric,Temporal
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_ukulele_1,test_s,1,The initial source to trigger an acoustic event.,ukulele,music,Audio-Centric,Temporal
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_ukulele_3,test_s,1,The sound source with the maximum temporal persistence.,ukulele,music,Audio-Centric,Temporal
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_girl_1,test_s,0,The initial source to trigger an acoustic event.,girl,human,Audio-Centric,Temporal
+kNVFsDnePrM_30000_40000,kNVFsDnePrM_30000_40000_woman_2,test_s,0,The entity producing a sustained melodic tone.,woman,human,Audio-Centric,NA
+l5bjljDHFK0_67000_77000,l5bjljDHFK0_67000_77000_guzheng_1,test_s,0,The source maintaining a constant acoustic presence.,guzheng,music,Audio-Centric,NA
+lzzMHoi3r2w_50000_60000,lzzMHoi3r2w_50000_60000_marimba_1,test_s,2,The source maintaining a constant acoustic presence.,marimba,music,Audio-Centric,NA
+lzzMHoi3r2w_50000_60000,lzzMHoi3r2w_50000_60000_marimba_2,test_s,2,The source of the detected audio.,marimba,music,Audio-Centric,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_boy_2,test_s,0,The initial source to trigger an acoustic event.,boy,human,Audio-Centric,Temporal
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_ukulele_2,test_s,1,The terminal source in the acoustic sequence.,ukulele,music,Audio-Centric,Temporal
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_cello_3,test_s,1,The sound source with the maximum temporal persistence.,cello,music,Audio-Centric,Temporal
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_saxophone_3,test_s,0,The sound source with the minimum temporal persistence.,saxophone,music,Audio-Centric,Temporal
+pIp-fSFvipo_235000_245000,pIp-fSFvipo_235000_245000_vacuum-cleaner_1,test_s,0,The source of the detected audio.,vacuum-cleaner,machine,Audio-Centric,NA
+pIp-fSFvipo_235000_245000,pIp-fSFvipo_235000_245000_vacuum-cleaner_2,test_s,0,The source maintaining a constant acoustic presence.,vacuum-cleaner,machine,Audio-Centric,NA
+pIp-fSFvipo_235000_245000,pIp-fSFvipo_235000_245000_vacuum-cleaner_3,test_s,0,The sound source with the maximum temporal persistence.,vacuum-cleaner,machine,Audio-Centric,Temporal
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_girl_1,test_s,0,The entity emitting a modulated tonal sound signal.,girl,human,Audio-Centric,NA
+qYtrnr4chfU_2000_12000,qYtrnr4chfU_2000_12000_marimba_1,test_s,0,The source of the detected audio.,marimba,music,Audio-Centric,NA
+qYtrnr4chfU_2000_12000,qYtrnr4chfU_2000_12000_marimba_3,test_s,0,The source maintaining a constant acoustic presence.,marimba,music,Audio-Centric,NA
+r4NdM595K5c_40000_50000,r4NdM595K5c_40000_50000_flute_2,test_s,2,The sound source with the maximum temporal persistence.,flute,music,Audio-Centric,Temporal
+rNqsEu5o3q0_0_10000,rNqsEu5o3q0_0_10000_clock_1,test_s,0,The source of the detected audio.,clock,machine,Audio-Centric,NA
+rNqsEu5o3q0_0_10000,rNqsEu5o3q0_0_10000_clock_2,test_s,0,The source maintaining a constant acoustic presence.,clock,machine,Audio-Centric,NA
+rUuwFzXrrM8_250000_260000,rUuwFzXrrM8_250000_260000_hair-dryer_2,test_s,1,The entity that emits sound following the vocalized segment.,hair-dryer,machine,Audio-Centric,Temporal
+sFAMC_KKp_g_30000_40000,sFAMC_KKp_g_30000_40000_hair-dryer_1,test_s,0,The source of the detected audio.,hair-dryer,machine,Audio-Centric,NA
+sFAMC_KKp_g_30000_40000,sFAMC_KKp_g_30000_40000_hair-dryer_2,test_s,0,The source maintaining a constant acoustic presence.,hair-dryer,machine,Audio-Centric,NA
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_boy_2,test_s,0,The terminal source in the acoustic sequence.,boy,human,Audio-Centric,Temporal
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_ukulele_2,test_s,1,The initial source to trigger an acoustic event.,ukulele,music,Audio-Centric,Temporal
+vVJ-Zhj2HvU_22000_32000,vVJ-Zhj2HvU_22000_32000_piano_1,test_s,3,The initial source to trigger an acoustic event.,piano,music,Audio-Centric,Temporal
+w7vA5f0vPvQ_15000_25000,w7vA5f0vPvQ_15000_25000_flute_3,test_s,4,The entity producing the sound of highest amplitude.,flute,music,Audio-Centric,Volume
+xAjvjVd6Xnk_0_10000,xAjvjVd6Xnk_0_10000_hair-dryer_1,test_s,0,The source of the detected audio.,hair-dryer,machine,Audio-Centric,NA
+xAjvjVd6Xnk_0_10000,xAjvjVd6Xnk_0_10000_hair-dryer_2,test_s,0,The sound source with the maximum temporal persistence.,hair-dryer,machine,Audio-Centric,Temporal
+xxoFZkWwsvA_90000_100000,xxoFZkWwsvA_90000_100000_cat_1,test_s,0,The source producing a sound associated with processing food.,cat,animal,Audio-Centric,NA
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_piano_4,test_s,1,The source that generates a constant sound signal.,piano,music,Audio-Centric,NA
+-3ABOVeVmpU_136000_146000,-3ABOVeVmpU_136000_146000_woman_4,test_s,0,The source generating a melodic frequency.,woman,human,Audio-Centric,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_4,test_s,0,The point of origin for the acoustic signal.,handpan,music,Audio-Centric,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_5,test_s,0,The entity producing an uninterrupted audio stream.,handpan,music,Audio-Centric,NA
+-3i2L9kChxg_160000_170000,-3i2L9kChxg_160000_170000_handpan_6,test_s,0,The source of the impact-driven audio pulse.,handpan,music,Audio-Centric,NA
+0LrcdibGaLI_20000_30000,0LrcdibGaLI_20000_30000_keyboard_5,test_s,0,The point of origin for the acoustic signal.,keyboard,machine,Audio-Centric,NA
+0LrcdibGaLI_20000_30000,0LrcdibGaLI_20000_30000_keyboard_6,test_s,0,The source characterized by continuous sound emission.,keyboard,machine,Audio-Centric,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_boy_4,test_s,0,The source generating the sound with the greatest magnitude.,boy,human,Audio-Centric,NA
+2Rs4M5zBQrc_10000_20000,2Rs4M5zBQrc_10000_20000_ukulele_5,test_s,1,The source with the minimum volume level.,ukulele,music,Audio-Centric,Volume
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_4,test_s,1,The point of origin for the acoustic signal.,clock,machine,Audio-Centric,NA
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_5,test_s,1,The entity producing sound without pause.,clock,machine,Audio-Centric,NA
+2uOqzDrthyA_20000_30000,2uOqzDrthyA_20000_30000_clock_6,test_s,1,The source of the resonant periodic signal.,clock,machine,Audio-Centric,NA
+3v7QC6Bl_7E_2000_12000,3v7QC6Bl_7E_2000_12000_marimba_4,test_s,0,The point of origin for the acoustic signal.,marimba,music,Audio-Centric,NA
+3v7QC6Bl_7E_2000_12000,3v7QC6Bl_7E_2000_12000_marimba_6,test_s,0,The entity producing a constant sound signal.,marimba,music,Audio-Centric,NA
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_handpan_5,test_s,4,The source with the highest frequency of acoustic beats.,handpan,music,Audio-Centric,Rhythm
+4YLjVRZHoZI_1750000_1760000,4YLjVRZHoZI_1750000_1760000_violin_5,test_s,9,The pulse rate of the audio signal slows down progressively.,violin,music,Audio-Centric,Rhythm
+4tASCYb3ySA_1000_11000,4tASCYb3ySA_1000_11000_keyboard_4,test_s,0,The source of a steady and unchanging sound.,keyboard,machine,Audio-Centric,NA
+4tASCYb3ySA_1000_11000,4tASCYb3ySA_1000_11000_keyboard_5,test_s,0,The source producing rhythmic impact-based sound.,keyboard,machine,Audio-Centric,NA
+4tASCYb3ySA_1000_11000,4tASCYb3ySA_1000_11000_keyboard_6,test_s,0,The point of origin for the acoustic signal.,keyboard,machine,Audio-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_4,test_s,0,The source of the sound with the maximum power level.,hair-dryer,machine,Audio-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_5,test_s,0,The entity producing a constant sound signal.,hair-dryer,machine,Audio-Centric,NA
+6WUjWMuoEhM_10000_20000,6WUjWMuoEhM_10000_20000_hair-dryer_6,test_s,0,The point of origin for the acoustic signal.,hair-dryer,machine,Audio-Centric,NA
+6aeLYISKUw8_50000_60000,6aeLYISKUw8_50000_60000_vacuum-cleaner_4,test_s,0,The point of origin for the acoustic signal.,vacuum-cleaner,machine,Audio-Centric,NA
+6aeLYISKUw8_50000_60000,6aeLYISKUw8_50000_60000_vacuum-cleaner_5,test_s,0,The entity producing a constant sound signal.,vacuum-cleaner,machine,Audio-Centric,NA
+6oHMyrDEtmM_90000_100000,6oHMyrDEtmM_90000_100000_handpan_6,test_s,2,The sound signal exhibits a gradual speedup.,handpan,music,Audio-Centric,Rhythm
+6tTLxIKVtfE_26000_36000,6tTLxIKVtfE_26000_36000_flute_6,test_s,2,The entity producing a constant sound signal.,flute,music,Audio-Centric,NA
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_4,test_s,0,The entity producing a constant sound signal.,vacuum-cleaner,machine,Audio-Centric,NA
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_5,test_s,0,The source of the sound with the maximum power level.,vacuum-cleaner,machine,Audio-Centric,NA
+6xzc5Y-78-s_100000_110000,6xzc5Y-78-s_100000_110000_vacuum-cleaner_6,test_s,0,The first producer in the acoustic timeline.,vacuum-cleaner,machine,Audio-Centric,NA
+79T0FclnIDw_0_10000,79T0FclnIDw_0_10000_boy_6,test_s,0,The first producer in the acoustic timeline.,boy,human,Audio-Centric,NA
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_boy_6,test_s,0,The source of the most transient audio signal.,boy,human,Audio-Centric,Temporal
+79w-8fTYazw_15000_25000,79w-8fTYazw_15000_25000_ukulele_5,test_s,1,The first producer in the acoustic timeline.,ukulele,music,Audio-Centric,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_boy_4,test_s,0,The source generating a melodic frequency.,boy,human,Audio-Centric,NA
+7PGfd8pg86w_15000_25000,7PGfd8pg86w_15000_25000_ukulele_4,test_s,1,The first producer in the acoustic timeline.,ukulele,music,Audio-Centric,NA
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_hair-dryer_4,test_s,1,The primary initiator of the sound stream.,hair-dryer,machine,Audio-Centric,NA
+872Lwp3MOro_6000_16000,872Lwp3MOro_6000_16000_hair-dryer_6,test_s,1,The source that generates a constant sound signal.,hair-dryer,machine,Audio-Centric,NA
+948s7w-mFs8_457000_467000,948s7w-mFs8_457000_467000_razor_4,test_s,0,The first producer in the acoustic timeline.,razor,machine,Audio-Centric,NA
+948s7w-mFs8_457000_467000,948s7w-mFs8_457000_467000_razor_6,test_s,0,The entity producing the sound with maximum intensity.,razor,machine,Audio-Centric,NA
+AYVy1N0Fm0s_41000_51000,AYVy1N0Fm0s_41000_51000_girl_4,test_s,0,The entity producing the sound with maximum intensity.,girl,human,Audio-Centric,NA
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_guzheng_6,test_s,3,The entity producing the sound with minimum intensity.,guzheng,music,Audio-Centric,Volume
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_pipa_5,test_s,0,The primary initiator of the sound stream.,pipa,music,Audio-Centric,NA
+AxjZti5_t94_42000_52000,AxjZti5_t94_42000_52000_pipa_6,test_s,0,The entity producing the sound with maximum intensity.,pipa,music,Audio-Centric,NA
+BRAQLY85x5U_75000_85000,BRAQLY85x5U_75000_85000_harp_6,test_s,3,The source that generates a constant sound signal.,harp,music,Audio-Centric,NA
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_clarinet_4,test_s,0,The entity producing the sound with maximum intensity.,clarinet,music,Audio-Centric,NA
+CCFZT2_TJr0_15000_25000,CCFZT2_TJr0_15000_25000_piano_4,test_s,4,The entity producing the sound with minimum intensity.,piano,music,Audio-Centric,Volume
+CPiOGMl59L4_30000_40000,CPiOGMl59L4_30000_40000_man_4,test_s,1,The source producing a complex mix of tonal and harmonic frequencies.,man,human,Audio-Centric,NA
+CjQmcO_Q5d8_42000_52000,CjQmcO_Q5d8_42000_52000_clarinet_6,test_s,0,The loudness level undergoes a steady rise.,clarinet,music,Audio-Centric,Volume
+D7ooQu528mk_30000_40000,D7ooQu528mk_30000_40000_keyboard_4,test_s,0,The source producing rhythmic impact-based sound.,keyboard,machine,Audio-Centric,NA
+D7ooQu528mk_30000_40000,D7ooQu528mk_30000_40000_keyboard_5,test_s,0,The point of origin for the acoustic signal.,keyboard,machine,Audio-Centric,NA
+D7ooQu528mk_30000_40000,D7ooQu528mk_30000_40000_keyboard_6,test_s,0,The entity producing a constant sound signal.,keyboard,machine,Audio-Centric,NA
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_4,test_s,1,The source whose sound occupies the greatest time window.,clock,machine,Audio-Centric,Temporal
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_5,test_s,1,The point of origin for the acoustic signal.,clock,machine,Audio-Centric,NA
+EDsWcIijZCw_114000_124000,EDsWcIijZCw_114000_124000_clock_6,test_s,1,The entity producing the sound with maximum intensity.,clock,machine,Audio-Centric,NA
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_ukulele_4,test_s,1,The source whose sound occupies the greatest time window.,ukulele,music,Audio-Centric,Temporal
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_ukulele_5,test_s,1,The entity producing a constant sound signal.,ukulele,music,Audio-Centric,NA
+EKM1wu2vXy4_26000_36000,EKM1wu2vXy4_26000_36000_woman_4,test_s,0,The source whose sound occupies the smallest time window.,woman,human,Audio-Centric,Temporal
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_clarinet_4,test_s,2,The entity producing the sound with maximum intensity.,clarinet,music,Audio-Centric,NA
+ETmo71vP7tA_20000_30000,ETmo71vP7tA_20000_30000_piano_4,test_s,0,The source whose sound occupies the greatest time window.,piano,music,Audio-Centric,Temporal
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_flute_6,test_s,2,The acoustic rhythm undergoes a slow deceleration.,flute,music,Audio-Centric,Rhythm
+EXjmfFyOAqA_30000_40000,EXjmfFyOAqA_30000_40000_ukulele_6,test_s,3,The entity producing a constant sound signal.,ukulele,music,Audio-Centric,NA
+EnMdx6V5e6A_22000_32000,EnMdx6V5e6A_22000_32000_hair-dryer_4,test_s,0,The point of origin for the acoustic signal.,hair-dryer,machine,Audio-Centric,NA
+EnMdx6V5e6A_22000_32000,EnMdx6V5e6A_22000_32000_hair-dryer_5,test_s,0,The entity producing a constant sound signal.,hair-dryer,machine,Audio-Centric,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_piano_5,test_s,0,The first producer in the acoustic timeline.,piano,music,Audio-Centric,NA
+EuU2PWB1t2g_20000_30000,EuU2PWB1t2g_20000_30000_piano_6,test_s,0,The source of a sound signal that cuts in and out.,piano,music,Audio-Centric,NA
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_clock_4,test_s,0,The first producer in the acoustic timeline.,clock,machine,Audio-Centric,NA
+EzPcuNoSHMM_0_10000,EzPcuNoSHMM_0_10000_clock_6,test_s,0,The entity producing the sound with minimum intensity.,clock,machine,Audio-Centric,Volume
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_ukulele_4,test_s,1,The source producing the most rapid temporal pulses.,ukulele,music,Audio-Centric,Rhythm
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_ukulele_5,test_s,1,The entity producing a constant sound signal.,ukulele,music,Audio-Centric,NA
+FLqDjfVyBUg_10000_20000,FLqDjfVyBUg_10000_20000_woman_4,test_s,0,The source of the tonal modulated frequency.,woman,human,Audio-Centric,NA
+J4VeWujsLJg_32000_42000,J4VeWujsLJg_32000_42000_keyboard_4,test_s,0,The entity emitting a constant audio stream.,keyboard,machine,Audio-Centric,NA
+JlMeXmoMEEM_35000_45000,JlMeXmoMEEM_35000_45000_flute_4,test_s,2,The source generating the sound of maximum amplitude.,flute,music,Audio-Centric,NA
+K3_JNw7Jqyw_70000_80000,K3_JNw7Jqyw_70000_80000_flute_4,test_s,0,The location where the sound is generated.,flute,music,Audio-Centric,NA
+K3_JNw7Jqyw_70000_80000,K3_JNw7Jqyw_70000_80000_flute_5,test_s,0,The source of an everlasting acoustic presence.,flute,music,Audio-Centric,NA
+LIUU1ZmIljc_270000_280000,LIUU1ZmIljc_270000_280000_marimba_5,test_s,5,The source with the highest frequency of acoustic beats.,marimba,music,Audio-Centric,Rhythm
+LIUU1ZmIljc_480000_490000,LIUU1ZmIljc_480000_490000_marimba_4,test_s,3,The source generating the sound of maximum amplitude.,marimba,music,Audio-Centric,NA
+LmVJfPggUzk_30000_40000,LmVJfPggUzk_30000_40000_girl_6,test_s,0,The entity responsible for the melodic audio signal.,girl,human,Audio-Centric,NA
+LxIi6zy5zJ4_0_10000,LxIi6zy5zJ4_0_10000_cat_6,test_s,0,The first source to emit an audio signal.,cat,animal,Audio-Centric,NA
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_cat_4,test_s,0,The entity that starts the sound sequence.,cat,animal,Audio-Centric,NA
+LxIi6zy5zJ4_110000_120000,LxIi6zy5zJ4_110000_120000_cat_6,test_s,0,The point of origin for the acoustic signal.,cat,animal,Audio-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_ukulele_4,test_s,1,The source of a non-stop audio stream.,ukulele,music,Audio-Centric,NA
+MFn93Sqq23g_10000_20000,MFn93Sqq23g_10000_20000_ukulele_6,test_s,1,The source of a non-stop audio stream.,ukulele,music,Audio-Centric,NA
+OMYuLiqSUxE_180000_190000,OMYuLiqSUxE_180000_190000_clarinet_4,test_s,0,The entity emitting a constant audio stream.,clarinet,music,Audio-Centric,NA
+OMYuLiqSUxE_30000_40000,OMYuLiqSUxE_30000_40000_clarinet_5,test_s,0,The entity emitting a constant audio stream.,clarinet,music,Audio-Centric,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_4,test_s,0,The location where the sound is generated.,vacuum-cleaner,machine,Audio-Centric,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_5,test_s,0,The entity emitting a constant audio stream.,vacuum-cleaner,machine,Audio-Centric,NA
+PL-qv34uGz4_110000_120000,PL-qv34uGz4_110000_120000_vacuum-cleaner_6,test_s,0,The source of the sound with the maximum power level.,vacuum-cleaner,machine,Audio-Centric,NA
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_saw_5,test_s,1,The source that produces the first sound.,saw,machine,Audio-Centric,Temporal
+Ptm0GYEf4AI_40000_50000,Ptm0GYEf4AI_40000_50000_saw_6,test_s,1,The source of a non-stop audio stream.,saw,machine,Audio-Centric,NA
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_cello_4,test_s,1,The source with the minimum sound time.,cello,music,Audio-Centric,Temporal
+QHcG-FDM75Q_113000_123000,QHcG-FDM75Q_113000_123000_saxophone_4,test_s,0,The source with the quickest beat.,saxophone,music,Audio-Centric,Rhythm
+QMj7FbST_v0_0_10000,QMj7FbST_v0_0_10000_accordion_6,test_s,0,The entity that emits an uninterrupted sound signal.,accordion,music,Audio-Centric,NA
+QNiHU290owU_55000_65000,QNiHU290owU_55000_65000_marimba_5,test_s,1,The first source to emit an audio signal.,marimba,music,Audio-Centric,NA
+Ru7m8PyMlVM_120000_130000,Ru7m8PyMlVM_120000_130000_clock_4,test_s,2,The source producing the most rapid temporal pulses.,clock,machine,Audio-Centric,Rhythm
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_4,test_s,1,The entity that emits an uninterrupted sound signal.,razor,machine,Audio-Centric,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_5,test_s,1,The first source to emit an audio signal.,razor,machine,Audio-Centric,NA
+U1pyRmKgnrM_142000_152000,U1pyRmKgnrM_142000_152000_razor_6,test_s,1,The entity with the most extended sound time.,razor,machine,Audio-Centric,Temporal
+URUkK0bzULI_20000_30000,URUkK0bzULI_20000_30000_marimba_5,test_s,1,The entity that emits an uninterrupted sound signal.,marimba,music,Audio-Centric,NA
+UlYU9z7Y8jY_68000_78000,UlYU9z7Y8jY_68000_78000_marimba_5,test_s,1,The entity that emits an uninterrupted sound signal.,marimba,music,Audio-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_girl_4,test_s,0,The source of the harmonic vocal frequency.,girl,human,Audio-Centric,NA
+Vhx4xBA0XxA_1000_11000,Vhx4xBA0XxA_1000_11000_ukulele_6,test_s,1,The first source to emit an audio signal.,ukulele,music,Audio-Centric,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_girl_4,test_s,0,The first source to emit an audio signal.,girl,human,Audio-Centric,NA
+VlPdfLr1FSo_7000_17000,VlPdfLr1FSo_7000_17000_girl_5,test_s,0,The entity emitting a tonal vocal sequence.,girl,human,Audio-Centric,NA
+WSy8ay1avew_60000_70000,WSy8ay1avew_60000_70000_accordion_5,test_s,0,The source of an ongoing audio presence.,accordion,music,Audio-Centric,NA
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_4,test_s,0,The source of an ongoing audio presence.,clock,machine,Audio-Centric,NA
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_5,test_s,0,The source generating the highest audio level.,clock,machine,Audio-Centric,Volume
+X6U476H2pWw_20000_30000,X6U476H2pWw_20000_30000_clock_6,test_s,0,The entity with the most prolonged sound output.,clock,machine,Audio-Centric,Temporal
+YAW2vMKV9pw_50000_60000,YAW2vMKV9pw_50000_60000_keyboard_4,test_s,0,The source with the most rapid acoustic cycle.,keyboard,machine,Audio-Centric,Rhythm
+ZLQy1AM27U4_1000_11000,ZLQy1AM27U4_1000_11000_boy_4,test_s,0,The source of the harmonic vocal frequency.,boy,human,Audio-Centric,NA
+aVrYzMmq5Rs_25000_35000,aVrYzMmq5Rs_25000_35000_boy_6,test_s,1,The first source to emit an audio signal.,boy,human,Audio-Centric,NA
+aZenX0O9A7A_91000_101000,aZenX0O9A7A_91000_101000_bass_5,test_s,0,The source with the most rapid acoustic cycle.,bass,music,Audio-Centric,Rhythm
+bOk44oZePqw_290000_300000,bOk44oZePqw_290000_300000_hair-dryer_4,test_s,1,The source whose sound occupies the greatest time window.,hair-dryer,machine,Audio-Centric,Temporal
+c3enHqIWN3c_20000_30000,c3enHqIWN3c_20000_30000_ukulele_4,test_s,0,The location where the sound is generated.,ukulele,music,Audio-Centric,NA
+c3enHqIWN3c_20000_30000,c3enHqIWN3c_20000_30000_ukulele_5,test_s,0,The source of a non-stop audio stream.,ukulele,music,Audio-Centric,NA
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_clarinet_5,test_s,0,The sound power levels rise over time.,clarinet,music,Audio-Centric,Volume
+cmNI6jiMKik_46000_56000,cmNI6jiMKik_46000_56000_piano_5,test_s,2,The sound power levels fall over time.,piano,music,Audio-Centric,Volume
+ds3RKnNB-cY_8000_18000,ds3RKnNB-cY_8000_18000_hair-dryer_4,test_s,0,The entity emitting a constant audio stream.,hair-dryer,machine,Audio-Centric,NA
+fTobKZBbMos_2000_12000,fTobKZBbMos_2000_12000_ukulele_5,test_s,1,The source of the lowest pitch.,ukulele,music,Audio-Centric,NA
+k7hhqVlTUvM_150000_160000,k7hhqVlTUvM_150000_160000_cat_4,test_s,0,The source of sound related to mechanical mastication.,cat,animal,Audio-Centric,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_girl_6,test_s,0,The source with the most concise sound span.,girl,human,Audio-Centric,Temporal
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_ukulele_4,test_s,1,The source that generates the first sound segment.,ukulele,music,Audio-Centric,NA
+kF2y7RIC7-Y_258000_268000,kF2y7RIC7-Y_258000_268000_ukulele_6,test_s,1,The source with the most expansive sound span.,ukulele,music,Audio-Centric,Temporal
+kF2y7RIC7-Y_385000_395000,kF2y7RIC7-Y_385000_395000_girl_4,test_s,0,The source that generates the first sound segment.,girl,human,Audio-Centric,NA
+kNVFsDnePrM_30000_40000,kNVFsDnePrM_30000_40000_woman_5,test_s,0,The entity responsible for the melodic audio signal.,woman,human,Audio-Centric,NA
+l5bjljDHFK0_67000_77000,l5bjljDHFK0_67000_77000_guzheng_4,test_s,0,The entity emitting a constant audio stream.,guzheng,music,Audio-Centric,NA
+lzzMHoi3r2w_50000_60000,lzzMHoi3r2w_50000_60000_marimba_4,test_s,2,The entity emitting a constant audio stream.,marimba,music,Audio-Centric,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_boy_5,test_s,0,The first source to emit an audio signal.,boy,human,Audio-Centric,NA
+oYeir4FWq_8_6000_16000,oYeir4FWq_8_6000_16000_ukulele_5,test_s,1,The source that produces the last part of the audio.,ukulele,music,Audio-Centric,Temporal
+p5uRwtw7S3E_243000_253000,p5uRwtw7S3E_243000_253000_saxophone_6,test_s,0,The entity producing the most brief continuous sound.,saxophone,music,Audio-Centric,Temporal
+pIp-fSFvipo_235000_245000,pIp-fSFvipo_235000_245000_vacuum-cleaner_4,test_s,0,A source that produces an ongoing sound signal.,vacuum-cleaner,machine,Audio-Centric,NA
+pIp-fSFvipo_235000_245000,pIp-fSFvipo_235000_245000_vacuum-cleaner_5,test_s,0,The entity producing a non-stop sound stream.,vacuum-cleaner,machine,Audio-Centric,NA
+pf6ZpxTFL1Y_51000_61000,pf6ZpxTFL1Y_51000_61000_girl_4,test_s,0,An entity generating a melodic sound sequence.,girl,human,Audio-Centric,NA
+qYtrnr4chfU_2000_12000,qYtrnr4chfU_2000_12000_marimba_4,test_s,0,A source that produces an ongoing sound signal.,marimba,music,Audio-Centric,NA
+qYtrnr4chfU_2000_12000,qYtrnr4chfU_2000_12000_marimba_6,test_s,0,The entity producing a non-stop sound stream.,marimba,music,Audio-Centric,NA
+rNqsEu5o3q0_0_10000,rNqsEu5o3q0_0_10000_clock_4,test_s,0,The entity producing a non-stop sound stream.,clock,machine,Audio-Centric,NA
+rNqsEu5o3q0_0_10000,rNqsEu5o3q0_0_10000_clock_5,test_s,0,A source that produces an ongoing sound signal.,clock,machine,Audio-Centric,NA
+rUuwFzXrrM8_250000_260000,rUuwFzXrrM8_250000_260000_hair-dryer_5,test_s,1,A source emitting a signal after the vocal segment.,hair-dryer,machine,Audio-Centric,Temporal
+sFAMC_KKp_g_30000_40000,sFAMC_KKp_g_30000_40000_hair-dryer_4,test_s,0,A source that produces an ongoing sound signal.,hair-dryer,machine,Audio-Centric,NA
+sFAMC_KKp_g_30000_40000,sFAMC_KKp_g_30000_40000_hair-dryer_5,test_s,0,The entity that produces a constant sound signal.,hair-dryer,machine,Audio-Centric,NA
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_boy_5,test_s,0,The source that completes the audio stream.,boy,human,Audio-Centric,Temporal
+uq1V5H4q8mo_198000_208000,uq1V5H4q8mo_198000_208000_ukulele_5,test_s,1,The first producer in the audio timeline.,ukulele,music,Audio-Centric,NA
+vVJ-Zhj2HvU_22000_32000,vVJ-Zhj2HvU_22000_32000_piano_4,test_s,3,The first producer in the audio timeline.,piano,music,Audio-Centric,NA
+w7vA5f0vPvQ_15000_25000,w7vA5f0vPvQ_15000_25000_flute_6,test_s,4,The source with the maximum audio intensity.,flute,music,Audio-Centric,Volume
+xAjvjVd6Xnk_0_10000,xAjvjVd6Xnk_0_10000_hair-dryer_5,test_s,0,The entity producing the most prolonged continuous sound.,hair-dryer,machine,Audio-Centric,Temporal
+xxoFZkWwsvA_90000_100000,xxoFZkWwsvA_90000_100000_cat_4,test_s,0,The source of sound related to ingestion.,cat,animal,Audio-Centric,NA
