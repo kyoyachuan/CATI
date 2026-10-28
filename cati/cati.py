@@ -515,46 +515,38 @@ def onset_rate(y, seed=0):
 
 def verify_row(task):
     """
-    Returns (verdict, margin, lo, hi) where verdict is one of
-    pass | fail | skip | unverifiable. Only the ordering is tested, so there is
-    no threshold to tune.
+    Returns "pass", "fail" or "untested". Only the ordering is tested, so there
+    is no threshold to tune. A sample is untested when its keyword asserts that
+    a source is present rather than a relation between two sources, or when the
+    stems do not support the estimator.
     """
     aid, keyword = task
     family, direction = TYPE_SPEC.get(keyword, (None, 0))
-    if family is None:
-        return "skip", np.nan, np.nan, np.nan
+    if family is None or family == "skip":
+        return "untested"
 
-    tgt_path = os.path.join(_ROOT, aid, "target.wav")
     ref_path = os.path.join(_ROOT, aid, "ref.wav")
-    try:
-        yt = _load(tgt_path) if os.path.isfile(tgt_path) else None
-    except Exception:
-        yt = None
-    if yt is None:
-        return "unverifiable", np.nan, np.nan, np.nan
-
-    if family == "skip":
-        return "skip", np.nan, np.nan, np.nan
     if not os.path.isfile(ref_path):
-        return "unverifiable", np.nan, np.nan, np.nan
+        return "untested"
     try:
+        yt = _load(os.path.join(_ROOT, aid, "target.wav"))
         yr = _load(ref_path)
     except Exception:
-        yr = None
-    if yr is None:
-        return "unverifiable", np.nan, np.nan, np.nan
+        return "untested"
+    if yt is None or yr is None:
+        return "untested"
 
     lo = hi = np.nan
     if family == "volume":
         lt, lr = loudness_db(yt), loudness_db(yr)
         if not (np.isfinite(lt) and np.isfinite(lr)):
-            return "unverifiable", np.nan, lo, hi
+            return "untested"
         margin = (lt - lr) * direction
     elif family == "rhythm":
         rt, tlo, thi, nt = onset_rate(yt)
         rr, rlo, rhi, nr = onset_rate(yr)
         if not (np.isfinite(rt) and np.isfinite(rr)) or min(nt, nr) < MIN_ONSETS:
-            return "unverifiable", np.nan, lo, hi
+            return "untested"
         margin = (rt / rr) if direction > 0 else (rr / rt)
         if all(np.isfinite(v) for v in (tlo, thi, rlo, rhi)) and min(rlo, rhi, tlo) > 0:
             lo = (tlo / rhi) if direction > 0 else (rlo / thi)
@@ -564,20 +556,20 @@ def verify_row(task):
         a_r, f_r, l_r = activity(yr)
         if family == "duration":
             if a_t <= 0 or a_r <= 0:
-                return "unverifiable", np.nan, lo, hi
+                return "untested"
             margin = (a_t - a_r) * direction
         else:
             vt, vr = (f_t, f_r) if direction < 0 else (l_t, l_r)
             if not (np.isfinite(vt) and np.isfinite(vr)):
-                return "unverifiable", np.nan, lo, hi
+                return "untested"
             margin = (vt - vr) * direction
 
     neutral = NEUTRAL[family]
     # An interval straddling the neutral point cannot settle the ordering either
-    # way, so the sample is kept rather than letting estimator noise remove it.
+    # way, so the sample is kept rather than letting estimator noise fail it.
     if np.isfinite(lo) and np.isfinite(hi) and lo <= neutral <= hi:
-        return "pass", margin, lo, hi
-    return ("pass" if margin > neutral else "fail"), margin, lo, hi
+        return "pass"
+    return "pass" if margin > neutral else "fail"
 
 
 def _init(root):
@@ -610,19 +602,18 @@ def run_verify(args):
         _init(args.data_root)
         res = [verify_row(t) for t in tqdm(tasks, desc="verifying")]
 
-    verdict = pd.Series([r[0] for r in res], index=df.index)
-    is_remove = (verdict == "fail").astype(int)
+    verdict = pd.Series(res, index=df.index)
+    inconsistent = (verdict == "fail")
+    n_tested = int(verdict.isin(("pass", "fail")).sum())
+    n_bad, n = int(inconsistent.sum()), len(df)
 
     out = df.copy()
-    out["is_remove"] = is_remove.values
+    out["is_inconsistent"] = inconsistent.astype(int).values
     dst = args.out or os.path.splitext(args.metadata)[0] + "_verified.csv"
     out.to_csv(dst, index=False)
 
-    n = len(df)
-    removed = int(is_remove.sum())
-    print(f"\n{removed}/{n} samples inconsistent ({100.0 * removed / n:.2f}%)"
-          f" | unverifiable {int((verdict == 'unverifiable').sum())}"
-          f" | no reference by design {int((verdict == 'skip').sum())}")
+    print(f"\n{n_bad} inconsistent: {100.0 * n_bad / max(n, 1):.2f}% of {n} samples, "
+          f"{100.0 * n_bad / max(n_tested, 1):.2f}% of the {n_tested} the test applies to")
     print(f"wrote {dst}")
 
 
