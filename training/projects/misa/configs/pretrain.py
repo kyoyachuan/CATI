@@ -27,7 +27,6 @@ from projects.sa2va_audio_v3.datasets import AudioCapsDataset, MusicQADataset
 # Model
 path = 'OpenGVLab/InternVL2_5-1B'
 base_path = None
-beats_path = './pretrained/BEATs_iter3_plus_AS2M_finetuned_on_AS2M_cpt2.pt'
 output_path = '' # TODO: add path
 pretrained_pth = None
 
@@ -78,7 +77,6 @@ model = dict(
     mllm=dict(
         type=InternVL_Slowfast,
         model_path=path,
-        beats_path=beats_path,
         freeze_llm=True,
         freeze_visual_encoder=True,
         freeze_mlp1=True,
@@ -119,6 +117,7 @@ model = dict(
 audiocaps_dataset = dict(
     type=AudioCapsDataset,
     data_dir='', # TODO: add path
+    meta_path='', # TODO: add full path
     tokenizer=tokenizer,
     template_map_fn=dict(
         type=template_map_fn_factory, template=prompt_template),
@@ -135,6 +134,8 @@ audiocaps_dataset = dict(
 musicqa_dataset = dict(
     type=MusicQADataset,
     data_dir='', # TODO: add path
+    pretrained_meta='', # TODO: add full path
+    finetuned_meta='', # TODO: add full path
     tokenizer=tokenizer,
     template_map_fn=dict(
         type=template_map_fn_factory, template=prompt_template),

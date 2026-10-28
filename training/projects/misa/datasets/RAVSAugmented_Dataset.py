@@ -103,6 +103,10 @@ class RAVSAugmentedDataset(Dataset):
 
     def __init__(self,
                  data_dir,
+                 metadata_filename,
+                 img_folder,
+                 audio_folder,
+                 gt_folder,
                  use_audio=False,
                  wo_img=False,
                  extra_image_processor=None,
@@ -154,12 +158,12 @@ class RAVSAugmentedDataset(Dataset):
         self.AUDIO_END_TOKEN = '</aud>'
 
         self.data_dir = data_dir
-        meta_path = f'{self.data_dir}/<csv_name>' # TODO: add path
+        meta_path = f'{self.data_dir}/{metadata_filename}'
         metadata = pd.read_csv(meta_path, header=0)
-        self.metadata = metadata[metadata['split'] == 'train']  # split= train,test,val.
-        self.media_path = f'{self.data_dir}/<media_folder>' # TODO: add path
-        self.audio_path = f'{self.data_dir}/<audio_folder>' # TODO: add path
-        self.label_path = f'{self.data_dir}/<label_folder>' # TODO: add path
+        self.metadata = metadata[metadata['split'] == 'train']
+        self.media_path = f'{self.data_dir}/{img_folder}'
+        self.audio_path = f'{self.data_dir}/{audio_folder}'
+        self.label_path = f'{self.data_dir}/{gt_folder}'
 
         self.metadata = pd.concat([self.metadata] * repeats)
 

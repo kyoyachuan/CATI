@@ -69,6 +69,8 @@ class MusicQADataset(Dataset):
 
     def __init__(self,
                  data_dir,
+                 pretrained_path,
+                 finetuned_path,
                  use_audio=True,
                  wo_img=True,
                  extra_image_processor=None,
@@ -118,8 +120,8 @@ class MusicQADataset(Dataset):
 
         self.data_dir = data_dir
         # TODO: add path for pretrained_dataset and finetuned_dataset
-        pretrained_dataset = json.load(open(f''))
-        finetuned_dataset = json.load(open(f''))
+        pretrained_dataset = json.load(open(pretrained_path))
+        finetuned_dataset = json.load(open(finetuned_path))
         self.metadata = pretrained_dataset + finetuned_dataset
         self.media_path = self.data_dir
 

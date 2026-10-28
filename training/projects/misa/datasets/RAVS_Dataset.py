@@ -111,6 +111,7 @@ class RAVSDataset(Dataset):
 
     def __init__(self,
                  data_dir,
+                 metadata_filename,
                  use_audio=False,
                  wo_img=False,
                  extra_image_processor=None,
@@ -158,7 +159,7 @@ class RAVSDataset(Dataset):
         self.AUDIO_END_TOKEN = '</aud>'
 
         self.data_dir = data_dir
-        meta_path = f'{self.data_dir}/<csv_name>' # TODO: add path
+        meta_path = f'{self.data_dir}/{metadata_filename}'
         metadata = pd.read_csv(meta_path, header=0)
         self.metadata = metadata[metadata['split'] == 'train']  # split= train,test,val.
         if subset:
@@ -301,7 +302,7 @@ class RAVSDataset(Dataset):
 
     def dataset_map_fn(self, df_one_video, select_k=10):
         vid_ori, uid, fid, exp = df_one_video['vid'], df_one_video['uid'], df_one_video['fid'], df_one_video['exp']  # uid for vid.
-        vid = uid.rsplit('_', 2)[0]  # TODO: use encoded id.
+        vid = uid.rsplit('_', 2)[0]
         subcategory = df_one_video['subcategory']
 
         images = []

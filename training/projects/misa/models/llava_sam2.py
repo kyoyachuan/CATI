@@ -72,8 +72,8 @@ class VideoLLaVASAMModel(LisaModel):
             cached_model = AutoModelForCausalLM.from_pretrained(
                 base_path,
                 torch_dtype="auto",
-                # device_map="auto",
-                trust_remote_code=True
+                trust_remote_code=True,
+                revision='1059a41774e0541f4d2a333ae8e9b97b64901f89'
             )
             print(f"Load model from {base_path}")
 

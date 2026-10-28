@@ -76,7 +76,6 @@ model = dict(
     mllm=dict(
         type=InternVL_Slowfast,
         model_path=path,
-        beats_path=beats_path,
         freeze_llm=True,
         freeze_visual_encoder=True,
         freeze_mlp1=True,
@@ -124,6 +123,7 @@ model = dict(
 ravs_dataset = dict(
     type=RAVSDataset,
     data_dir='', # TODO: add path
+    metadata_filename='', # TODO: add metadata filename
     tokenizer=tokenizer,
     template_map_fn=dict(
         type=template_map_fn_factory, template=prompt_template),
@@ -141,6 +141,10 @@ ravs_dataset = dict(
 ravs_augmented_dataset = dict(
     type=RAVSAugmentedDataset,
     data_dir='', # TODO: add path
+    metadata_filename='', # TODO: add metadata filename
+    img_folder='', # TODO: add sub-folder
+    audio_folder='', # TODO: add sub-folder
+    gt_folder='', # TODO: add sub-folder
     tokenizer=tokenizer,
     template_map_fn=dict(
         type=template_map_fn_factory, template=prompt_template),

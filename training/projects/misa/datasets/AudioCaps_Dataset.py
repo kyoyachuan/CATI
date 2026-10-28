@@ -76,6 +76,7 @@ class AudioCapsDataset(Dataset):
 
     def __init__(self,
                  data_dir,
+                 meta_path,
                  use_audio=True,
                  wo_img=True,
                  extra_image_processor=None,
@@ -125,7 +126,6 @@ class AudioCapsDataset(Dataset):
 
         self.data_dir = data_dir
         # TODO: add path
-        meta_path = f'' 
         metadata = pd.read_csv(meta_path, header=0)
         self.metadata = metadata.loc[~metadata.youtube_id.isna()]
         self.media_path = self.data_dir
