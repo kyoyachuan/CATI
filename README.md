@@ -30,6 +30,7 @@ describes the metadata and the external data each stage needs.
 | `d_separation_sets.csv` | The Separation selection, `D_sep`: samples whose counterfactual audio comes from separating the original soundtrack |
 | `d_sampling_sets.csv` | The Sampling selection, `D_samp`: samples whose counterfactual audio is composed from solo recordings |
 | `counterfactual_testing.csv` | The counterfactual paired test set: 166 samples (83 pairs) over 10 held-out videos |
+| `gemini_prompt.md` | The prompt used to produce the rephrased expressions |
  
 The metadata carries IDs, not media. Frames, masks and audio come from the source
 datasets below, indexed by `vid` and `fid`.
