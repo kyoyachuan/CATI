@@ -4,7 +4,9 @@ Evaluate MISA on C-Ref-AVSBench.
 
 The base model is loaded from the directory staged by prepare_base_model.py, the
 audio encoder and projector are attached, and the fine-tuned weights are loaded
-from a checkpoint. One row of per-sample metrics is written per expression.
+from a checkpoint. One row is written per expression: every column of the input
+metadata, followed by the per-sample metrics, so the results file is
+self-describing and analyze.py needs nothing else.
 
     python evaluate.py \
         --model-path ./base_model \
@@ -13,7 +15,10 @@ from a checkpoint. One row of per-sample metrics is written per expression.
         --data-root ./refavs \
         --out results.csv
 
-Metadata columns used: vid, fid, exp.
+Metadata columns used: vid, fid, exp. Every other column is carried through
+untouched. Columns added: miou, F_score, is_null (the ground truth is empty, so
+both metrics hold the Null metric instead) and abstained (no [SEG] token was
+produced, i.e. the model answered with a rejection).
 Expected layout:
 
     <data-root>/media/<vid>/frames/<i>.jpg      i = 0 .. frames-1
@@ -43,6 +48,7 @@ AUDIO_DIM = 1024
 # MERT frames for a 10 s clip at 24 kHz
 NUM_AUD_TOKENS = 749
 MASK_SIZE = 256
+ADDED_COLUMNS = frozenset({"miou", "F_score", "is_null", "abstained"})
 PREFIX_TEXT = "<image>Please segment "
 POSTFIX_TEXT = " given the audio and video."
 
@@ -167,6 +173,10 @@ def main():
     metadata = pd.read_csv(args.metadata).reset_index(drop=True)
     if args.limit:
         metadata = metadata.head(args.limit)
+    clash = ADDED_COLUMNS.intersection(metadata.columns)
+    if clash:
+        raise SystemExit(f"[fatal] {args.metadata} already has the column(s) "
+                         f"{sorted(clash)}, which this script writes")
     print(f"[info] {len(metadata)} expressions")
 
     model, tokenizer = build_model(args)
@@ -185,7 +195,8 @@ def main():
         if args.verbose:
             tqdm.write(f"{text}\n  -> {result['prediction']}")
 
-        if len(result['logit_masks']) > 0:
+        abstained = len(result['logit_masks']) == 0
+        if not abstained:
             pred = torch.stack([
                 F.interpolate(m.unsqueeze(0).unsqueeze(0),
                               size=(MASK_SIZE, MASK_SIZE), mode='bilinear',
@@ -196,15 +207,18 @@ def main():
             # no [SEG] token was produced: the model abstained
             pred = torch.full((args.frames, 1, MASK_SIZE, MASK_SIZE), -1e4).cpu()
 
-        if gt_masks.sum() == 0:
+        record = row.to_dict()
+        record["is_null"] = int(gt_masks.sum() == 0)
+        record["abstained"] = int(abstained)
+        if record["is_null"]:
             s = metrics.metric_s_for_null(pred).item()
-            results.append({"miou": s, "F_score": s})
+            record["miou"] = record["F_score"] = s
             tqdm.write(f"S: {s:.03f}")
         else:
-            miou = metrics.mask_iou(pred, gt_masks).item()
-            fscore = metrics.Eval_Fmeasure(pred, gt_masks)
-            results.append({"miou": miou, "F_score": fscore})
-            tqdm.write(f"miou: {miou:.03f} | F: {fscore:.03f}")
+            record["miou"] = metrics.mask_iou(pred, gt_masks).item()
+            record["F_score"] = metrics.Eval_Fmeasure(pred, gt_masks)
+            tqdm.write(f"miou: {record['miou']:.03f} | F: {record['F_score']:.03f}")
+        results.append(record)
 
     df = pd.DataFrame(results)
     df.to_csv(args.out, index=False)

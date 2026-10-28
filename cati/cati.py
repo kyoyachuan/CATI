@@ -122,6 +122,7 @@ EXPRESSIONS = {
 }
 
 
+# Rhythm is sampling-path only: time-stretching needs clean solo recordings.
 SEPARATION_TYPES = ["loudest_volume", "lowest_volume", "first_sounding",
                     "last_sounding", "longest_duration", "shortest_duration",
                     "sounding_source"]
@@ -635,8 +636,8 @@ def build_parser():
 
     s = sub.add_parser("separate", help="split soundtracks into vocal/non-vocal stems")
     s.add_argument("--media-root", default="./media")
-    s.add_argument("--videos", default="data/videos.csv",
-                   help="CSV with a 'vid' column")
+    s.add_argument("--videos", default="data/d_separation_sets.csv",
+                   help="CSV with a 'vid' column; the Separation set by default")
     s.add_argument("--model", default="htdemucs_ft", help="Demucs model name")
     s.add_argument("--overwrite", action="store_true")
     s.set_defaults(func=run_separate)
@@ -647,8 +648,9 @@ def build_parser():
     g.add_argument("--media-root", default="./media")
     g.add_argument("--music-root", default="./music_solo",
                    help="root of the solo recordings")
-    g.add_argument("--music-index", default="data/music_index.json",
-                   help="JSON index: {\"videos\": {category: [id, ...]}}")
+    g.add_argument("--music-index", default="data/MUSIC21_solo_videos.json",
+                   help="MUSIC21 index: {\"videos\": {category: [id, ...]}}; "
+                        "download MUSIC21_solo_videos.json from the MUSIC dataset")
     g.add_argument("--music-ext", default=".wav",
                    help="extension of the solo recordings (default: .wav)")
     g.add_argument("--out-root", default="./augmented")

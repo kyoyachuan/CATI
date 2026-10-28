@@ -7,12 +7,14 @@ so the bootstrap resamples videos rather than expressions; treating expressions
 as independent understates the uncertainty. The reported +- is the HALF-WIDTH of
 a 95% interval (t x SE), not a standard error.
 
-    python analyze.py --metadata ./data/c_ref_avsbench.csv --results results.csv
+    python analyze.py --results results.csv
 
-Several result files are treated as training seeds of the same model, and the
-interval then combines the bootstrap and across-seed terms:
+evaluate.py carries every metadata column into its results file, so nothing else
+has to be loaded or joined. Several result files are treated as training seeds of
+the same model, and the interval then combines the bootstrap and across-seed
+terms:
 
-    python analyze.py --metadata m.csv --results seed1.csv seed2.csv seed3.csv
+    python analyze.py --results seed1.csv seed2.csv seed3.csv
 
 --compare adds a second model evaluated on the same rows and reports the paired
 difference. Both models see the same videos, so the video-to-video variation
@@ -252,33 +254,57 @@ def fmt(stat, nd=4):
     return f'{mean:.{nd}f} ± {tc * se:.{nd}f}'
 
 
-def load(metadata_path, result_paths):
-    """
-    Join each result file to the metadata positionally.
+KEY_COLS = ('vid', 'fid', 'exp')
+METRIC_COLS = ('miou', 'F_score')
 
-    evaluate.py writes one row per metadata row, in metadata order, so the join
-    is by position. A length mismatch means the files describe different
-    selections and is fatal rather than silent.
-    """
-    d = pd.read_csv(metadata_path).reset_index(drop=True)
 
-    frames = []
-    for path in result_paths:
-        m = pd.read_csv(path)
-        if len(m) != len(d):
-            sys.exit(f'[fatal] {path} has {len(m)} rows but the metadata '
-                     f'selection has {len(d)}; they describe different selections')
-        if m[['miou', 'F_score']].isna().any().any():
+def _keys(df):
+    """The columns that identify a row, for checking that two files line up."""
+    return [c for c in KEY_COLS if c in df.columns]
+
+
+def _same_rows(a, b, path, reference):
+    """Fail unless b describes exactly the same rows, in the same order, as a."""
+    if len(a) != len(b):
+        sys.exit(f'[fatal] {path} has {len(b)} rows but {reference} has '
+                 f'{len(a)}; they describe different selections')
+    keys = _keys(a)
+    if not keys:
+        print(f'[warn] {path}: no {KEY_COLS} columns to check against '
+              f'{reference}; falling back to row order alone')
+        return
+    for c in keys:
+        if not a[c].astype(str).equals(b[c].astype(str)):
+            sys.exit(f'[fatal] {path} does not line up with {reference}: '
+                     f'column "{c}" differs')
+
+
+def load(result_paths):
+    """
+    Read one or more result files written by evaluate.py.
+
+    Each file already carries the metadata columns, so the first file is the
+    frame everything else is checked against; later files contribute only their
+    metric columns, as further training seeds of the same model.
+    """
+    base = pd.read_csv(result_paths[0]).reset_index(drop=True)
+    for c in METRIC_COLS:
+        if c not in base.columns:
+            sys.exit(f'[fatal] {result_paths[0]} has no "{c}" column; it does '
+                     'not look like a results file from evaluate.py')
+    if base[list(METRIC_COLS)].isna().any().any():
+        sys.exit(f'[fatal] {result_paths[0]} contains missing metric values')
+
+    cols = [METRIC_COLS]
+    for k, path in enumerate(result_paths[1:], start=2):
+        m = pd.read_csv(path).reset_index(drop=True)
+        _same_rows(base, m, path, result_paths[0])
+        if m[list(METRIC_COLS)].isna().any().any():
             sys.exit(f'[fatal] {path} contains missing metric values')
-        frames.append(m)
-
-    f = d.join(frames[0])
-    cols = [('miou', 'F_score')]
-    for k, m in enumerate(frames[1:], start=2):
-        f[f'miou_s{k}'] = m['miou'].to_numpy()
-        f[f'F_score_s{k}'] = m['F_score'].to_numpy()
+        base[f'miou_s{k}'] = m['miou'].to_numpy()
+        base[f'F_score_s{k}'] = m['F_score'].to_numpy()
         cols.append((f'miou_s{k}', f'F_score_s{k}'))
-    return f, cols
+    return base, cols
 
 
 # C-Ref-AVSBench reports the three modality subsets alongside the overall score.
@@ -291,7 +317,6 @@ SUBSETS = [('overall', lambda f: f)] + [
 def main():
     p = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument('--metadata', required=True)
     p.add_argument('--results', nargs='+', required=True,
                    help='one file per training seed of the model')
     p.add_argument('--compare', nargs='*', default=[],
@@ -301,12 +326,11 @@ def main():
     p.add_argument('--seed', type=int, default=SEED)
     args = p.parse_args()
 
-    f, seed_cols = load(args.metadata, args.results)
+    f, seed_cols = load(args.results)
     cmp_cols = []
     if args.compare:
-        g, gcols = load(args.metadata, args.compare)
-        if len(g) != len(f):
-            sys.exit('[fatal] the comparison files do not cover the same rows')
+        g, gcols = load(args.compare)
+        _same_rows(f, g, args.compare[0], args.results[0])
         for k, (mc, fc) in enumerate(gcols, start=1):
             f[f'miou_c{k}'] = g[mc].to_numpy()
             f[f'F_score_c{k}'] = g[fc].to_numpy()
@@ -316,7 +340,6 @@ def main():
     rng = np.random.default_rng(args.seed)
     n_seeds = len(seed_cols)
 
-    print(f'Metadata : {args.metadata}')
     for i, path in enumerate(args.results, start=1):
         print(f'  seed{i}  : {path}')
     for i, path in enumerate(args.compare, start=1):
@@ -337,6 +360,7 @@ def main():
               'comparison seed(s): the across-seed term is omitted from the '
               'paired difference.')
 
+    has_rej = 'abstained' in f.columns
     rows, per_seed_rows, diff_rows = [], [], []
     for label, select in SUBSETS:
         sub = select(f)
@@ -346,8 +370,11 @@ def main():
         stats, info = video_clustered_boot(sub, video_col, rng,
                                            seed_cols=seed_cols,
                                            n_boot=args.n_boot)
-        rows.append([label, len(sub), fmt(stats['miou']), fmt(stats['F_score']),
-                     fmt(stats['J&F'])])
+        row = [label, len(sub), fmt(stats['miou']), fmt(stats['F_score']),
+               fmt(stats['J&F'])]
+        if has_rej:
+            row.append(f"{100 * sub['abstained'].mean():.1f}")
+        rows.append(row)
         per_seed_rows.append(
             [label, len(sub), info['n_vid']]
             + [f'{v:.4f}' for v in info['per_seed']]
@@ -374,7 +401,10 @@ def main():
                                   'n/a', 'n/a', 'n/a'])
 
     print()
-    print(tabulate.tabulate(rows, headers=['Subset', 'samples', 'J', 'F', 'J&F'],
+    headers = ['Subset', 'samples', 'J', 'F', 'J&F']
+    if has_rej:
+        headers.append('rej. %')
+    print(tabulate.tabulate(rows, headers=headers,
                             tablefmt='grid', numalign='right'))
 
     if diff_rows:

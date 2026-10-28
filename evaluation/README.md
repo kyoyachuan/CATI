@@ -1,11 +1,10 @@
-# MISA — evaluation
+# MISA — inference, metrics and analysis
 
-MISA is built on a base model that is loaded with `trust_remote_code`, so its
-modelling code ships inside the base repository rather than here. MISA modifies
-one of those files, which means the modification has to be applied to a specific
-revision of that repository. `prepare_base_model.py` does this: it downloads the
-pinned revision, stages it locally, and replaces the modified file from
-`overlay/`.
+MISA is built on a base model loaded with `trust_remote_code`, so its modelling code ships
+inside the base repository rather than here. MISA modifies one of those files, which means
+the modification has to be applied to a specific revision of that repository.
+`prepare_base_model.py` does this: it downloads the pinned revision, stages it locally, and
+replaces the modified file from `overlay/`.
 
     base repository  ByteDance/Sa2VA-1B
     revision         1059a41774e0541f4d2a333ae8e9b97b64901f89
@@ -13,6 +12,25 @@ pinned revision, stages it locally, and replaces the modified file from
 ## Install
 
     pip install -r requirements.txt
+
+## What you need
+
+| | |
+| :-- | :-- |
+| `finetune.pth` | the MISA checkpoint, from the model artifact (see the root README) |
+| Ref-AVS media and masks | laid out as below |
+| `../data/c-ref-avsbench_metadata.csv` | the evaluation split, already in this repository |
+
+Expected data layout:
+
+    <data-root>/media/<vid>/frames/<i>.jpg        i = 0 .. frames-1
+    <data-root>/media/<vid>/audio.wav
+    <data-root>/gt_mask/<vid>/fid_<fid>/0000<i>.png
+
+Metadata columns used: `vid`, `fid`, `exp` and `mod_split`, where `mod_split` is one of
+`Audio-Centric`, `AV-Grounded` or `Visual-Centric`. The released metadata is
+C-Ref-AVSBench, which is already the filtered evaluation split, so there is no split
+selection or train-overlap filtering to apply.
 
 ## Run
 
@@ -22,11 +40,34 @@ pinned revision, stages it locally, and replaces the modified file from
     # 2. evaluate
     python evaluate.py \
         --model-path ./base_model \
-        --checkpoint ./checkpoints/misa_cati.pth \
-        --metadata ./data/c-ref-avsbench_metadata.csv \
+        --checkpoint ./finetune.pth \
+        --metadata ../data/c-ref-avsbench_metadata.csv \
         --data-root ./refavs \
         --out results.csv
 
     # 3. report with confidence intervals
-    python analyze.py \
-        --metadata ./data/c-ref-avsbench_metadata.csv --results results.csv
+    python analyze.py --results results.csv
+
+## Output
+
+`results.csv` has one row per expression: every column of the input metadata, followed by
+`miou`, `F_score`, `is_null` and `abstained`. The means are printed at the end. For an
+expression whose ground truth is empty (`is_null`), both metric columns hold the Null
+metric instead: the fraction of the frame the model predicted, where a correct abstention
+is near zero. `abstained` records that no `[SEG]` token was produced, which is the model
+answering with a rejection.
+
+`analyze.py` prints J, F and J&F per subset with the half-width of a 95% confidence
+interval from a bootstrap that resamples **videos** rather than expressions, since
+expressions from the same video share frames, objects and separation quality. Rows are
+reported overall and per `mod_split`, with the rejection rate alongside when `abstained`
+is present. Passing several result files treats them as training seeds of one model and
+combines the bootstrap and across-seed terms; `--compare` adds a second model evaluated on
+the same rows and reports the paired difference, which cancels the video-to-video
+variation common to both and is much tighter than differencing two marginal intervals.
+
+## Metrics
+
+`metrics.py` is ported from the Ref-AVS reference implementation
+(`utils/metric/utility.py` in https://github.com/GeWu-Lab/Ref-AVS) so that the numbers are
+comparable.
