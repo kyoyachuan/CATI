@@ -80,3 +80,24 @@ comparison.
  
     python build_label_noise.py --metadata augmented_metadata.csv \
         --ratio 0.10 --out ../data/cati_train_noisy_r10.csv
+
+## OmniSep separation for the counterfactual paired test set
+
+## What you need
+ 
+| | |
+| :-- | :-- |
+| a trained OmniSep run directory | containing `checkpoints/best_model.pt` and `train-args.json` |
+| the soundtracks | `<media-root>/<vid>/audio.wav` |
+| `../data/ref-avsbench_metadata.csv` | needs `vid`, `fid`, `exp`, `category`, `subcategory` |
+ 
+OmniSep itself is not vendored here; `clipsep`, `omnisep`, `utils` and ImageBind come
+from the OmniSep release.
+ 
+### Run
+ 
+    cd OmniSep/omnisep
+    OMP_NUM_THREADS=1 python refavs_infer2.py \
+        -o <trained-omnisep-run-dir> \
+        --metadata ../data/ref-avsbench_metadata.csv \
+        --media-root ./media
