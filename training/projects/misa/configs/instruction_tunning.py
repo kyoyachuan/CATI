@@ -13,12 +13,12 @@ from xtuner.dataset.map_fns import template_map_fn_factory
 from third_parts.mmdet.models.losses import DiceLoss, CrossEntropyLoss
 from peft import LoraConfig
 
-from projects.sa2va_audio_v3.models.internvl import InternVL_Slowfast
+from projects.misa.models.internvl import InternVL_Slowfast
 
-from projects.sa2va_audio_v3.models import VideoLLaVASAMModel, SAM2TrainRunner, VideoLLaVASAMModel_zero3
-from projects.sa2va_audio_v3.datasets import video_lisa_collate_fn
-from projects.sa2va_audio_v3.models.preprocess.image_resize import DirectResize
-from projects.sa2va_audio_v3.datasets import RAVSDataset, RAVSAugmentedDataset
+from projects.misa.models import VideoLLaVASAMModel, SAM2TrainRunner, VideoLLaVASAMModel_zero3
+from projects.misa.datasets import video_lisa_collate_fn
+from projects.misa.models.preprocess.image_resize import DirectResize
+from projects.misa.datasets import RAVSDataset, RAVSAugmentedDataset
 
 #######################################################################
 #                          PART 1  Settings                           #
@@ -26,8 +26,8 @@ from projects.sa2va_audio_v3.datasets import RAVSDataset, RAVSAugmentedDataset
 # Model
 path = 'OpenGVLab/InternVL2_5-1B'
 base_path = "ByteDance/Sa2VA-1B"
-output_path = '' # TODO: add path
-pretrained_pth = '' # TODO: add audio-text pretrain path
+output_path = '../checkpoints/misa_cati' # TODO: add path
+pretrained_pth = '../checkpoints/pretrain.pth' # TODO: add audio-text pretrain path
 
 # Data
 template = "qwen_chat"
@@ -122,8 +122,8 @@ model = dict(
 
 ravs_dataset = dict(
     type=RAVSDataset,
-    data_dir='', # TODO: add path
-    metadata_filename='', # TODO: add metadata filename
+    data_dir='./refavs', # TODO: add path
+    metadata_filename='ref-avsbench_metadata.csv', # TODO: add metadata filename
     tokenizer=tokenizer,
     template_map_fn=dict(
         type=template_map_fn_factory, template=prompt_template),
@@ -140,11 +140,11 @@ ravs_dataset = dict(
 
 ravs_augmented_dataset = dict(
     type=RAVSAugmentedDataset,
-    data_dir='', # TODO: add path
-    metadata_filename='', # TODO: add metadata filename
-    img_folder='', # TODO: add sub-folder
-    audio_folder='', # TODO: add sub-folder
-    gt_folder='', # TODO: add sub-folder
+    data_dir='./refavs', # TODO: add path
+    metadata_filename='cati_metadata.csv', # TODO: add metadata filename
+    img_folder='media', # TODO: add sub-folder
+    audio_folder='augmented', # TODO: add sub-folder
+    gt_folder='gt_mask', # TODO: add sub-folder
     tokenizer=tokenizer,
     template_map_fn=dict(
         type=template_map_fn_factory, template=prompt_template),
@@ -154,7 +154,6 @@ ravs_augmented_dataset = dict(
     extra_image_processor=extra_image_processor,
     sampled_frames=10,
     use_audio=True,
-    subset=None,
     wo_img=False,
     repeats=3,
 )

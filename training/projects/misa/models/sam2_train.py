@@ -11,7 +11,7 @@ from mmengine.model import BaseModule
 
 from vlm.utils import load_checkpoint_with_prefix, load_state_dict_to_model
 
-BASE_DIR = '../pretrained'
+BASE_DIR = './pretrained'
 
 
 class SAM2TrainRunner(BaseModule):
@@ -30,7 +30,7 @@ class SAM2TrainRunner(BaseModule):
             hydra_overrides_extra = []
         hydra_overrides = [
             ## Extension: LLM prompt
-            "++model._target_=projects.sa2va_audio_v3.models.extension.SAM2Base",
+            "++model._target_=projects.misa.models.extension.SAM2Base",
         ]
 
         if apply_postprocessing:

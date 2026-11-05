@@ -20,12 +20,14 @@ replaces the modified file from `overlay/`.
 | `finetune.pth` | the MISA checkpoint, from the model artifact (see the root README) |
 | Ref-AVS media and masks | laid out as below |
 | `../data/c-ref-avsbench_metadata.csv` | the evaluation split, already in this repository |
+| counterfactual audio | the audio artifact, for `--audio counterfactual` (see the root README) |
 
 Expected data layout:
 
     <data-root>/media/<vid>/frames/<i>.jpg        i = 0 .. frames-1
     <data-root>/media/<vid>/audio.wav
     <data-root>/gt_mask/<vid>/fid_<fid>/0000<i>.png
+    <cf-root>/<aid>/audio.wav                     --audio counterfactual only
 
 Metadata columns used: `vid`, `fid`, `exp` and `mod_split`, where `mod_split` is one of
 `Audio-Centric`, `AV-Grounded` or `Visual-Centric`. The released metadata is
@@ -47,6 +49,55 @@ selection or train-overlap filtering to apply.
 
     # 3. report with confidence intervals
     python analyze.py --results results.csv
+
+## Perturbing the audio
+ 
+`--audio` changes what the model hears and leaves the frames, the expression and the
+ground-truth mask alone, so the four conditions are directly comparable:
+ 
+| | |
+| :-- | :-- |
+| `original` | the clip's own soundtrack; the default |
+| `silent` | zeros of the same length |
+| `swap` | the soundtrack of another clip, drawn at random |
+| `counterfactual` | `<cf-root>/<aid>/audio.wav`, the manipulated mixture |
+ 
+    # silence, on the Audio-Centric subset
+    python evaluate.py ... --audio silent \
+        --subset Audio-Centric --out results_silent_audio.csv
+ 
+    # a soundtrack from an unrelated scene
+    python evaluate.py ... --audio swap \
+        --swap-metadata ../data/ref-avsbench_metadata.csv \
+        --subset Audio-Centric --out results_swap_audio.csv
+ 
+    # the counterfactual paired test set
+    python evaluate.py \
+        --model-path ./base_model --checkpoint ./finetune.pth \
+        --metadata ../data/counterfactual_testing_metadata.csv \
+        --data-root ./refavs --cf-root ./counterfactual_testing_audio \
+        --audio counterfactual --out results_cf.csv
+
+## Analysis
+ 
+Three scripts read the results files; they share one set of confidence-interval
+machinery, which lives in `analyze.py` and the other two import.
+ 
+| | |
+| :-- | :-- |
+| `analyze.py` | J, F and J&F per subset, and the paired difference between two models |
+| `analyze_counterfactual.py` | the flip rate on the counterfactual paired test set |
+| `analyze_perturbation.py` | an original run against a silent or swapped one |
+ 
+### Counterfactual flip rate
+ 
+    python analyze_counterfactual.py --results results_cf.csv
+ 
+### Silence and swapped audio
+ 
+    python analyze_perturbation.py --results results.csv \
+        --negative results_silent.csv --negative-label silent \
+        --subset Audio-Centric
 
 ## Output
 

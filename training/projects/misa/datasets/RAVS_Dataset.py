@@ -329,21 +329,17 @@ class RAVSDataset(Dataset):
 
         # prepare text
         expressions = [exp, ]
-        text_dict = self.prepare_text(select_k, expressions, num_image_tokens=self.patch_token, cat=subcategory, captions=captions, cond=cond, len_audio=len(audio_path), uid=df_one_video['uid'])
+        text_dict = self.prepare_text(select_k, expressions, num_image_tokens=self.patch_token, cat=subcategory, len_audio=len(audio_path), uid=df_one_video['uid'])
 
         ret = {'images': images, 'video_masks': video_masks, 'conversation': text_dict['conversation'],
-               'fast_images': fast_video_frames, 'fast_video_masks': fast_video_masks, 'audio': audio_path}
+               'fast_images': fast_video_frames, 'audio': audio_path}
         return ret
 
-    def prepare_text(self, n_frames, expressions, num_image_tokens=256, n_fast_images=50, cat=None, captions=None, cond='vid', len_audio=1, uid=None):
+    def prepare_text(self, n_frames, expressions, num_image_tokens=256, n_fast_images=50, cat=None, len_audio=1, uid=None):
         fast_frame_token_str = ''
 
         frame_token_str = ''
-        if self.use_qformer:
-            frame_token_str = f'{self.IMG_START_TOKEN}' \
-                            f'{self.IMG_CONTEXT_TOKEN * 32}' \
-                            f'{self.IMG_END_TOKEN}'
-        elif not self.wo_img:
+        if not self.wo_img:
             frame_token_str = f'{self.IMG_START_TOKEN}' \
                             f'{self.IMG_CONTEXT_TOKEN * num_image_tokens}' \
                             f'{self.IMG_END_TOKEN}'
@@ -453,13 +449,6 @@ class RAVSDataset(Dataset):
                 data_dict['pixel_values'] = pixel_values
             if self.extra_image_processor is not None:
                 data_dict['g_pixel_values'] = extra_pixel_values
-    
-            # random drop patches, set pixel values to 0
-            if random.random() < self.patch_drop and data_dict['gate_patch_drop']:
-                box_x = random.randint(0, ori_width - 100)
-                box_y = random.randint(0, ori_height - 100)
-                for frame_idx, _ in enumerate(data_dict['pixel_values']):
-                    data_dict['pixel_values'][frame_idx, :, box_y:box_y + 100, box_x:box_x + 100] = 0
 
             # process and get masks
             if data_dict['video_masks'] is not None:

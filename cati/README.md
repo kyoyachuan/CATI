@@ -69,3 +69,14 @@ All audio is mono at 24 kHz. Clips are 10 s.
         --data-root ./augmented
  
 Pass `--verify` to `generate` to run this immediately afterwards.
+
+## Label noise
+ 
+`build_label_noise.py` builds the mislabelled training sets for the robustness study. A
+noisy row keeps its audio and its target mask and carries an expression drawn from a
+different keyword: the mixture was manipulated to satisfy one relation and the text asks
+for another. `--ratio 1.0` reproduces the random-expression row of the state-manipulation
+comparison.
+ 
+    python build_label_noise.py --metadata augmented_metadata.csv \
+        --ratio 0.10 --out ../data/cati_train_noisy_r10.csv

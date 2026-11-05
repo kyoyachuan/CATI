@@ -10,6 +10,7 @@ trained on; and C-Ref-AVSBench, a leakage-filtered modality-split evaluation set
 | Folder | Contents |
 | :-- | :-- |
 | `data/` | Metadata for every dataset and split used in the paper |
+| `benchmark/` | Scripts to build C-Ref-AVSBench from the Ref-AVSBench metadata |
 | `cati/` | Generation of the counterfactual audio (see `cati/README.md`) |
 | `training/` | Pretraining and instruction tuning of MISA (see `training/README.md`) |
 | `evaluation/` | Inference, metrics and confidence-interval analysis (see `evaluation/README.md`) |
@@ -54,6 +55,5 @@ Which of these you need depends on the stage you want to run.
 | Data | The generated audio: `training_augmentation_audio/` and `counterfactual_testing_audio/`, each sample holding its mixture and the stems it was built from | https://anonymous-hf.com/a/38sx3ye9nik3/ |
 | Model | `pretrain.pth` from stage 1 and `finetune.pth` from stage 2, the checkpoint that reproduces the reported results | https://anonymous-hf.com/a/nv7f1271x2ft/ |
  
-With the data artifact, `cati/` is not needed to train: the counterfactual audio is
-already generated. With the model artifact, `training/` is not needed to evaluate.
+With the data artifact, `benchmark/` is not needed to generate the evaluation split. `cati/` is not needed to train: the counterfactual audio is already generated. With the model artifact, `training/` is not needed to evaluate.
  

@@ -13,12 +13,12 @@ from xtuner.dataset.map_fns import template_map_fn_factory
 from third_parts.mmdet.models.losses import DiceLoss, CrossEntropyLoss
 from peft import LoraConfig
 
-from projects.sa2va_audio_v3.models.internvl import InternVL_Slowfast
+from projects.misa.models.internvl import InternVL_Slowfast
 
-from projects.sa2va_audio_v3.models import VideoLLaVASAMModel, SAM2TrainRunner, VideoLLaVASAMModel_zero3
-from projects.sa2va_audio_v3.datasets import video_lisa_collate_fn
-from projects.sa2va_audio_v3.models.preprocess.image_resize import DirectResize
-from projects.sa2va_audio_v3.datasets import AudioCapsDataset, MusicQADataset
+from projects.misa.models import VideoLLaVASAMModel, SAM2TrainRunner, VideoLLaVASAMModel_zero3
+from projects.misa.datasets import video_lisa_collate_fn
+from projects.misa.models.preprocess.image_resize import DirectResize
+from projects.misa.datasets import AudioCapsDataset, MusicQADataset
 
 
 #######################################################################
@@ -27,7 +27,7 @@ from projects.sa2va_audio_v3.datasets import AudioCapsDataset, MusicQADataset
 # Model
 path = 'OpenGVLab/InternVL2_5-1B'
 base_path = None
-output_path = '' # TODO: add path
+output_path = '../checkpoints/pretrain/' # TODO: add path
 pretrained_pth = None
 
 # Data
@@ -116,8 +116,8 @@ model = dict(
 
 audiocaps_dataset = dict(
     type=AudioCapsDataset,
-    data_dir='', # TODO: add path
-    meta_path='', # TODO: add full path
+    data_dir='./audiocaps_raw_audio', # TODO: add path
+    meta_path='../audiocaps/dataset2.0/train.csv', # TODO: add full path
     tokenizer=tokenizer,
     template_map_fn=dict(
         type=template_map_fn_factory, template=prompt_template),
@@ -133,9 +133,9 @@ audiocaps_dataset = dict(
 
 musicqa_dataset = dict(
     type=MusicQADataset,
-    data_dir='', # TODO: add path
-    pretrained_meta='', # TODO: add full path
-    finetuned_meta='', # TODO: add full path
+    data_dir='./musicqa/audios', # TODO: add path
+    pretrained_meta='../musicqa/PretrainMusicQA.json', # TODO: add full path
+    finetuned_meta='../musicqa/FinetuneMusicQA.json', # TODO: add full path
     tokenizer=tokenizer,
     template_map_fn=dict(
         type=template_map_fn_factory, template=prompt_template),

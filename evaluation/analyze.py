@@ -16,11 +16,19 @@ terms:
 
     python analyze.py --results seed1.csv seed2.csv seed3.csv
 
+--by adds a breakdown by any column of the results file, for example the object
+category, optionally restricted to one modality subset with --subset:
+
+    python analyze.py --results results.csv --by category --subset Audio-Centric
+
 --compare adds a second model evaluated on the same rows and reports the paired
 difference. Both models see the same videos, so the video-to-video variation
 that makes each marginal interval wide is common to both and cancels in the
 difference; comparing two marginal intervals instead is far more conservative
 and can hide a real gain.
+
+analyze_counterfactual.py and analyze_perturbation.py import the interval
+machinery below, so the three tables are computed the same way.
 """
 
 import argparse
@@ -31,6 +39,7 @@ import pandas as pd
 import tabulate
 
 VIDEO_COL_CANDIDATES = ('vid', 'video_id', 'video', 'vid_id')
+CATEGORY_COL_CANDIDATES = ('category', 'subcategory')
 N_BOOT = 2000
 SEED = 0
 
@@ -81,6 +90,19 @@ def _resolve_video_col(df):
         f'No video-id column found. Tried {VIDEO_COL_CANDIDATES}; '
         f'available columns: {list(df.columns)}'
     )
+
+
+def _resolve_category_col(df, requested):
+    """The column to group the per-category table by, or None if there is none."""
+    if requested not in (None, 'auto'):
+        if requested not in df.columns:
+            sys.exit(f'[fatal] no column "{requested}"; '
+                     f'available columns: {list(df.columns)}')
+        return requested
+    for c in CATEGORY_COL_CANDIDATES:
+        if c in df.columns:
+            return c
+    return None
 
 
 def video_clustered_boot(sub, video_col, rng, seed_cols=None, n_boot=N_BOOT):
@@ -243,15 +265,61 @@ def t_pvalue(t, df):
 
 
 
-def fmt(stat, nd=4):
+def clustered_mean(frame, cols, video_col, rng, n_boot=N_BOOT):
+    """
+    Video-clustered bootstrap for the mean of one per-row quantity, given once
+    per training seed as `cols`.
+
+    The same decomposition as video_clustered_boot: the bootstrap term resamples
+    videos, the seed term is the SE of the mean across seeds, and the two are
+    added in quadrature with a Welch-Satterthwaite df. Rows whose value is NaN
+    contribute nothing, so a column may legitimately cover part of the subset.
+
+    Returns (mean, se, df, n_vid, n_used).
+    """
+    if len(frame) == 0:
+        return np.nan, np.nan, np.nan, 0, 0
+
+    per_seed, sums, used = [], [], 0
+    codes, _ = pd.factorize(frame[video_col].astype(str).to_numpy())
+    n_vid = int(codes.max()) + 1
+    cnt = np.zeros(n_vid)
+    for c in cols:
+        x = pd.to_numeric(frame[c], errors='coerce').to_numpy(dtype=float)
+        ok = np.isfinite(x)
+        used = max(used, int(ok.sum()))
+        per_seed.append(float(np.nanmean(x)) if ok.any() else np.nan)
+        sums.append(np.bincount(codes, weights=np.nan_to_num(x), minlength=n_vid))
+        cnt = np.maximum(cnt, np.bincount(codes, weights=ok.astype(float),
+                                          minlength=n_vid))
+    mean = float(np.mean(per_seed)) if np.isfinite(per_seed).all() else np.nan
+    if not np.isfinite(mean) or n_vid < 2:
+        return mean, np.nan, np.nan, n_vid, used
+
+    n_seeds = len(cols)
+    seed_se = (float(np.std(per_seed, ddof=1) / np.sqrt(n_seeds))
+               if n_seeds > 1 else 0.0)
+    draws = rng.integers(0, n_vid, size=(n_boot, n_vid))
+    den = cnt[draws].sum(axis=1)
+    den[den == 0] = np.nan
+    b = np.mean([s[draws].sum(axis=1) / den for s in sums], axis=0)
+    boot_se = float(np.nanstd(b, ddof=1))
+    se = float(np.sqrt(boot_se ** 2 + seed_se ** 2))
+    df = (welch_df(boot_se ** 2, n_vid - 1, seed_se ** 2, n_seeds - 1)
+          if seed_se > 0 else n_vid - 1)
+    return mean, se, df, n_vid, used
+
+
+def fmt(stat, nd=4, signed=False):
     """'mean ± h' where h is the 95% CI HALF-WIDTH (t_crit x SE), so the printed interval is [mean - h, mean + h]."""
-    mean, se, df = (stat + (np.nan,))[:3] if len(stat) < 3 else stat
+    mean, se, df = (stat + (np.nan,))[:3] if len(stat) < 3 else stat[:3]
     if not np.isfinite(mean):
         return 'n/a'
+    m = f'{mean:+.{nd}f}' if signed else f'{mean:.{nd}f}'
     tc = t_crit(df)
     if not (np.isfinite(se) and np.isfinite(tc)):
-        return f'{mean:.{nd}f} ± n/a'
-    return f'{mean:.{nd}f} ± {tc * se:.{nd}f}'
+        return f'{m} ± n/a'
+    return f'{m} ± {tc * se:.{nd}f}'
 
 
 KEY_COLS = ('vid', 'fid', 'exp')
@@ -314,6 +382,56 @@ SUBSETS = [('overall', lambda f: f)] + [
 ]
 
 
+def report_groups(groups, video_col, rng, seed_cols, cmp_cols, args, has_rej,
+                  show_videos=False):
+    """
+    Statistics for a list of (label, rows) groups: the value rows, the per-seed
+    decomposition, and the paired differences when a comparison is given. The
+    modality subsets and the per-category breakdown share this path, so the two
+    tables are computed identically.
+    """
+    rows, per_seed_rows, diff_rows = [], [], []
+    for label, sub in groups:
+        if len(sub) == 0:
+            continue
+
+        stats, info = video_clustered_boot(sub, video_col, rng,
+                                           seed_cols=seed_cols,
+                                           n_boot=args.n_boot)
+        row = [label, len(sub)]
+        if show_videos:
+            row.append(info['n_vid'])
+        row += [fmt(stats['miou']), fmt(stats['F_score']), fmt(stats['J&F'])]
+        if has_rej:
+            row.append(f"{100 * sub['abstained'].mean():.1f}")
+        rows.append(row)
+        per_seed_rows.append(
+            [label, len(sub), info['n_vid']]
+            + [f'{v:.4f}' for v in info['per_seed']]
+            + [f"{info['boot_se']:.4f}" if np.isfinite(info['boot_se']) else 'n/a',
+               f"{info['seed_se']:.4f}" if np.isfinite(info['seed_se']) else 'n/a',
+               f"{info['df']:.0f}" if np.isfinite(info['df']) else 'n/a',
+               fmt(stats['J&F'])])
+
+        if cmp_cols:
+            d = paired_diff(sub, video_col, rng, seed_cols, cmp_cols,
+                            n_boot=args.n_boot)
+            tc = t_crit(d['df'])
+            if np.isfinite(d['se']) and np.isfinite(tc):
+                h = tc * d['se']
+                t = d['diff'] / d['se'] if d['se'] > 0 else np.nan
+                pval = t_pvalue(t, d['df'])
+                diff_rows.append([
+                    label, len(sub), d['n_vid'], f"{d['a']:.4f}",
+                    f"{d['b']:.4f}", f"{d['diff']:+.4f} ± {h:.4f}",
+                    'yes' if (d['diff'] - h) * (d['diff'] + h) > 0 else 'no',
+                    f'{pval:.4f}' if np.isfinite(pval) else 'n/a'])
+            else:
+                diff_rows.append([label, len(sub), d['n_vid'], 'n/a', 'n/a',
+                                  'n/a', 'n/a', 'n/a'])
+    return rows, per_seed_rows, diff_rows
+
+
 def main():
     p = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -322,6 +440,11 @@ def main():
     p.add_argument('--compare', nargs='*', default=[],
                    help='a second model on the same rows, one file per seed')
     p.add_argument('--compare-label', default='baseline')
+    p.add_argument('--by', nargs='?', const='auto', default=None,
+                   help='also report a breakdown by this column, e.g. category; '
+                        'with no value the first category-like column is used')
+    p.add_argument('--subset', default=None, choices=MOD_SPLITS,
+                   help='restrict the --by breakdown to one modality subset')
     p.add_argument('--n-boot', type=int, default=N_BOOT)
     p.add_argument('--seed', type=int, default=SEED)
     args = p.parse_args()
@@ -361,50 +484,17 @@ def main():
               'paired difference.')
 
     has_rej = 'abstained' in f.columns
-    rows, per_seed_rows, diff_rows = [], [], []
-    for label, select in SUBSETS:
-        sub = select(f)
-        if len(sub) == 0:
-            continue
+    groups = [(label, select(f)) for label, select in SUBSETS]
+    rows, per_seed_rows, diff_rows = report_groups(
+        groups, video_col, rng, seed_cols, cmp_cols, args, has_rej)
 
-        stats, info = video_clustered_boot(sub, video_col, rng,
-                                           seed_cols=seed_cols,
-                                           n_boot=args.n_boot)
-        row = [label, len(sub), fmt(stats['miou']), fmt(stats['F_score']),
-               fmt(stats['J&F'])]
-        if has_rej:
-            row.append(f"{100 * sub['abstained'].mean():.1f}")
-        rows.append(row)
-        per_seed_rows.append(
-            [label, len(sub), info['n_vid']]
-            + [f'{v:.4f}' for v in info['per_seed']]
-            + [f"{info['boot_se']:.4f}" if np.isfinite(info['boot_se']) else 'n/a',
-               f"{info['seed_se']:.4f}" if np.isfinite(info['seed_se']) else 'n/a',
-               f"{info['df']:.0f}" if np.isfinite(info['df']) else 'n/a',
-               fmt(stats['J&F'])])
-
-        if cmp_cols:
-            d = paired_diff(sub, video_col, rng, seed_cols, cmp_cols,
-                            n_boot=args.n_boot)
-            tc = t_crit(d['df'])
-            if np.isfinite(d['se']) and np.isfinite(tc):
-                h = tc * d['se']
-                t = d['diff'] / d['se'] if d['se'] > 0 else np.nan
-                pval = t_pvalue(t, d['df'])
-                diff_rows.append([
-                    label, len(sub), d['n_vid'], f"{d['a']:.4f}",
-                    f"{d['b']:.4f}", f"{d['diff']:+.4f} ± {h:.4f}",
-                    'yes' if (d['diff'] - h) * (d['diff'] + h) > 0 else 'no',
-                    f'{pval:.4f}' if np.isfinite(pval) else 'n/a'])
-            else:
-                diff_rows.append([label, len(sub), d['n_vid'], 'n/a', 'n/a',
-                                  'n/a', 'n/a', 'n/a'])
+    def headers_for(first, show_videos=False):
+        h = [first, 'samples'] + (['videos'] if show_videos else [])
+        h += ['J', 'F', 'J&F']
+        return h + ['rej. %'] if has_rej else h
 
     print()
-    headers = ['Subset', 'samples', 'J', 'F', 'J&F']
-    if has_rej:
-        headers.append('rej. %')
-    print(tabulate.tabulate(rows, headers=headers,
+    print(tabulate.tabulate(rows, headers=headers_for('Subset'),
                             tablefmt='grid', numalign='right'))
 
     if diff_rows:
@@ -423,6 +513,36 @@ def main():
             headers=(['Subset', 'samples', 'videos']
                      + [f'seed{i}' for i in range(1, n_seeds + 1)]
                      + ['boot SE', 'seed SE', 'df', 'mean ± 95% CI']),
+            tablefmt='grid', numalign='right'))
+
+    if args.by is None:
+        return
+    cat_col = _resolve_category_col(f, args.by)
+    if cat_col is None:
+        print(f'\n[warn] no column to break down by; tried '
+              f'{CATEGORY_COL_CANDIDATES}. Pass --by <column>.')
+        return
+
+    base = f if args.subset is None else f.loc[f.mod_split == args.subset]
+    scope = 'all expressions' if args.subset is None else args.subset
+    cat_groups = [(str(v), base.loc[base[cat_col].astype(str) == str(v)])
+                  for v in sorted(base[cat_col].dropna().astype(str).unique())]
+    cat_rows, cat_seed_rows, cat_diff_rows = report_groups(
+        cat_groups, video_col, rng, seed_cols, cmp_cols, args, has_rej,
+        show_videos=True)
+
+    print(f'\nBy "{cat_col}" ({scope})')
+    print(tabulate.tabulate(cat_rows,
+                            headers=headers_for(cat_col, show_videos=True),
+                            tablefmt='grid', numalign='right'))
+
+    if cat_diff_rows:
+        print(f'\nPaired difference in J&F by "{cat_col}", '
+              f'primary minus {args.compare_label}')
+        print(tabulate.tabulate(
+            cat_diff_rows,
+            headers=[cat_col, 'samples', 'videos', 'primary',
+                     args.compare_label, 'diff ± 95% CI', 'excl. 0', 'p'],
             tablefmt='grid', numalign='right'))
 
 

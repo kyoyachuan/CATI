@@ -11,23 +11,41 @@ self-describing and analyze.py needs nothing else.
     python evaluate.py \
         --model-path ./base_model \
         --checkpoint ./checkpoints/misa_cati.pth \
-        --metadata ./data/metadata.csv \
+        --metadata ./data/c-ref-avsbench_metadata.csv \
         --data-root ./refavs \
         --out results.csv
 
-Metadata columns used: vid, fid, exp. Every other column is carried through
-untouched. Columns added: miou, F_score, is_null (the ground truth is empty, so
-both metrics hold the Null metric instead) and abstained (no [SEG] token was
-produced, i.e. the model answered with a rejection).
+--audio selects what the model hears, with the frames, the expression and the
+ground-truth mask unchanged:
+
+    original          the clip's own soundtrack (default)
+    silent            zeros
+    swap              the soundtrack of a random clip from --swap-metadata,
+                      by default the Unseen split, whose object categories are
+                      disjoint from those of the evaluated scenes
+    counterfactual    <--cf-root>/<aid>/audio.wav, the manipulated mixture of
+                      the counterfactual paired test set
+
+--subset restricts the run to one modality subset, which is how the silent and
+swap conditions are reported.
+
+Metadata columns used: vid, fid, exp, and aid for --audio counterfactual. Every
+other column is carried through untouched, so the counterfactual metadata
+schema needs no special handling. Columns added: miou, F_score, is_null (the
+ground truth is empty, so both metrics hold the Null metric instead) and
+abstained (no [SEG] token was produced, i.e. the model answered with a
+rejection).
 Expected layout:
 
     <data-root>/media/<vid>/frames/<i>.jpg      i = 0 .. frames-1
     <data-root>/media/<vid>/audio.wav
     <data-root>/gt_mask/<vid>/fid_<fid>/0000<i>.png
+    <cf-root>/<aid>/audio.wav                  --audio counterfactual only
 """
 
 import argparse
 import os
+import random
 
 import cv2
 import numpy as np
@@ -49,6 +67,7 @@ AUDIO_DIM = 1024
 NUM_AUD_TOKENS = 749
 MASK_SIZE = 256
 ADDED_COLUMNS = frozenset({"miou", "F_score", "is_null", "abstained"})
+MOD_SPLITS = ("Audio-Centric", "AV-Grounded", "Visual-Centric")
 PREFIX_TEXT = "<image>Please segment "
 POSTFIX_TEXT = " given the audio and video."
 
@@ -119,7 +138,10 @@ def build_model(args):
     return model, tokenizer
 
 
-def load_audio(path, processor):
+def load_waveform(path):
+    """A 10 s mono waveform at AUDIO_SR. The clip is cropped or zero-padded at
+    the file's own rate and resampled afterwards, which is the order used in
+    training."""
     import librosa
     import soundfile as sf
 
@@ -134,9 +156,60 @@ def load_audio(path, processor):
     if sr != AUDIO_SR:
         wav = librosa.resample(wav, orig_sr=sr, target_sr=AUDIO_SR,
                                res_type="fft")[:AUDIO_SR * AUDIO_SECONDS]
+    return wav
+
+
+def silent_waveform():
+    """Zeros of the same length. The feature extractor normalises by the
+    standard deviation, so a constant signal stays constant."""
+    return np.zeros(AUDIO_SR * AUDIO_SECONDS, dtype=np.float64)
+
+
+def audio_features(wav, processor):
     values = processor(torch.from_numpy(wav), sampling_rate=AUDIO_SR,
                        return_tensors="pt").input_values
     return values.to(torch.bfloat16).cuda()
+
+
+def build_swap_pool(args):
+    """The clips the negative audio is drawn from. The default is the Unseen
+    split, whose object categories do not appear in the evaluated scenes, so a
+    drawn soundtrack cannot name the right object by accident."""
+    pool = pd.read_csv(args.swap_metadata)
+    if "vid" not in pool.columns:
+        raise SystemExit(f"[fatal] {args.swap_metadata} has no vid column")
+    if args.swap_split:
+        if "split" not in pool.columns:
+            raise SystemExit(f"[fatal] {args.swap_metadata} has no split column, "
+                             "so --swap-split cannot be applied")
+        pool = pool.loc[pool.split == args.swap_split]
+    vids = sorted(pool.vid.unique())
+    if not vids:
+        raise SystemExit(f"[fatal] no clips in {args.swap_metadata} with "
+                         f"split == {args.swap_split!r}")
+    missing = {v for v in vids
+               if not os.path.isfile(f"{args.data_root}/media/{v}/audio.wav")}
+    if missing:
+        print(f"[warn] {len(missing)} of {len(vids)} candidate clips have no "
+              f"audio.wav and are dropped, e.g. {sorted(missing)[:3]}")
+        vids = [v for v in vids if v not in missing]
+    print(f"[info] swap pool: {len(vids)} clips from "
+          f"{args.swap_split or 'every split'} of {args.swap_metadata}")
+    return vids
+
+
+def resolve_audio(args, row, swap_pool, rng):
+    """The file to read for this row, or None for silence."""
+    if args.audio == "silent":
+        return None
+    if args.audio == "swap":
+        vid = rng.choice(swap_pool)
+        while vid == row.vid and len(swap_pool) > 1:
+            vid = rng.choice(swap_pool)
+        return f"{args.data_root}/media/{vid}/audio.wav"
+    if args.audio == "counterfactual":
+        return f"{args.cf_root}/{row.aid}/audio.wav"
+    return f"{args.data_root}/media/{row.vid}/audio.wav"
 
 
 def load_sample(args, row):
@@ -165,19 +238,55 @@ def main():
                    help="frames read per video")
     p.add_argument("--sampled-frames", type=int, default=10,
                    help="frames passed to the language model")
+    p.add_argument("--audio", default="original",
+                   choices=("original", "silent", "swap", "counterfactual"),
+                   help="what the model hears, the rest of the input unchanged")
+    p.add_argument("--swap-metadata",
+                   help="--audio swap: metadata the negative audio is drawn from, "
+                        "normally ../data/ref-avsbench_metadata.csv")
+    p.add_argument("--swap-split", default="test_u",
+                   help="--audio swap: split the pool is restricted to, "
+                        "empty string for all of it")
+    p.add_argument("--cf-root",
+                   help="--audio counterfactual: directory holding <aid>/audio.wav")
+    p.add_argument("--seed", type=int, default=0,
+                   help="--audio swap: seed of the draw")
+    p.add_argument("--subset", default=None, choices=MOD_SPLITS,
+                   help="restrict the run to one modality subset")
     p.add_argument("--limit", type=int, default=0)
     p.add_argument("--verbose", action="store_true",
                    help="print the prompt and the generated text per sample")
     args = p.parse_args()
+    if args.audio == "swap" and not args.swap_metadata:
+        p.error("--audio swap needs --swap-metadata")
+    if args.audio == "counterfactual" and not args.cf_root:
+        p.error("--audio counterfactual needs --cf-root")
 
     metadata = pd.read_csv(args.metadata).reset_index(drop=True)
+    if args.subset is not None:
+        if "mod_split" not in metadata.columns:
+            raise SystemExit(f"[fatal] --subset needs a mod_split column, which "
+                             f"{args.metadata} does not have")
+        metadata = (metadata.loc[metadata.mod_split == args.subset]
+                    .reset_index(drop=True))
+        if metadata.empty:
+            raise SystemExit(f"[fatal] no rows with mod_split == {args.subset!r}")
     if args.limit:
         metadata = metadata.head(args.limit)
     clash = ADDED_COLUMNS.intersection(metadata.columns)
     if clash:
         raise SystemExit(f"[fatal] {args.metadata} already has the column(s) "
                          f"{sorted(clash)}, which this script writes")
-    print(f"[info] {len(metadata)} expressions")
+    required = ["vid", "fid", "exp"] + (["aid"] if args.audio == "counterfactual"
+                                        else [])
+    missing = [c for c in required if c not in metadata.columns]
+    if missing:
+        raise SystemExit(f"[fatal] {args.metadata} is missing {missing}")
+    print(f"[info] {len(metadata)} expressions | audio: {args.audio} "
+          f"| subset: {args.subset or 'all'}")
+
+    rng = random.Random(args.seed)
+    swap_pool = build_swap_pool(args) if args.audio == "swap" else None
 
     model, tokenizer = build_model(args)
     processor = Wav2Vec2FeatureExtractor.from_pretrained(AUDIO_ENCODER,
@@ -187,7 +296,9 @@ def main():
     for _, row in tqdm(metadata.iterrows(), total=len(metadata)):
         text = PREFIX_TEXT + row.exp.lower().replace('.', '') + POSTFIX_TEXT
         images, gt_masks = load_sample(args, row)
-        audio = load_audio(f"{args.data_root}/media/{row.vid}/audio.wav", processor)
+        audio_path = resolve_audio(args, row, swap_pool, rng)
+        wav = silent_waveform() if audio_path is None else load_waveform(audio_path)
+        audio = audio_features(wav, processor)
 
         with torch.no_grad():
             result = model.predict_forward(video=images, text=text, audio=audio,
@@ -222,8 +333,14 @@ def main():
 
     df = pd.DataFrame(results)
     df.to_csv(args.out, index=False)
-    print(f"\nJ {df.miou.mean():.04f} | F {df.F_score.mean():.04f} "
-          f"| J&F {(df.miou.mean() + df.F_score.mean()) / 2:.04f}")
+    scope = args.audio + (f", {args.subset}" if args.subset else "")
+    print(f"\n[{scope}] J {df.miou.mean():.04f} | F {df.F_score.mean():.04f} "
+          f"| J&F {(df.miou.mean() + df.F_score.mean()) / 2:.04f} "
+          f"| rejection rate {df.abstained.mean():.04f}")
+    if args.audio in ("silent", "swap"):
+        print("[note] J&F under a perturbed input is not a score: under silence "
+              "the correct output is a rejection, and under a swapped "
+              "soundtrack the expression has no valid referent")
     print(f"wrote {args.out}")
 
 

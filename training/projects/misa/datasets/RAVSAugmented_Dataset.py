@@ -131,11 +131,6 @@ class RAVSAugmentedDataset(Dataset):
         self.tokenizer = BUILDER.build(tokenizer)
         self.sampled_frames = sampled_frames
         self.lazy = lazy
-        self.aud_drop = aud_drop
-        self.rand_mask = rand_mask
-        self.rand_rep = rand_rep
-        self.vid_drop = vid_drop
-        self.patch_drop = patch_drop
         self.max_length = max_length
         self.template_map_fn = template_map_fn
         if isinstance(self.template_map_fn, dict) and self.lazy:
@@ -319,7 +314,6 @@ class RAVSAugmentedDataset(Dataset):
         video_masks = []
         for selected_mask_index in selected_frame_indexes:
             video_masks.append(os.path.join(vid, f'fid_{fid}', f'0000{str(selected_mask_index)}.png'))
-        fast_video_masks = None
 
         audio_path = []
         audio_path.append(os.path.join(self.audio_path, f'{aid}', 'audio.wav'))
@@ -329,18 +323,14 @@ class RAVSAugmentedDataset(Dataset):
         text_dict = self.prepare_text(select_k, expressions, num_image_tokens=self.patch_token, cat=subcategory, len_audio=len(audio_path))
 
         ret = {'images': images, 'video_masks': video_masks, 'conversation': text_dict['conversation'],
-               'fast_images': fast_video_frames, 'fast_video_masks': fast_video_masks, 'audio': audio_path}
+               'fast_images': fast_video_frames, 'audio': audio_path}
         return ret
 
-    def prepare_text(self, n_frames, expressions, num_image_tokens=256, n_fast_images=50, cat=None, captions=None, cond='vid', len_audio=1):
+    def prepare_text(self, n_frames, expressions, num_image_tokens=256, n_fast_images=50, cat=None, len_audio=1):
         fast_frame_token_str = ''
 
         frame_token_str = ''
-        if self.use_qformer:
-            frame_token_str = f'{self.IMG_START_TOKEN}' \
-                            f'{self.IMG_CONTEXT_TOKEN * 32}' \
-                            f'{self.IMG_END_TOKEN}'
-        elif not self.wo_img:
+        if not self.wo_img:
             frame_token_str = f'{self.IMG_START_TOKEN}' \
                             f'{self.IMG_CONTEXT_TOKEN * num_image_tokens}' \
                             f'{self.IMG_END_TOKEN}'
