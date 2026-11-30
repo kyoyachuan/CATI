@@ -89,7 +89,7 @@ comparison.
 | :-- | :-- |
 | a trained OmniSep run directory | containing `checkpoints/best_model.pt` and `train-args.json` |
 | the soundtracks | `<media-root>/<vid>/audio.wav` |
-| `../data/counterfactual_source_selection.csv` | the sources to separate: `vid`, `subcategory`, 348 stems over 199 videos, already in this repository |
+| `../data/counterfactual_candidate_sources.csv` | the sources to separate: `vid`, `subcategory`, 348 stems over 199 videos, already in this repository |
  
 OmniSep itself is not vendored here; `clipsep`, `omnisep`, `utils` and ImageBind come
 from the OmniSep release.
@@ -99,7 +99,7 @@ from the OmniSep release.
     cd OmniSep/omnisep
     OMP_NUM_THREADS=1 python infer_omnisep.py \
         -o <trained-omnisep-run-dir> \
-        --selection ../data/counterfactual_source_selection.csv \
+        --selection ../data/counterfactual_candidate_sources.csv \
         --media-root ./media
 
 ## Composing the counterfactual paired test set
@@ -109,14 +109,14 @@ from the OmniSep release.
 | | |
 | :-- | :-- |
 | the OmniSep stems | `<media-root>/<vid>/<stems-dir>/<subcategory>.wav`, one per separated source |
-| `../data/counterfactual_for_composition.csv` | the targets to compose: `vid`, `subcategory`, `fid`, `split`, 20 targets over 10 videos, already in this repository |
+| `../data/counterfactual_composition_targets.csv` | the targets to compose: `vid`, `subcategory`, `fid`, `split`, 20 targets over 10 videos, already in this repository |
  
 ### Run
  
     python cati.py generate \
         --stems omnisep \
         --skip-sampling \
-        --sep-set ../data/counterfactual_for_composition.csv \
+        --sep-set ../data/counterfactual_composition_targets.csv \
         --media-root ./media \
         --out-root ./counterfactual_testing_audio \
         --out-metadata counterfactual_testing.csv
