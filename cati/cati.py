@@ -8,15 +8,29 @@ paired with a matched referring expression, so the correct target changes with
 the audio alone.
 
   separate   split each soundtrack into vocal / non-vocal stems
-  generate   build the counterfactual set from the two selection files
+  generate   manipulate and compose the counterfactual mixtures
   verify     check each mixture against its assigned keyword (off by default)
 
-The training augmentation and the counterfactual test set come from one run
-over both Ref-AVS splits, each paired with its own half of the MUSIC21 solo
-recordings, so a recording heard during training never appears in a test
-mixture:
+The training augmentation is generated over both Ref-AVS splits in one run,
+each split paired with its own half of the MUSIC21 solo recordings, so a solo
+recording heard during training never appears in a held-out mixture:
 
   generate --split train test_s --music-split MUSIC21/train.csv MUSIC21/test.csv
+
+The counterfactual paired test set is the same stage over different stems. Its
+sources are separated with OmniSep from each clip's own soundtrack
+(omnisep/infer_omnisep.py), never with ht-demucs or from MUSIC21, so the two
+sets share no part of their separation front-end:
+
+  generate --stems omnisep --skip-sampling \
+           --sep-set data/counterfactual_for_composition.csv
+
+The pairing is implicit in the selection, there and in training alike: a video
+contributes one row per annotated source, so each keyword composes one mixture
+per source, and the mixtures of one video and keyword differ only in which
+source the audio makes the referent. The two manual validation stages of the
+test set are judgements rather than code, so the command above reproduces its
+construction but not the released set.
 
 See README.md for the layout and usage.
 """
@@ -142,10 +156,10 @@ EXPRESSIONS = {
 SEPARATION_TYPES = ["loudest_volume", "lowest_volume", "first_sounding",
                     "last_sounding", "longest_duration", "shortest_duration",
                     "sounding_source"]
-SAMPLING_TYPES = ["loudest_volume", "lowest_volume", "fastest_speed",
-                  "slowest_speed", "first_sounding", "last_sounding",
-                  "longest_duration", "shortest_duration", "sounding_source",
-                  "muted_instrument"]
+ALL_TYPES = ["loudest_volume", "lowest_volume", "fastest_speed",
+             "slowest_speed", "first_sounding", "last_sounding",
+             "longest_duration", "shortest_duration", "sounding_source",
+             "muted_instrument"]
 
 
 # ----------------------------------------------------------------------------- #
@@ -373,11 +387,28 @@ def solo_candidates(index, subcategory):
     return out
 
 
-def stem_paths(media_root, vid, subcategory):
-    d = os.path.join(media_root, vid, "stems")
+def stem_paths(args, row, by_video):
+    """
+    The target and reference stem of a row, by the front-end that separated it.
+
+    demucs splits the soundtrack in two, so the reference is whichever half the
+    target is not. OmniSep separates one stem per annotated source, so the
+    reference is the video's other annotated source, named by the selection; the
+    stems are then of two objects in the same scene rather than of a voice
+    against everything else, which is what lets the rhythm and muted keywords be
+    composed from them.
+    """
+    if args.stems == "omnisep":
+        others = [c for c in by_video.get(row.vid, []) if c != row.subcategory]
+        if len(others) != 1:
+            return None, None
+        d = os.path.join(args.media_root, row.vid, args.stems_dir)
+        return (os.path.join(d, f"{row.subcategory}.wav"),
+                os.path.join(d, f"{others[0]}.wav"))
+    d = os.path.join(args.media_root, row.vid, "stems")
     vocal = os.path.join(d, "vocals.wav")
     other = os.path.join(d, "no_vocals.wav")
-    return (vocal, other) if subcategory in VOCAL_SUBCATEGORIES else (other, vocal)
+    return (vocal, other) if row.subcategory in VOCAL_SUBCATEGORIES else (other, vocal)
 
 
 def emit(records, row, aid, keyword, rng):
@@ -387,21 +418,49 @@ def emit(records, row, aid, keyword, rng):
 
 
 def generate_from_separation(df, args, rng, records):
-    for row in tqdm(list(df.itertuples(index=False)), desc="separation path"):
-        tgt_path, ref_path = stem_paths(args.media_root, row.vid, row.subcategory)
+    """
+    One mixture per row and keyword, from stems of the row's own soundtrack.
+
+    The pairing is implicit in the selection: a video contributes one row per
+    annotated source, so the mixtures of one video and one keyword share the
+    video, the frames and the referred attribute and differ only in which source
+    the manipulated audio makes the referent. That group is a counterfactual
+    pair, and nothing here treats it specially -- it is the selection that
+    decides whether a group forms.
+
+    Which keywords are available depends on the stems. The rhythm and muted
+    keywords need a stem of a single source, which OmniSep gives and a demucs
+    vocal / non-vocal split of a mixed soundtrack does not.
+    """
+    by_video = df.groupby("vid")["subcategory"].apply(lambda s: sorted(set(s)))
+    keywords = ALL_TYPES if args.stems == "omnisep" else SEPARATION_TYPES
+    for row in tqdm(list(df.itertuples(index=False)), desc=f"{args.stems} stems"):
+        tgt_path, ref_path = stem_paths(args, row, by_video)
+        if tgt_path is None:
+            print(f"[warn] {row.vid}/{row.subcategory}: the video does not hold "
+                  "exactly one other annotated source to use as the reference")
+            continue
         try:
             target_full = load_mono(tgt_path)
             reference_full = load_mono(ref_path)
         except Exception as e:
             print(f"[warn] {row.vid}: cannot read stems ({type(e).__name__})")
             continue
-        for keyword in SEPARATION_TYPES:
+        for keyword in keywords:
             aid = make_aid()
             try:
                 if keyword == "sounding_source":
                     write_sample(args.out_root, aid, target_full.copy(), None,
                                  target_full.copy())
+                elif keyword == "muted_instrument":
+                    # the referred instrument is the silent one
+                    write_sample(args.out_root, aid, np.zeros_like(reference_full),
+                                 reference_full, reference_full.copy())
                 else:
+                    # A stem is as long as the clip, so under the rhythm
+                    # operators the faster one ends before the window closes and
+                    # is zero-padded to fill it; the sampling path crops a longer
+                    # excerpt first and does not.
                     t, r = pad_to_match(target_full.copy(), reference_full.copy())
                     t, r = MANIPULATION[keyword](t, r, rng)
                     t, r, mixed = mix(t, r)
@@ -430,7 +489,7 @@ def generate_from_sampling(df, args, rng, records, solo_index):
         except Exception as e:
             print(f"[warn] {row.vid}: cannot read recordings ({type(e).__name__})")
             continue
-        for keyword in SAMPLING_TYPES:
+        for keyword in ALL_TYPES:
             aid = make_aid()
             crop = STRETCH_CROP_SECONDS if keyword in ("fastest_speed", "slowest_speed") \
                 else CLIP_SECONDS
@@ -780,10 +839,19 @@ def build_parser():
     s.add_argument("--overwrite", action="store_true")
     s.set_defaults(func=run_separate)
 
-    g = sub.add_parser("generate", help="build the counterfactual set")
+    g = sub.add_parser("generate", help="manipulate and compose the mixtures")
     g.add_argument("--sep-set", default="data/d_separation_sets.csv")
     g.add_argument("--samp-set", default="data/d_sampling_sets.csv")
     g.add_argument("--media-root", default="./media")
+    g.add_argument("--stems", default="demucs", choices=("demucs", "omnisep"),
+                   help="which separation front-end wrote the stems the "
+                        "separation path reads: demucs splits the soundtrack in "
+                        "two, omnisep gives one stem per annotated source and "
+                        "makes the rhythm and muted keywords available")
+    g.add_argument("--stems-dir", default="omnisep",
+                   help="stem directory under <media-root>/<vid> when --stems "
+                        "omnisep, holding one <subcategory>.wav per annotated "
+                        "source, as written by omnisep/infer_omnisep.py")
     g.add_argument("--music-root", default="./music_solo",
                    help="root of the solo recordings")
     g.add_argument("--music-index", default="data/MUSIC21_solo_videos.json",

@@ -31,7 +31,10 @@ describes the metadata and the external data each stage needs.
 | `d_separation_sets.csv` | The Separation selection, `D_sep`: samples whose counterfactual audio comes from separating the original soundtrack |
 | `d_sampling_sets.csv` | The Sampling selection, `D_samp`: samples whose counterfactual audio is composed from solo recordings |
 | `counterfactual_testing.csv` | The counterfactual paired test set: 166 samples (83 pairs) over 10 held-out videos |
+| `counterfactual_testing_nonoverlap.csv` | The subset of `counterfactual_testing.csv` whose source YouTube ID appears in no training clip: 98 samples (49 pairs) over 6 videos |
 | `counterfactual_testing_rephrased.csv` | Same as `counterfactual_testing.csv` but with rephrased expressions |
+| `counterfactual_source_selection.csv` | The sources separated for the paired test set, `vid` and `subcategory`: 348 sources over 199 videos, the input to `omnisep/infer_omnisep.py` |
+| `counterfactual_for_composition.csv` | The targets kept after listening to those stems, two annotated sources per video: 20 targets over 10 videos, the input to the composition stage |
 | `gemini_prompt.md` | The prompt used to produce the rephrased expressions |
  
 The metadata carries IDs, not media. Frames, masks and audio come from the source

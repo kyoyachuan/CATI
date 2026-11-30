@@ -8,15 +8,15 @@ the two sets share no part of their separation front-end.
 
     OMP_NUM_THREADS=1 python infer_omnisep.py \
         -o <trained-omnisep-run-dir> \
-        --metadata ../data/ref-avsbench_metadata.csv \
+        --selection ../data/counterfactual_source_selection.csv \
         --media-root ./media
 
 Reads  <media-root>/<vid>/audio.wav
 Writes <media-root>/<vid>/<out-subdir>/<subcategory>.wav
 
-Each annotated source is separated from the original soundtrack with a text
-prompt, one stem per distinct (vid, subcategory). The metadata needs vid, fid,
-exp, category and subcategory.
+Each source the selection names is separated from the original soundtrack with a
+text prompt, one stem per distinct (vid, subcategory). The selection needs those
+two columns and nothing else.
 """
 import argparse
 import logging
@@ -101,9 +101,9 @@ def parse_args(args=None, namespace=None):
 
     # Data layout
     parser.add_argument(
-        "--metadata",
-        default="../data/ref-avsbench_metadata.csv",
-        help="Ref-AVS metadata with vid, fid, exp, category, subcategory",
+        "--selection",
+        default="../data/counterfactual_source_selection.csv",
+        help="the sources to separate: one row per vid and subcategory",
     )
     parser.add_argument(
         "--media-root", default="./media", help="root holding one folder per vid"
@@ -115,7 +115,7 @@ def parse_args(args=None, namespace=None):
     )
     parser.add_argument(
         "--prompt",
-        default="{subcategory}",
+        default="playing {subcategory}",
         help="text query template, formatted with the subcategory",
     )
 
@@ -265,20 +265,22 @@ def load_data(filename, args):
 
 
 def main(args):
+    """Separate every source the selection names."""
     import pandas as pd
     import os
     from tqdm import tqdm
 
-    metadata = pd.read_csv(args.metadata)
-    metadata = metadata.loc[~metadata['category'].isna()]
-    music_vids = metadata[metadata['category'] == 'music'].vid.unique()
-    metadata = metadata[metadata['vid'].isin(music_vids)]
-    metadata['vid_fid'] = metadata['vid'] + '_' + metadata['fid'].astype(str)
-    remove_subset = metadata[metadata.exp.str.contains("didn't")].vid_fid.unique()
-    metadata = metadata[~metadata['vid_fid'].isin(remove_subset)]
-    target_vids = metadata[(metadata.category == 'music') | (metadata.category == 'human')][['vid', 'subcategory']].drop_duplicates()
+    # The selection is released as a file rather than derived here, so the set
+    # of sources that were separated is stated instead of depending on how the
+    # Ref-AVS metadata is filtered.
+    target_vids = pd.read_csv(args.selection)
+    missing = {'vid', 'subcategory'} - set(target_vids.columns)
+    if missing:
+        raise SystemExit(f"{args.selection} is missing {sorted(missing)}")
+    target_vids = target_vids[['vid', 'subcategory']].drop_duplicates()
+    logging.info(f"{len(target_vids)} stems over "
+                 f"{target_vids.vid.nunique()} videos from {args.selection}")
 
-    """Main function."""
     # Set random seeds
     random.seed(args.seed)
     np.random.seed(args.seed)

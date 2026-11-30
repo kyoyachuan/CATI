@@ -74,9 +74,23 @@ ground-truth mask alone, so the four conditions are directly comparable:
     # the counterfactual paired test set
     python evaluate.py \
         --model-path ./base_model --checkpoint ./finetune.pth \
-        --metadata ../data/counterfactual_testing_metadata.csv \
+        --metadata ../data/counterfactual_testing.csv \
         --data-root ./refavs --cf-root ./counterfactual_testing_audio \
         --audio counterfactual --out results_cf.csv
+
+    # the counterfactual paired test set (non-overlap)
+    python evaluate.py \
+        --model-path ./base_model --checkpoint ./finetune.pth \
+        --metadata ../data/counterfactual_testing_nonoverlap.csv \
+        --data-root ./refavs --cf-root ./counterfactual_testing_audio \
+        --audio counterfactual --out results_cf_nonoverlap.csv
+
+    # the counterfactual paired test set (rephrased)
+    python evaluate.py \
+        --model-path ./base_model --checkpoint ./finetune.pth \
+        --metadata ../data/counterfactual_testing_rephrased.csv \
+        --data-root ./refavs --cf-root ./counterfactual_testing_audio \
+        --audio counterfactual --out results_cf_rephrased.csv
 
 ## Analysis
  
@@ -92,6 +106,9 @@ machinery, which lives in `analyze.py` and the other two import.
 ### Counterfactual flip rate
  
     python analyze_counterfactual.py --results results_cf.csv
+    python analyze_counterfactual.py --results results_cf_nonoverlap.csv
+    python analyze_counterfactual.py --results results_cf_rephrased.csv
+
  
 ### Silence and swapped audio
  
