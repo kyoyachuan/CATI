@@ -760,7 +760,7 @@ def _build_compat_pickle_module() -> types.ModuleType:
         def find_class(self, mod_name: str, name: str):
             try:
                 return super().find_class(mod_name, name)
-            except ModuleNotFoundError:
+            except (ModuleNotFoundError, ImportError, AttributeError):
                 top_pkg = mod_name.split(".", 1)[0]
                 if top_pkg in _IGNORED_CKPT_MODULES:
                     return _IgnoredCheckpointMeta
