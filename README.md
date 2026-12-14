@@ -21,6 +21,36 @@
 
 This repository holds the code, metadata, project page, and demo for **CATI**, a counterfactual augmentation that holds the visual frames fixed while manipulating the audio and the referring expression together so the correct target mask changes with the audio alone; **MISA**, the model it is trained on; and **C-Ref-AVSBench**, a leakage-filtered modality-split evaluation set.
 
+<p align="center">
+  <img src="./page/assets/figures/fig1_modality_scenarios.png" width="95%" alt="Modality-specific scenarios for audio grounding across Audio-Centric, AV-Grounded, and Visual-Centric queries">
+</p>
+<p align="center">
+  <em>Modality-specific scenarios in Ref-AVS (Audio-Centric, AV-Grounded, and Visual-Centric). Combining MISA with CATI resolves fine-grained volume, rhythm, and temporal acoustic cues without sacrificing visual performance.</em>
+</p>
+
+## Method Overview
+
+**CATI (Counterfactual Audio-Text Intervention)** decomposes sound sources via vocal/non-vocal separation (`ht-demucs`) or solo instrument sampling (`MUSIC21`), applies keyword-conditioned acoustic manipulations (volume scaling, rhythm stretching, temporal masking, and sounding/muted), and recomposes counterfactual mixtures paired with matched expressions under fixed visual frames.
+
+<p align="center">
+  <img src="./page/assets/figures/fig3_cati_pipeline.png" width="92%" alt="CATI three-stage counterfactual audio-text intervention pipeline">
+</p>
+
+**MISA (MERT-based Instructed Segmentation Assistant)** integrates `MERT-v1-330M` into `Sa2VA-1B` (`InternVL2.5-1B` + `SAM 2`) with two-stage audio-text alignment and audio-conditioned instruction tuning with LoRA and rejection supervision.
+
+<p align="center">
+  <img src="./page/assets/figures/fig4_misa_architecture.png" width="92%" alt="MISA architecture and two-stage training paradigm">
+</p>
+
+## Qualitative Results
+
+<p align="center">
+  <img src="./page/assets/figures/fig6_qualitative_results.png" width="92%" alt="Qualitative segmentation results comparing EEMC, MISA, and MISA + CATI on Audio-Centric duration and rhythm queries">
+</p>
+<p align="center">
+  <em>Qualitative comparisons on Audio-Centric duration (Ukulele &amp; Woman) and rhythm (Handpan &amp; Violin) queries across EEMC, MISA, and MISA + CATI.</em>
+</p>
+
 ## Layout
 
 | Folder | Contents |
