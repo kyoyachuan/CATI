@@ -109,6 +109,12 @@ With the audio artifact, `benchmark/` is not needed to generate the evaluation s
 
 ## Acknowledgements
 
+This codebase builds upon the following open-source projects, and we thank their authors for releasing their code and datasets:
+
+- **Sa2VA**: [https://github.com/bytedance/Sa2VA](https://github.com/bytedance/Sa2VA) (base multimodal segmentation framework, training pipeline, and inference code)
+- **Ref-AVS**: [https://github.com/GeWu-Lab/Ref-AVS](https://github.com/GeWu-Lab/Ref-AVS) (Ref-AVSBench dataset, task protocol, and evaluation metrics)
+- **OmniSep**: [https://github.com/Exgc/OmniSep](https://github.com/Exgc/OmniSep) (source separation front-end used for constructing the counterfactual paired test set)
+
 This work was supported by the National Science and Technology Council (NSTC), Taiwan, under Grant `NSTC-115-2634-F-A49-011-`.
 
 <!-- TODO: Uncomment and update BibTeX citation upon publication

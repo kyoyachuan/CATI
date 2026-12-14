@@ -5,6 +5,13 @@ language model; stage 2 instruction-tunes on Ref-AVS together with the CATI coun
 samples. Both checkpoints are published as the model artifact (see the root README), so
 this folder is only needed to retrain.
 
+<p align="center">
+  <img src="../page/assets/figures/fig4_misa_architecture.png" width="92%" alt="MISA architecture and two-stage training paradigm">
+</p>
+<p align="center">
+  <em>MISA two-stage training: (a) Audio-Text Alignment on AudioCaps and MusicQA, and (b) Audio-Conditioned Instruction Tuning on Ref-AVS + CATI with LoRA and rejection supervision.</em>
+</p>
+
 ## Install
 
     pip install -r requirements.txt
@@ -49,3 +56,7 @@ config files, not on the command line. Edit them before launching.
 
 Stage 2 starts from the stage 1 checkpoint, so set that path in
 `instruction_tunning.py` before launching.
+
+## Acknowledgements
+
+This training codebase is built on [Sa2VA](https://github.com/bytedance/Sa2VA) and uses datasets and task definitions from [Ref-AVS](https://github.com/GeWu-Lab/Ref-AVS).

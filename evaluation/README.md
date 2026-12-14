@@ -134,8 +134,7 @@ combines the bootstrap and across-seed terms; `--compare` adds a second model ev
 the same rows and reports the paired difference, which cancels the video-to-video
 variation common to both and is much tighter than differencing two marginal intervals.
 
-## Metrics
+## Metrics & Acknowledgements
 
-`metrics.py` is ported from the Ref-AVS reference implementation
-(`utils/metric/utility.py` in https://github.com/GeWu-Lab/Ref-AVS) so that the numbers are
-comparable.
+`metrics.py` is ported from the [Ref-AVS](https://github.com/GeWu-Lab/Ref-AVS) reference implementation
+(`utils/metric/utility.py`) so that the numbers are directly comparable. The base inference model and overlay build on [Sa2VA](https://github.com/bytedance/Sa2VA).

@@ -6,7 +6,21 @@ the correct target changes with the audio alone.
  
 If you only want to train or evaluate, the generated audio is published as the data
 artifact (see the root README) and this stage can be skipped.
- 
+
+<p align="center">
+  <img src="../page/assets/figures/fig3_cati_pipeline.png" width="92%" alt="CATI three-stage counterfactual audio-text intervention pipeline">
+</p>
+<p align="center">
+  <em>CATI pipeline: Source Decomposition (Separation / Sampling), State Manipulation, and Counterfactual Composition.</em>
+</p>
+
+<p align="center">
+  <img src="../page/assets/figures/fig9_cati_examples.png" width="88%" alt="Concrete examples of Separation-based and Sampling-based CATI workflows">
+</p>
+<p align="center">
+  <em>Concrete examples of (a) Separation (ht-demucs) and (b) Sampling (MUSIC21) counterfactual generation.</em>
+</p>
+
 ## Install
  
     pip install -r requirements.txt
@@ -124,4 +138,8 @@ from the OmniSep release.
     python cati.py verify \
         --metadata counterfactual_testing.csv \
         --data-root ./counterfactual_testing_audio
+
+## Acknowledgements
+
+Counterfactual paired test set source separation builds on [OmniSep](https://github.com/Exgc/OmniSep), and soundtracks / metadata derive from [Ref-AVS](https://github.com/GeWu-Lab/Ref-AVS).
  

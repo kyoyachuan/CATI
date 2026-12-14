@@ -7,6 +7,13 @@ seen during training.
 
 The resulting files are already in `../data/`; this script is what produced them.
 
+<p align="center">
+  <img src="../page/assets/figures/fig10_data_leakage.png" width="88%" alt="Example of source-video leakage between Ref-AVSBench training and testing splits">
+</p>
+<p align="center">
+  <em>Example of source-video leakage (Pe1LuVFTczE) appearing in both Ref-AVSBench train and test splits, removed when constructing C-Ref-AVSBench.</em>
+</p>
+
 ## Install
 
     pip install -r requirements.txt
@@ -52,3 +59,7 @@ the statistics reported in the paper:
       Volume           31
       Rhythm           20
       Temporal         62
+
+## Acknowledgements
+
+C-Ref-AVSBench is derived from the Ref-AVSBench metadata released by [Ref-AVS](https://github.com/GeWu-Lab/Ref-AVS).
