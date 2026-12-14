@@ -22,12 +22,14 @@ import gc
 import logging
 import math
 import os
+import pickle
 import re
 import shutil
 import subprocess
 import tempfile
 import threading
 import time
+import types
 import uuid
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -723,6 +725,77 @@ def resolve_checkpoint_path(
     )
 
 
+_IGNORED_CKPT_MODULES = ("mmengine", "xtuner", "mmcv", "mmdet", "deepspeed")
+
+
+class _IgnoredCheckpointMeta:
+    """Harmless stub absorbing unused mmengine/xtuner metadata objects during torch.load."""
+
+    def __new__(cls, *args, **kwargs):
+        return super().__new__(cls)
+
+    def __init__(self, *args, **kwargs) -> None:
+        pass
+
+    def __setstate__(self, _state) -> None:
+        pass
+
+    def __setitem__(self, _key, _value) -> None:
+        pass
+
+    def append(self, _item) -> None:
+        pass
+
+    def extend(self, _items) -> None:
+        pass
+
+    def __call__(self, *args, **kwargs):
+        return self
+
+
+def _build_compat_pickle_module() -> types.ModuleType:
+    """Return a pickle-compatible module that skips missing training-only metadata classes."""
+
+    class _CompatUnpickler(pickle.Unpickler):
+        def find_class(self, mod_name: str, name: str):
+            try:
+                return super().find_class(mod_name, name)
+            except ModuleNotFoundError:
+                top_pkg = mod_name.split(".", 1)[0]
+                if top_pkg in _IGNORED_CKPT_MODULES:
+                    return _IgnoredCheckpointMeta
+                raise
+
+    compat = types.ModuleType("misa_compat_pickle")
+    for attr in dir(pickle):
+        setattr(compat, attr, getattr(pickle, attr))
+    compat.Unpickler = _CompatUnpickler
+    return compat
+
+
+def load_checkpoint_state_dict(ckpt_path: str | Path) -> dict[str, torch.Tensor]:
+    """Load only the tensor state_dict from a MISA .pth checkpoint without requiring mmengine."""
+    # TODO(security): MISA checkpoints are saved by MMEngine/XTuner as pickled
+    # dicts containing a 'state_dict' key alongside training metadata, which
+    # requires weights_only=False. Only load trusted checkpoints.
+    raw_ckpt = torch.load(
+        str(ckpt_path),
+        map_location="cpu",
+        weights_only=False,
+        pickle_module=_build_compat_pickle_module(),
+    )
+    if isinstance(raw_ckpt, dict) and "state_dict" in raw_ckpt:
+        state_dict = raw_ckpt["state_dict"]
+    elif isinstance(raw_ckpt, dict):
+        state_dict = raw_ckpt
+    else:
+        raise ValueError("Unexpected checkpoint format: expected a dict or state_dict.")
+
+    if not isinstance(state_dict, dict) or not state_dict:
+        raise ValueError("Checkpoint state_dict is empty or invalid.")
+    return state_dict
+
+
 def default_base_model_dir() -> Path:
     env_dir = os.environ.get("MISA_BASE_MODEL_DIR")
     if env_dir:
@@ -810,11 +883,7 @@ class MISAInferenceEngine:
         )
 
         logger.info("Loading MISA checkpoint from %s", ckpt_path)
-        # TODO(security): MISA checkpoints are saved by MMEngine/XTuner as pickled
-        # dicts containing a 'state_dict' key, which requires weights_only=False.
-        # Only load trusted checkpoints from verified local paths or pinned HF repos.
-        raw_ckpt = torch.load(str(ckpt_path), map_location="cpu", weights_only=False)
-        state_dict = raw_ckpt["state_dict"] if isinstance(raw_ckpt, dict) and "state_dict" in raw_ckpt else raw_ckpt
+        state_dict = load_checkpoint_state_dict(ckpt_path)
 
         model.grounding_encoder.load_state_dict(
             _take(state_dict, "grounding_encoder."), strict=False
@@ -847,7 +916,7 @@ class MISAInferenceEngine:
         )
         model.language_model.merge_and_unload()
 
-        del raw_ckpt, state_dict
+        del state_dict
         gc.collect()
 
         model.use_audio = True

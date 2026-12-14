@@ -2,7 +2,7 @@
 
 # Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention
 
-[Jun-Chuan Chiew](https://www.linkedin.com/in/kyoyachuan0626/)<sup>1</sup>,
+[Jun-Chuan Chiew](https://kyoyachuan.github.io/)<sup>1</sup>,
 [Ching-Chun Huang](https://acm.cs.nycu.edu.tw/)<sup>1</sup>,
 [Chien-Yi Wang](https://chienyiwang.github.io/)<sup>2</sup>,
 [Yi-Hsuan Tsai](https://sites.google.com/site/yihsuantsai/)<sup>3</sup>,
@@ -15,6 +15,7 @@
 [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-MISA__CATI-ffb000)](https://huggingface.co/kyoyachuan/MISA_CATI)
 [![Audio Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Audio-CATI__audio-2563eb)](https://huggingface.co/datasets/kyoyachuan/CATI_audio)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kyoyachuan/CATI/blob/main/demo/CATI_Demo.ipynb)
+[![Video](https://img.shields.io/badge/Video-YouTube-ff0000?logo=youtube&logoColor=white)](https://youtu.be/kFSzy3DD_Vs)
 
 </div>
 
@@ -33,11 +34,6 @@ This repository holds the code, metadata, project page, and demo for **CATI**, a
 | `page/` | Static research project page deployed automatically via GitHub Pages (see [`page/README.md`](./page/README.md)) |
 
 Each code folder has its own README with its requirements and commands. This file describes the metadata, external data, and released artifacts each stage needs.
-
-## Interactive Demo & Project Page
-
-- **Project Page (`page/`)**: Static academic website served automatically by [`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) at [https://kyoyachuan.github.io/CATI/](https://kyoyachuan.github.io/CATI/). Preview locally with `python3 page/serve.py --port 8000` (see [`page/README.md`](./page/README.md)).
-- **Interactive Demo (`demo/`)**: Run for free on a Google Colab T4 GPU via [**Open in Colab**](https://colab.research.google.com/github/kyoyachuan/CATI/blob/main/demo/CATI_Demo.ipynb) (`demo/CATI_Demo.ipynb`), or launch the Gradio app locally with `bash demo/run.sh --preload`. Accepts MP4 clips up to 10 seconds, pulls `finetune.pth` automatically from [`kyoyachuan/MISA_CATI`](https://huggingface.co/kyoyachuan/MISA_CATI), and outputs segmented overlay/binary MP4s and 10-frame galleries (see [`demo/README.md`](./demo/README.md)).
 
 ## Metadata
 
@@ -78,8 +74,6 @@ Which of these you need depends on the stage you want to run.
 | :-- | :-- | :-- |
 | Audio | The generated audio: `training_augmentation_audio/` and `counterfactual_testing_audio/`, each sample holding its mixture and the stems it was built from | https://huggingface.co/datasets/kyoyachuan/CATI_audio |
 | Model | `pretrain.pth` from stage 1 and `finetune.pth` from stage 2, the checkpoint that reproduces the reported results | https://huggingface.co/kyoyachuan/MISA_CATI |
-| Project Page | Static website source (`page/`) and GitHub Pages deployment | https://kyoyachuan.github.io/CATI/ |
-| Demo | Free Google Colab notebook (`demo/CATI_Demo.ipynb`) and local Gradio app | https://colab.research.google.com/github/kyoyachuan/CATI/blob/main/demo/CATI_Demo.ipynb |
 
 With the audio artifact, `benchmark/` is not needed to generate the evaluation split, and `cati/` is not needed to train because the counterfactual audio is already generated. With the model artifact, `training/` is not needed to evaluate or run the demo.
 

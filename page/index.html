@@ -1,18 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
-  <meta name="description" content="CATI & MISA: Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention and C-Ref-AVSBench.">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta name="description"
+    content="CATI & MISA: Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention and C-Ref-AVSBench.">
   <meta property="og:title" content="CATI / MISA: Improving Audio Grounding in Referring Audio-Visual Segmentation">
-  <meta property="og:description" content="Counterfactual Audio-Text Intervention (CATI), MERT-based Instructed Segmentation Assistant (MISA), and C-Ref-AVSBench.">
+  <meta property="og:description"
+    content="Counterfactual Audio-Text Intervention (CATI), MERT-based Instructed Segmentation Assistant (MISA), and C-Ref-AVSBench.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/figures/fig1_modality_scenarios.png">
   <title>CATI / MISA: Improving Audio Grounding in Referring Audio-Visual Segmentation</title>
   <link rel="stylesheet" href="assets/styles.css">
   <script defer src="assets/main.js"></script>
 </head>
+
 <body>
   <!-- Sticky Top Navigation -->
   <nav class="site-nav" aria-label="Primary navigation">
@@ -46,15 +51,21 @@
       -->
 
       <h1 class="hero-title">
-        Improving <span class="accent-word">Audio Grounding</span> in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention
+        Improving <span class="accent-word">Audio Grounding</span> in Referring Audio-Visual Segmentation via
+        Counterfactual Audio-Text Intervention
       </h1>
 
       <div class="authors-list" aria-label="Authors">
-        <span class="author-item"><a class="author-link" href="https://www.linkedin.com/in/kyoyachuan0626/" target="_blank" rel="noopener noreferrer">Jun-Chuan Chiew</a><sup>1</sup></span>
-        <span class="author-item"><a class="author-link" href="https://acm.cs.nycu.edu.tw/" target="_blank" rel="noopener noreferrer">Ching-Chun Huang</a><sup>1</sup></span>
-        <span class="author-item"><a class="author-link" href="https://chienyiwang.github.io/" target="_blank" rel="noopener noreferrer">Chien-Yi Wang</a><sup>2</sup></span>
-        <span class="author-item"><a class="author-link" href="https://sites.google.com/site/yihsuantsai/" target="_blank" rel="noopener noreferrer">Yi-Hsuan Tsai</a><sup>3</sup></span>
-        <span class="author-item"><a class="author-link" href="https://walonchiu.github.io/" target="_blank" rel="noopener noreferrer">Wei-Chen Chiu</a><sup>1</sup></span>
+        <span class="author-item"><a class="author-link" href="https://kyoyachuan.github.io/" target="_blank"
+            rel="noopener noreferrer">Jun-Chuan Chiew</a><sup>1</sup></span>
+        <span class="author-item"><a class="author-link" href="https://acm.cs.nycu.edu.tw/" target="_blank"
+            rel="noopener noreferrer">Ching-Chun Huang</a><sup>1</sup></span>
+        <span class="author-item"><a class="author-link" href="https://chienyiwang.github.io/" target="_blank"
+            rel="noopener noreferrer">Chien-Yi Wang</a><sup>2</sup></span>
+        <span class="author-item"><a class="author-link" href="https://sites.google.com/site/yihsuantsai/"
+            target="_blank" rel="noopener noreferrer">Yi-Hsuan Tsai</a><sup>3</sup></span>
+        <span class="author-item"><a class="author-link" href="https://walonchiu.github.io/" target="_blank"
+            rel="noopener noreferrer">Wei-Chen Chiu</a><sup>1</sup></span>
       </div>
 
       <div class="affiliations" aria-label="Affiliations">
@@ -64,53 +75,63 @@
       </div>
 
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://openreview.net/forum?id=J8039zf6Ym" target="_blank" rel="noopener noreferrer">
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <polyline points="14 2 14 8 20 8"/>
-            <line x1="16" y1="13" x2="8" y2="13"/>
-            <line x1="16" y1="17" x2="8" y2="17"/>
+        <a class="btn btn-primary" href="https://openreview.net/forum?id=J8039zf6Ym" target="_blank"
+          rel="noopener noreferrer">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="16" y1="13" x2="8" y2="13" />
+            <line x1="16" y1="17" x2="8" y2="17" />
           </svg>
           <span>Paper</span>
         </a>
 
         <a class="btn" href="https://github.com/kyoyachuan/CATI" target="_blank" rel="noopener noreferrer">
           <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 0.5C5.37 0.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.41 1.02.01 2.04.14 3 .41 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.82.58C20.57 22.3 24 17.8 24 12.5 24 5.87 18.63 0.5 12 0.5z"/>
+            <path
+              d="M12 0.5C5.37 0.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.41 1.02.01 2.04.14 3 .41 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.82.58C20.57 22.3 24 17.8 24 12.5 24 5.87 18.63 0.5 12 0.5z" />
           </svg>
           <span>Code</span>
         </a>
 
-        <a class="btn btn-accent" href="https://colab.research.google.com/github/kyoyachuan/CATI/blob/main/demo/CATI_Demo.ipynb" target="_blank" rel="noopener noreferrer">
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <polygon points="5 3 19 12 5 21 5 3"/>
+        <a class="btn btn-accent"
+          href="https://colab.research.google.com/github/kyoyachuan/CATI/blob/main/demo/CATI_Demo.ipynb" target="_blank"
+          rel="noopener noreferrer">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <polygon points="5 3 19 12 5 21 5 3" />
           </svg>
           <span>Demo (Colab)</span>
         </a>
 
-        <!-- Replace href="#" with project/presentation video URL -->
-        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <rect x="2" y="5" width="15" height="14" rx="2"/>
-            <polygon points="22 7 17 12 22 17 22 7"/>
+        <a class="btn" href="https://youtu.be/kFSzy3DD_Vs" target="_blank" rel="noopener noreferrer">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <rect x="2" y="5" width="15" height="14" rx="2" />
+            <polygon points="22 7 17 12 22 17 22 7" />
           </svg>
           <span>Video</span>
         </a>
 
-        <a class="btn" href="https://huggingface.co/datasets/kyoyachuan/CATI_audio" target="_blank" rel="noopener noreferrer">
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
-            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
-            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+        <a class="btn" href="https://huggingface.co/datasets/kyoyachuan/CATI_audio" target="_blank"
+          rel="noopener noreferrer">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
           </svg>
           <span>Audio</span>
         </a>
 
         <a class="btn" href="https://huggingface.co/kyoyachuan/MISA_CATI" target="_blank" rel="noopener noreferrer">
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
-            <line x1="12" y1="22.08" x2="12" y2="12"/>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path
+              d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+            <line x1="12" y1="22.08" x2="12" y2="12" />
           </svg>
           <span>Model</span>
         </a>
@@ -151,20 +172,19 @@
     <section id="overview" class="section">
       <div class="container">
         <figure class="figure-card">
-          <button
-            type="button"
-            class="figure-btn"
+          <button type="button" class="figure-btn"
             data-caption="Figure 1: Modality-specific scenarios for audio grounding across Audio-Centric (Volume, Rhythm, Temporal), AV-Grounded, and Visual-Centric expressions."
-            aria-label="Zoom Figure 1: Modality-specific scenarios for audio grounding"
-          >
-            <img
-              src="assets/figures/fig1_modality_scenarios.png"
-              alt="Comparison of EEMC, Sa2VA-1B finetuned, MISA + CATI, and ground truth across Audio-Centric Volume, Rhythm, Temporal, AV-Grounded, and Visual-Centric queries"
-            >
+            aria-label="Zoom Figure 1: Modality-specific scenarios for audio grounding">
+            <img src="assets/figures/fig1_modality_scenarios.png"
+              alt="Comparison of EEMC, Sa2VA-1B finetuned, MISA + CATI, and ground truth across Audio-Centric Volume, Rhythm, Temporal, AV-Grounded, and Visual-Centric queries">
           </button>
           <figcaption class="figure-caption">
             <strong>Figure 1: Modality-specific scenarios for audio grounding.</strong>
-            Ref-AVS expressions span <em>Audio-Centric</em> (acoustic cues), <em>AV-Grounded</em> (audio + visual cues), and <em>Visual-Centric</em> (visual cues). Even a visual-text baseline without audio (Sa2VA-1B) looks competitive on AV-Grounded queries by exploiting object names and visual saliency, while failing on Audio-Centric disambiguation. Combining MISA with CATI resolves fine-grained volume, rhythm, and temporal acoustic cues without sacrificing visual performance.
+            Ref-AVS expressions span <em>Audio-Centric</em> (acoustic cues), <em>AV-Grounded</em> (audio + visual cues),
+            and <em>Visual-Centric</em> (visual cues). Even a visual-text baseline without audio (Sa2VA-1B) looks
+            competitive on AV-Grounded queries by exploiting object names and visual saliency, while failing on
+            Audio-Centric disambiguation. Combining MISA with CATI resolves fine-grained volume, rhythm, and temporal
+            acoustic cues without sacrificing visual performance.
             <span class="figure-hint">(Click figure to zoom)</span>
           </figcaption>
         </figure>
@@ -176,7 +196,18 @@
 
         <div class="abstract-box">
           <p>
-            Referring Audio-Visual Segmentation (Ref-AVS) aims to segment an object described by natural-language expressions in audio-visual scenes. A central challenge is <strong>audio grounding</strong>: even when expressions require acoustic evidence (e.g., <em>the loudest sounding object</em>), models may ignore audio by exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose <strong>CATI</strong>, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention across three stages: isolating sound sources, intervening on acoustic attributes (volume, rhythm, temporal duration/order, sounding/muted), and recombining them with matched expressions under fixed visual frames. To learn from intervened data without sacrificing performance on standard tasks, we propose <strong>MISA</strong>, an audio-video MLLM-based segmentation framework built on MERT and Sa2VA-1B with rejection supervision. Finally, we introduce <strong>C-Ref-AVSBench</strong>, a leakage-filtered benchmark splitting test expressions into Audio-Centric, AV-Grounded, and Visual-Centric subsets to diagnose modality reliance directly.
+            Referring Audio-Visual Segmentation (Ref-AVS) aims to segment an object described by natural-language
+            expressions in audio-visual scenes. A central challenge is <strong>audio grounding</strong>: even when
+            expressions require acoustic evidence (e.g., <em>the loudest sounding object</em>), models may ignore audio
+            by exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose
+            <strong>CATI</strong>, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states
+            with matched expressions via Counterfactual Audio-Text Intervention across three stages: isolating sound
+            sources, intervening on acoustic attributes (volume, rhythm, temporal duration/order, sounding/muted), and
+            recombining them with matched expressions under fixed visual frames. To learn from intervened data without
+            sacrificing performance on standard tasks, we propose <strong>MISA</strong>, an audio-video MLLM-based
+            segmentation framework built on MERT and Sa2VA-1B with rejection supervision. Finally, we introduce
+            <strong>C-Ref-AVSBench</strong>, a leakage-filtered benchmark splitting test expressions into Audio-Centric,
+            AV-Grounded, and Visual-Centric subsets to diagnose modality reliance directly.
           </p>
         </div>
 
@@ -185,21 +216,26 @@
             <div class="feature-num">1</div>
             <h3>CATI Augmentation Pipeline</h3>
             <p>
-              Holds visual frames invariant while decomposing sound sources, manipulating acoustic states, and composing counterfactual mixtures paired with causal expressions, raising conditional mutual information <em>I(M; S | V, E)</em>.
+              Holds visual frames invariant while decomposing sound sources, manipulating acoustic states, and composing
+              counterfactual mixtures paired with causal expressions, raising conditional mutual information <em>I(M; S
+                | V, E)</em>.
             </p>
           </article>
           <article class="feature-card">
             <div class="feature-num">2</div>
             <h3>MISA Segmentation Framework</h3>
             <p>
-              Integrates <strong>MERT-v1-330M</strong> into <strong>Sa2VA-1B</strong> (InternVL2.5-1B + SAM 2) with two-stage audio-text alignment and instruction tuning, plus text-based <strong>Rejection Supervision</strong> for absent referents.
+              Integrates <strong>MERT-v1-330M</strong> into <strong>Sa2VA-1B</strong> (InternVL2.5-1B + SAM 2) with
+              two-stage audio-text alignment and instruction tuning, plus text-based <strong>Rejection
+                Supervision</strong> for absent referents.
             </p>
           </article>
           <article class="feature-card">
             <div class="feature-num">3</div>
             <h3>C-Ref-AVSBench &amp; Paired Tests</h3>
             <p>
-              Filters ~60% train/test YouTube-ID video leakage, splits 918 expressions into three modality subsets (96% human agreement), and adds 83 counterfactual pairs to verify true audio-driven mask flipping.
+              Filters ~60% train/test YouTube-ID video leakage, splits 918 expressions into three modality subsets (96%
+              human agreement), and adds 83 counterfactual pairs to verify true audio-driven mask flipping.
             </p>
           </article>
         </div>
@@ -213,30 +249,33 @@
           <span class="section-kicker">Motivation</span>
           <h2 class="section-title">Why Label-Preserving Augmentation Cannot Break Multimodal Shortcuts</h2>
           <p class="section-lead">
-            In observational Ref-AVS data, strong visual-text co-occurrences leave conditional mutual information between the mask <em>M</em> and audio <em>S</em> near zero, letting models approximate <em>P(M | V, S, E) ≈ P(M | V, E)</em>.
+            In observational Ref-AVS data, strong visual-text co-occurrences leave conditional mutual information
+            between the mask <em>M</em> and audio <em>S</em> near zero, letting models approximate <em>P(M | V, S, E) ≈
+              P(M | V, E)</em>.
           </p>
         </div>
 
         <div class="equation-box" role="note" aria-label="Conditional mutual information formulation">
-          <em>I<sub>D</sub></em>(<em>M</em> ; <em>S</em> | <em>V</em>, <em>E</em>) = <em>H<sub>D</sub></em>(<em>M</em> | <em>V</em>, <em>E</em>) − <em>H<sub>D</sub></em>(<em>M</em> | <em>V</em>, <em>E</em>, <em>S</em>) &nbsp;&nbsp;⟶&nbsp;&nbsp; <em>I<sub>D ∪ D̃</sub></em>(<em>M</em> ; <em>S</em> | <em>V</em>, <em>E</em>) &gt; 0
-          <span class="eq-label">Eq. (1–2): CATI constructs counterfactual mixtures D̃ where vision V and template E leave target M ambiguous until audio S resolves it.</span>
+          <em>I<sub>D</sub></em>(<em>M</em> ; <em>S</em> | <em>V</em>, <em>E</em>) = <em>H<sub>D</sub></em>(<em>M</em> |
+          <em>V</em>, <em>E</em>) − <em>H<sub>D</sub></em>(<em>M</em> | <em>V</em>, <em>E</em>, <em>S</em>)
+          &nbsp;&nbsp;⟶&nbsp;&nbsp; <em>I<sub>D ∪ D̃</sub></em>(<em>M</em> ; <em>S</em> | <em>V</em>, <em>E</em>) &gt; 0
+          <span class="eq-label">Eq. (1–2): CATI constructs counterfactual mixtures D̃ where vision V and template E
+            leave target M ambiguous until audio S resolves it.</span>
         </div>
 
         <figure class="figure-card">
-          <button
-            type="button"
-            class="figure-btn"
+          <button type="button" class="figure-btn"
             data-caption="Figure 2: Conventional label-preserving audio augmentation and CoT/LLM curation keep visual-target correlations intact, whereas CATI decorrelates them via joint audio-text counterfactuals."
-            aria-label="Zoom Figure 2: Comparisons with conventional approaches"
-          >
-            <img
-              src="assets/figures/fig2_approach_comparison.png"
-              alt="Diagram contrasting conventional audio augmentation and LLM CoT curation against CATI counterfactual audio-text intervention and testing outcomes"
-            >
+            aria-label="Zoom Figure 2: Comparisons with conventional approaches">
+            <img src="assets/figures/fig2_approach_comparison.png"
+              alt="Diagram contrasting conventional audio augmentation and LLM CoT curation against CATI counterfactual audio-text intervention and testing outcomes">
           </button>
           <figcaption class="figure-caption">
             <strong>Figure 2: Comparisons with conventional approaches.</strong>
-            (a) Label-preserving audio augmentation (RIR, SNR) and LLM CoT curation preserve the static mapping between visual appearance and target masks. (b) CATI intervenes jointly on the audio mixture and referring expression while holding frames fixed, forcing acoustic disambiguation. (c) At test time, MISA + CATI resolves challenging rhythm and duration queries where baselines fail.
+            (a) Label-preserving audio augmentation (RIR, SNR) and LLM CoT curation preserve the static mapping between
+            visual appearance and target masks. (b) CATI intervenes jointly on the audio mixture and referring
+            expression while holding frames fixed, forcing acoustic disambiguation. (c) At test time, MISA + CATI
+            resolves challenging rhythm and duration queries where baselines fail.
             <span class="figure-hint">(Click figure to zoom)</span>
           </figcaption>
         </figure>
@@ -267,20 +306,18 @@
 
           <div id="cati-fig3" class="tab-panel is-active" role="tabpanel">
             <figure class="figure-card">
-              <button
-                type="button"
-                class="figure-btn"
+              <button type="button" class="figure-btn"
                 data-caption="Figure 3: Three stages of CATI: Source Decomposition (ht-demucs separation & MUSIC21 sampling), State Manipulation (volume, rhythm, temporal, sounding/muted), and Counterfactual Composition."
-                aria-label="Zoom Figure 3: CATI pipeline"
-              >
-                <img
-                  src="assets/figures/fig3_cati_pipeline.png"
-                  alt="CATI three-stage counterfactual audio-text intervention pipeline: Source Decomposition, State Manipulation, and Counterfactual Composition"
-                >
+                aria-label="Zoom Figure 3: CATI pipeline">
+                <img src="assets/figures/fig3_cati_pipeline.png"
+                  alt="CATI three-stage counterfactual audio-text intervention pipeline: Source Decomposition, State Manipulation, and Counterfactual Composition">
               </button>
               <figcaption class="figure-caption">
                 <strong>Figure 3: CATI Pipeline.</strong>
-                Drawing on 1,874 Ref-AVS training samples (710 via <code>ht-demucs</code> vocal/non-vocal separation <em>D<sub>sep</sub></em> and 1,164 via MUSIC21 solo sampling <em>D<sub>samp</sub></em>), CATI applies asymmetric keyword-conditioned operators to produce <strong>16,559 counterfactual samples</strong> (30,672 total with Ref-AVS).
+                Drawing on 1,874 Ref-AVS training samples (710 via <code>ht-demucs</code> vocal/non-vocal separation
+                <em>D<sub>sep</sub></em> and 1,164 via MUSIC21 solo sampling <em>D<sub>samp</sub></em>), CATI applies
+                asymmetric keyword-conditioned operators to produce <strong>16,559 counterfactual samples</strong>
+                (30,672 total with Ref-AVS).
                 <span class="figure-hint">(Click figure to zoom)</span>
               </figcaption>
             </figure>
@@ -288,20 +325,18 @@
 
           <div id="cati-fig9" class="tab-panel" role="tabpanel" hidden>
             <figure class="figure-card">
-              <button
-                type="button"
-                class="figure-btn"
+              <button type="button" class="figure-btn"
                 data-caption="Figure 9: Concrete examples of (a) Separation -> Volume Scaling -> Mix using ht-demucs and (b) Sampling -> Sounding -> Mix using MUSIC21."
-                aria-label="Zoom Figure 9: Qualitative CATI workflow examples"
-              >
-                <img
-                  src="assets/figures/fig9_cati_examples.png"
-                  alt="Two concrete CATI workflow examples showing vocal/non-vocal separation with volume scaling and MUSIC21 sampling with muting"
-                >
+                aria-label="Zoom Figure 9: Qualitative CATI workflow examples">
+                <img src="assets/figures/fig9_cati_examples.png"
+                  alt="Two concrete CATI workflow examples showing vocal/non-vocal separation with volume scaling and MUSIC21 sampling with muting">
               </button>
               <figcaption class="figure-caption">
                 <strong>Figure 9: Concrete CATI Workflows.</strong>
-                (a) <em>Separation path (D<sub>sep</sub>)</em> splits vocal and non-vocal stems via <code>ht-demucs</code> and applies asymmetric volume scaling under keyword <em>loudest</em>. (b) <em>Sampling path (D<sub>samp</sub>)</em> draws clean solo stems from MUSIC21 for multi-instrument scenes and mutes the reference under keyword <em>sounding</em>.
+                (a) <em>Separation path (D<sub>sep</sub>)</em> splits vocal and non-vocal stems via
+                <code>ht-demucs</code> and applies asymmetric volume scaling under keyword <em>loudest</em>. (b)
+                <em>Sampling path (D<sub>samp</sub>)</em> draws clean solo stems from MUSIC21 for multi-instrument
+                scenes and mutes the reference under keyword <em>sounding</em>.
                 <span class="figure-hint">(Click figure to zoom)</span>
               </figcaption>
             </figure>
@@ -313,41 +348,45 @@
             <div class="feature-num">I</div>
             <h3>Source Decomposition</h3>
             <p>
-              Separates vocal/non-vocal soundtracks with <strong>ht-demucs</strong> (<em>D<sub>sep</sub></em>) and samples clean category-matched solo instruments from <strong>MUSIC21</strong> (<em>D<sub>samp</sub></em>) for multi-instrument scenes.
+              Separates vocal/non-vocal soundtracks with <strong>ht-demucs</strong> (<em>D<sub>sep</sub></em>) and
+              samples clean category-matched solo instruments from <strong>MUSIC21</strong> (<em>D<sub>samp</sub></em>)
+              for multi-instrument scenes.
             </p>
           </article>
           <article class="feature-card">
             <div class="feature-num">II</div>
             <h3>State Manipulation</h3>
             <p>
-              Applies keyword-conditioned <strong>Volume Scaling</strong>, STFT <strong>Rhythm Stretching</strong>, <strong>Temporal Masking</strong> (longest/shortest/first/last), and <strong>Sounding/Muted</strong> transformations across 10 acoustic keywords.
+              Applies keyword-conditioned <strong>Volume Scaling</strong>, STFT <strong>Rhythm Stretching</strong>,
+              <strong>Temporal Masking</strong> (longest/shortest/first/last), and <strong>Sounding/Muted</strong>
+              transformations across 10 acoustic keywords.
             </p>
           </article>
           <article class="feature-card">
             <div class="feature-num">III</div>
             <h3>Counterfactual Composition</h3>
             <p>
-              Mixes manipulated target &amp; reference stems <em>s̃ = s̃<sup>(tgt)</sup> + s̃<sup>(ref)</sup></em> (peak-normalized, 10 s at 24 kHz) and pairs with matched causal templates while keeping frames and mask fixed.
+              Mixes manipulated target &amp; reference stems <em>s̃ = s̃<sup>(tgt)</sup> + s̃<sup>(ref)</sup></em>
+              (peak-normalized, 10 s at 24 kHz) and pairs with matched causal templates while keeping frames and mask
+              fixed.
             </p>
           </article>
         </div>
 
         <!-- MISA Sub-section -->
         <figure class="figure-card">
-          <button
-            type="button"
-            class="figure-btn"
+          <button type="button" class="figure-btn"
             data-caption="Figure 4: MISA two-stage training paradigm: (a) Audio-Text Alignment on AudioCaps & MusicQA, and (b) Audio-Conditioned Instruction Tuning with LoRA, SAM 2 decoder, and Rejection Supervision."
-            aria-label="Zoom Figure 4: MISA model architecture and training"
-          >
-            <img
-              src="assets/figures/fig4_misa_architecture.png"
-              alt="MISA architecture diagram showing stage 1 Audio-Text Alignment with MERT and stage 2 Audio-conditioned Instruction Tuning with LoRA, SAM 2, and text rejection branch"
-            >
+            aria-label="Zoom Figure 4: MISA model architecture and training">
+            <img src="assets/figures/fig4_misa_architecture.png"
+              alt="MISA architecture diagram showing stage 1 Audio-Text Alignment with MERT and stage 2 Audio-conditioned Instruction Tuning with LoRA, SAM 2, and text rejection branch">
           </button>
           <figcaption class="figure-caption">
             <strong>Figure 4: MISA (MERT-based Instructed Segmentation Assistant).</strong>
-            Built on <strong>Sa2VA-1B</strong> (InternVL2.5-1B + SAM 2) augmented with <strong>MERT-v1-330M</strong> and a two-layer MLP Audio Projector. (a) Stage 1 aligns MERT audio tokens with the LLM embedding space on AudioCaps and MusicQA. (b) Stage 2 jointly tunes the Audio Projector, Tokenizer, Prompt Projector, SAM 2 Decoder, and LLM LoRA (<em>r = 128, α = 256</em>) on Ref-AVS + CATI.
+            Built on <strong>Sa2VA-1B</strong> (InternVL2.5-1B + SAM 2) augmented with <strong>MERT-v1-330M</strong> and
+            a two-layer MLP Audio Projector. (a) Stage 1 aligns MERT audio tokens with the LLM embedding space on
+            AudioCaps and MusicQA. (b) Stage 2 jointly tunes the Audio Projector, Tokenizer, Prompt Projector, SAM 2
+            Decoder, and LLM LoRA (<em>r = 128, α = 256</em>) on Ref-AVS + CATI.
             <span class="figure-hint">(Click figure to zoom)</span>
           </figcaption>
         </figure>
@@ -356,13 +395,18 @@
           <article class="feature-card">
             <h3>Dedicated Acoustic Representation (MERT)</h3>
             <p>
-              Encodes 10 s waveforms at 24 kHz into 749 audio tokens aligned alongside 10 sampled video frames. Outperforms BEATs (83.2 vs. 86.4 Audio-Centric J&amp;F) and Whisper (81.6 vs. 86.4) in dense musical and multi-source Ref-AVS scenes.
+              Encodes 10 s waveforms at 24 kHz into 749 audio tokens aligned alongside 10 sampled video frames.
+              Outperforms BEATs (83.2 vs. 86.4 Audio-Centric J&amp;F) and Whisper (81.6 vs. 86.4) in dense musical and
+              multi-source Ref-AVS scenes.
             </p>
           </article>
           <article class="feature-card">
             <h3>Rejection Supervision for Null Queries</h3>
             <p>
-              Instead of forcing SAM 2 to output all-zero masks (which costs <strong>−4.1 J&amp;F</strong> on Audio-Centric expressions), MISA routes unavailable referents (<em>a(d) = 0</em>) to a text rejection (<em>“No segmentation results available.”</em>), preserving <strong>Null S = 1.3</strong> with zero segmentation degradation.
+              Instead of forcing SAM 2 to output all-zero masks (which costs <strong>−4.1 J&amp;F</strong> on
+              Audio-Centric expressions), MISA routes unavailable referents (<em>a(d) = 0</em>) to a text rejection
+              (<em>“No segmentation results available.”</em>), preserving <strong>Null S = 1.3</strong> with zero
+              segmentation degradation.
             </p>
           </article>
         </div>
@@ -376,7 +420,10 @@
           <span class="section-kicker">Diagnostic Benchmark</span>
           <h2 class="section-title">C-Ref-AVSBench: Leakage-Filtered Modality-Split Evaluation</h2>
           <p class="section-lead">
-            Roughly <strong>60% of original Ref-AVSBench Seen test clips</strong> share their source YouTube ID with training clips, enabling visual memorization. Removing shared YouTube IDs yields <strong>115 unique test videos</strong> and <strong>918 expressions</strong> partitioned by modality requirement (96% agreement on 100 blind human-validated samples).
+            Roughly <strong>60% of original Ref-AVSBench Seen test clips</strong> share their source YouTube ID with
+            training clips, enabling visual memorization. Removing shared YouTube IDs yields <strong>115 unique test
+              videos</strong> and <strong>918 expressions</strong> partitioned by modality requirement (96% agreement on
+            100 blind human-validated samples).
           </p>
         </div>
 
@@ -385,42 +432,44 @@
             <span class="split-badge">Audio Required · No Visual Shortcut</span>
             <h3>Audio-Centric</h3>
             <div class="split-stat">308 expressions (Volume: 31 · Temporal: 62 · Rhythm: 20)</div>
-            <p>Contains acoustic keywords without explicit object names or spatial cues, directly testing audio grounding.</p>
-            <p class="split-example">“The object making the loudest sound.”<br>“The object making the shortest sound duration.”</p>
+            <p>Contains acoustic keywords without explicit object names or spatial cues, directly testing audio
+              grounding.</p>
+            <p class="split-example">“The object making the loudest sound.”<br>“The object making the shortest sound
+              duration.”</p>
           </article>
 
           <article class="split-card split-av">
             <span class="split-badge">Audio + Explicit Visual/Spatial Cue</span>
             <h3>AV-Grounded</h3>
             <div class="split-stat">432 expressions</div>
-            <p>Combines acoustic keywords with explicit object categories or spatial relations, where strong vision-text models can remain competitive without hearing.</p>
-            <p class="split-example">“The object making louder sound than the piano.”<br>“The sounding object on the left of the woman.”</p>
+            <p>Combines acoustic keywords with explicit object categories or spatial relations, where strong vision-text
+              models can remain competitive without hearing.</p>
+            <p class="split-example">“The object making louder sound than the piano.”<br>“The sounding object on the
+              left of the woman.”</p>
           </article>
 
           <article class="split-card split-visual">
             <span class="split-badge">Vision &amp; Text Sufficient</span>
             <h3>Visual-Centric</h3>
             <div class="split-stat">178 expressions</div>
-            <p>Lacks acoustic keywords and is resolvable from visual appearance alone, verifying that improving audio grounding does not harm visual understanding.</p>
+            <p>Lacks acoustic keywords and is resolvable from visual appearance alone, verifying that improving audio
+              grounding does not harm visual understanding.</p>
             <p class="split-example">“The yellow guitar.”<br>“The object wearing black clothes.”</p>
           </article>
         </div>
 
         <figure class="figure-card">
-          <button
-            type="button"
-            class="figure-btn"
+          <button type="button" class="figure-btn"
             data-caption="Figure 10: Video leakage example (Pe1LuVFTczE) appearing in both Ref-AVSBench training and testing splits with near-identical scenes and semantically equivalent expressions."
-            aria-label="Zoom Figure 10: Example of train-test video leakage"
-          >
-            <img
-              src="assets/figures/fig10_data_leakage.png"
-              alt="Side-by-side comparison of training set and testing set frames from the same source video Pe1LuVFTczE showing near-identical guitar and pipa players"
-            >
+            aria-label="Zoom Figure 10: Example of train-test video leakage">
+            <img src="assets/figures/fig10_data_leakage.png"
+              alt="Side-by-side comparison of training set and testing set frames from the same source video Pe1LuVFTczE showing near-identical guitar and pipa players">
           </button>
           <figcaption class="figure-caption">
             <strong>Figure 10: Source-video leakage in Ref-AVSBench.</strong>
-            Source video <code>Pe1LuVFTczE</code> appears in both train and test splits at nearby timestamps with equivalent expressions and identical ground-truth categories. Filtering all shared YouTube IDs reduces Seen from 273 videos (2,288 expressions) to 115 leakage-free videos (918 expressions) in C-Ref-AVSBench.
+            Source video <code>Pe1LuVFTczE</code> appears in both train and test splits at nearby timestamps with
+            equivalent expressions and identical ground-truth categories. Filtering all shared YouTube IDs reduces Seen
+            from 273 videos (2,288 expressions) to 115 leakage-free videos (918 expressions) in C-Ref-AVSBench.
             <span class="figure-hint">(Click figure to zoom)</span>
           </figcaption>
         </figure>
@@ -434,13 +483,15 @@
           <span class="section-kicker">Quantitative Evaluation</span>
           <h2 class="section-title">Benchmark Results &amp; Data-Centric Comparisons</h2>
           <p class="section-lead">
-            MISA + CATI selectively boosts Audio-Centric accuracy and cross-dataset transfer while preserving AV-Grounded and Visual-Centric performance.
+            MISA + CATI selectively boosts Audio-Centric accuracy and cross-dataset transfer while preserving
+            AV-Grounded and Visual-Centric performance.
           </p>
         </div>
 
         <div data-tabs="results-tables">
           <div class="tabs-bar" role="tablist" aria-label="Benchmark tables">
-            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="tab-crefavs">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true"
+              data-tab-target="tab-crefavs">
               C-Ref-AVSBench (Tables 2 &amp; 4)
             </button>
             <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="tab-refavs">
@@ -469,76 +520,172 @@
                     <th colspan="3">Overall</th>
                   </tr>
                   <tr class="subhead">
-                    <th>J</th><th>F</th><th>J&amp;F</th>
-                    <th>J</th><th>F</th><th>J&amp;F</th>
-                    <th>J</th><th>F</th><th>J&amp;F</th>
-                    <th>J</th><th>F</th><th>J&amp;F</th>
+                    <th>J</th>
+                    <th>F</th>
+                    <th>J&amp;F</th>
+                    <th>J</th>
+                    <th>F</th>
+                    <th>J&amp;F</th>
+                    <th>J</th>
+                    <th>F</th>
+                    <th>J&amp;F</th>
+                    <th>J</th>
+                    <th>F</th>
+                    <th>J&amp;F</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr class="row-group"><td colspan="15">SOTA Methods &amp; Visual-Text Baseline</td></tr>
-                  <tr>
-                    <td>EEMC (Wang et al., 2024)</td><td class="col-left">-</td><td class="col-left">M2F</td>
-                    <td>45.7</td><td>67.2</td><td>56.5</td>
-                    <td>43.1</td><td>63.1</td><td>53.1</td>
-                    <td>35.7</td><td>54.7</td><td>45.2</td>
-                    <td>42.5</td><td>62.9</td><td>52.7</td>
+                  <tr class="row-group">
+                    <td colspan="15">SOTA Methods &amp; Visual-Text Baseline</td>
                   </tr>
                   <tr>
-                    <td>Crab (Du et al., 2025)</td><td class="col-left">LLaMA2-7B-Chat</td><td class="col-left">SAM*</td>
-                    <td>39.9</td><td>61.3</td><td>50.6</td>
-                    <td>22.5</td><td>43.4</td><td>32.9</td>
-                    <td>21.5</td><td>40.7</td><td>31.1</td>
-                    <td>28.0</td><td>48.7</td><td>38.4</td>
+                    <td>EEMC (Wang et al., 2024)</td>
+                    <td class="col-left">-</td>
+                    <td class="col-left">M2F</td>
+                    <td>45.7</td>
+                    <td>67.2</td>
+                    <td>56.5</td>
+                    <td>43.1</td>
+                    <td>63.1</td>
+                    <td>53.1</td>
+                    <td>35.7</td>
+                    <td>54.7</td>
+                    <td>45.2</td>
+                    <td>42.5</td>
+                    <td>62.9</td>
+                    <td>52.7</td>
                   </tr>
                   <tr>
-                    <td>OISA-1B (Ying et al., 2025)</td><td class="col-left">InternVL2.5-1B</td><td class="col-left">M2F*</td>
-                    <td>65.5</td><td>72.6</td><td>69.1</td>
-                    <td>66.3</td><td>72.5</td><td>69.4</td>
-                    <td>62.9</td><td>69.7</td><td>66.3</td>
-                    <td>65.4</td><td>72.0</td><td>68.7</td>
+                    <td>Crab (Du et al., 2025)</td>
+                    <td class="col-left">LLaMA2-7B-Chat</td>
+                    <td class="col-left">SAM*</td>
+                    <td>39.9</td>
+                    <td>61.3</td>
+                    <td>50.6</td>
+                    <td>22.5</td>
+                    <td>43.4</td>
+                    <td>32.9</td>
+                    <td>21.5</td>
+                    <td>40.7</td>
+                    <td>31.1</td>
+                    <td>28.0</td>
+                    <td>48.7</td>
+                    <td>38.4</td>
                   </tr>
                   <tr>
-                    <td>TGS-Agent (Zhou et al., 2025)</td><td class="col-left">LLaMA2-7B-Chat</td><td class="col-left">SAM 2†</td>
-                    <td>62.0</td><td>73.7</td><td>67.8</td>
-                    <td>49.8</td><td>61.1</td><td>55.5</td>
-                    <td>53.0</td><td>63.7</td><td>58.3</td>
-                    <td>54.5</td><td>65.8</td><td>60.2</td>
+                    <td>OISA-1B (Ying et al., 2025)</td>
+                    <td class="col-left">InternVL2.5-1B</td>
+                    <td class="col-left">M2F*</td>
+                    <td>65.5</td>
+                    <td>72.6</td>
+                    <td>69.1</td>
+                    <td>66.3</td>
+                    <td>72.5</td>
+                    <td>69.4</td>
+                    <td>62.9</td>
+                    <td>69.7</td>
+                    <td>66.3</td>
+                    <td>65.4</td>
+                    <td>72.0</td>
+                    <td>68.7</td>
                   </tr>
                   <tr>
-                    <td>SimToken (Jin et al., 2025)</td><td class="col-left">Chat-UniVi-7B-1.5</td><td class="col-left">SAM</td>
-                    <td>66.6</td><td>79.4</td><td>73.0</td>
-                    <td>74.9</td><td>83.2</td><td>79.0</td>
-                    <td>73.4</td><td>83.0</td><td>78.2</td>
-                    <td>71.8</td><td>81.9</td><td>76.8</td>
+                    <td>TGS-Agent (Zhou et al., 2025)</td>
+                    <td class="col-left">LLaMA2-7B-Chat</td>
+                    <td class="col-left">SAM 2†</td>
+                    <td>62.0</td>
+                    <td>73.7</td>
+                    <td>67.8</td>
+                    <td>49.8</td>
+                    <td>61.1</td>
+                    <td>55.5</td>
+                    <td>53.0</td>
+                    <td>63.7</td>
+                    <td>58.3</td>
+                    <td>54.5</td>
+                    <td>65.8</td>
+                    <td>60.2</td>
+                  </tr>
+                  <tr>
+                    <td>SimToken (Jin et al., 2025)</td>
+                    <td class="col-left">Chat-UniVi-7B-1.5</td>
+                    <td class="col-left">SAM</td>
+                    <td>66.6</td>
+                    <td>79.4</td>
+                    <td>73.0</td>
+                    <td>74.9</td>
+                    <td>83.2</td>
+                    <td>79.0</td>
+                    <td>73.4</td>
+                    <td>83.0</td>
+                    <td>78.2</td>
+                    <td>71.8</td>
+                    <td>81.9</td>
+                    <td>76.8</td>
                   </tr>
                   <tr class="row-baseline">
-                    <td>Sa2VA-1B (Visual-Text SOTA)</td><td class="col-left">InternVL2.5-1B</td><td class="col-left">SAM 2</td>
-                    <td>70.9</td><td>84.2</td><td>77.6</td>
-                    <td>79.3</td><td>88.4</td><td>83.9</td>
-                    <td class="best">79.8</td><td class="best">88.3</td><td class="best">84.0</td>
-                    <td>76.6</td><td>87.0</td><td>81.8</td>
+                    <td>Sa2VA-1B (Visual-Text SOTA)</td>
+                    <td class="col-left">InternVL2.5-1B</td>
+                    <td class="col-left">SAM 2</td>
+                    <td>70.9</td>
+                    <td>84.2</td>
+                    <td>77.6</td>
+                    <td>79.3</td>
+                    <td>88.4</td>
+                    <td>83.9</td>
+                    <td class="best">79.8</td>
+                    <td class="best">88.3</td>
+                    <td class="best">84.0</td>
+                    <td>76.6</td>
+                    <td>87.0</td>
+                    <td>81.8</td>
                   </tr>
-                  <tr class="row-group"><td colspan="15">Ours</td></tr>
+                  <tr class="row-group">
+                    <td colspan="15">Ours</td>
+                  </tr>
                   <tr>
-                    <td>MISA</td><td class="col-left">InternVL2.5-1B</td><td class="col-left">SAM 2</td>
-                    <td>76.2</td><td>87.2</td><td>81.7</td>
-                    <td>79.3</td><td class="best">89.3</td><td class="best">84.3</td>
-                    <td>78.2</td><td>87.5</td><td>82.9</td>
-                    <td>78.1</td><td>88.3</td><td>83.2</td>
+                    <td>MISA</td>
+                    <td class="col-left">InternVL2.5-1B</td>
+                    <td class="col-left">SAM 2</td>
+                    <td>76.2</td>
+                    <td>87.2</td>
+                    <td>81.7</td>
+                    <td>79.3</td>
+                    <td class="best">89.3</td>
+                    <td class="best">84.3</td>
+                    <td>78.2</td>
+                    <td>87.5</td>
+                    <td>82.9</td>
+                    <td>78.1</td>
+                    <td>88.3</td>
+                    <td>83.2</td>
                   </tr>
                   <tr class="row-ours">
-                    <td>MISA + CATI (Ours)</td><td class="col-left">InternVL2.5-1B</td><td class="col-left">SAM 2</td>
-                    <td class="best">81.6</td><td class="best">91.2</td><td class="best">86.4</td>
-                    <td class="best">79.3</td><td class="best">89.3</td><td class="best">84.3</td>
-                    <td>78.6</td><td>88.1</td><td>83.4</td>
-                    <td class="best">79.9</td><td class="best">89.7</td><td class="best">84.8</td>
+                    <td>MISA + CATI (Ours)</td>
+                    <td class="col-left">InternVL2.5-1B</td>
+                    <td class="col-left">SAM 2</td>
+                    <td class="best">81.6</td>
+                    <td class="best">91.2</td>
+                    <td class="best">86.4</td>
+                    <td class="best">79.3</td>
+                    <td class="best">89.3</td>
+                    <td class="best">84.3</td>
+                    <td>78.6</td>
+                    <td>88.1</td>
+                    <td>83.4</td>
+                    <td class="best">79.9</td>
+                    <td class="best">89.7</td>
+                    <td class="best">84.8</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p class="table-note">
-              <strong>3-Seed Paired Analysis (Table 4):</strong> Averaged over 3 training seeds with video-clustered 95% CIs across 115 test videos, MISA + CATI reaches <strong>85.2 ± 4.0</strong> Audio-Centric J&amp;F, a paired gain of <strong>+7.2 ± 3.9</strong> over Sa2VA-1B (78.0 ± 5.1) and <strong>+4.2 ± 2.9</strong> over MISA (81.0 ± 4.4), while AV-Grounded (+0.1 ± 1.0) and Visual-Centric (−0.4 ± 1.8) differences do not depart from zero.
+              <strong>3-Seed Paired Analysis (Table 4):</strong> Averaged over 3 training seeds with video-clustered 95%
+              CIs across 115 test videos, MISA + CATI reaches <strong>85.2 ± 4.0</strong> Audio-Centric J&amp;F, a
+              paired gain of <strong>+7.2 ± 3.9</strong> over Sa2VA-1B (78.0 ± 5.1) and <strong>+4.2 ± 2.9</strong> over
+              MISA (81.0 ± 4.4), while AV-Grounded (+0.1 ± 1.0) and Visual-Centric (−0.4 ± 1.8) differences do not
+              depart from zero.
             </p>
           </div>
 
@@ -557,36 +704,259 @@
                     <th>Null</th>
                   </tr>
                   <tr class="subhead">
-                    <th>J</th><th>F</th><th>J&amp;F</th>
-                    <th>J</th><th>F</th><th>J&amp;F</th>
-                    <th>J</th><th>F</th><th>J&amp;F</th>
+                    <th>J</th>
+                    <th>F</th>
+                    <th>J&amp;F</th>
+                    <th>J</th>
+                    <th>F</th>
+                    <th>J&amp;F</th>
+                    <th>J</th>
+                    <th>F</th>
+                    <th>J&amp;F</th>
                     <th>S (↓)</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr class="row-group"><td colspan="13">Multimodal-Based Methods</td></tr>
-                  <tr><td>EEMC (Wang et al., 2024)</td><td class="col-left">-</td><td class="col-left">M2F</td><td>34.2</td><td>51.3</td><td>42.8</td><td>49.5</td><td>64.8</td><td>57.0</td><td>41.9</td><td>58.1</td><td>50.0</td><td class="best">0.7</td></tr>
-                  <tr><td>SAM2-LOVE (Wang et al., 2025b)</td><td class="col-left">-</td><td class="col-left">SAM 2</td><td>43.5</td><td>51.9</td><td>47.7</td><td>66.5</td><td>72.3</td><td>69.4</td><td>55.0</td><td>62.1</td><td>58.5</td><td>23.0</td></tr>
-                  <tr><td>TSAM (Radman &amp; Laaksonen, 2025)</td><td class="col-left">-</td><td class="col-left">SAM</td><td>43.4</td><td>56.8</td><td>50.1</td><td>54.6</td><td>66.4</td><td>60.5</td><td>49.0</td><td>61.6</td><td>55.3</td><td>1.7</td></tr>
-                  <tr><td>AuralSAM2 (Liu et al., 2025)</td><td class="col-left">-</td><td class="col-left">SAM 2</td><td>56.2</td><td>61.2</td><td>58.7</td><td>68.7</td><td>74.4</td><td>71.5</td><td>62.4</td><td>67.8</td><td>65.1</td><td>6.5</td></tr>
-                  <tr><td>PRIMED (He &amp; Zhang, 2026)</td><td class="col-left">-</td><td class="col-left">SAM 2</td><td>66.0</td><td>71.5</td><td>68.8</td><td>71.8</td><td>74.3</td><td>73.1</td><td>68.9</td><td>72.9</td><td>70.9</td><td>1.5</td></tr>
-                  <tr class="row-group"><td colspan="13">MLLM-Based Methods</td></tr>
-                  <tr><td>Crab (Du et al., 2025)</td><td class="col-left">LLaMA2-7B-Chat</td><td class="col-left">SAM*</td><td>40.5</td><td>58.0</td><td>49.3</td><td>45.6</td><td>63.0</td><td>54.3</td><td>43.1</td><td>60.5</td><td>46.2</td><td>-</td></tr>
-                  <tr><td>OISA-1B (Ying et al., 2025)</td><td class="col-left">InternVL2.5-1B</td><td class="col-left">M2F*</td><td>51.7</td><td>58.7</td><td>55.2</td><td>58.3</td><td>65.1</td><td>61.7</td><td>54.5</td><td>61.4</td><td>58.0</td><td>9.8</td></tr>
-                  <tr><td>Omni-R1 (Zhong et al., 2025)</td><td class="col-left">Qwen2.5-Omni-7B</td><td class="col-left">SAM 2†</td><td>43.0</td><td>51.4</td><td>47.2</td><td>63.1</td><td>69.3</td><td>66.2</td><td>53.1</td><td>60.4</td><td>56.7</td><td>-</td></tr>
-                  <tr><td>TGS-Agent (Zhou et al., 2025)</td><td class="col-left">LLaMA2-7B-Chat</td><td class="col-left">SAM 2†</td><td>49.5</td><td>60.4</td><td>54.9</td><td>73.2</td><td>80.6</td><td>76.9</td><td>61.3</td><td>70.5</td><td>65.9</td><td>3.5</td></tr>
-                  <tr><td>AURORA (Luo et al., 2025)</td><td class="col-left">VideoLLaMA2-7B</td><td class="col-left">SAM</td><td>63.2</td><td>72.8</td><td>68.0</td><td>69.7</td><td>76.4</td><td>73.0</td><td>66.5</td><td>74.6</td><td>70.1</td><td>-</td></tr>
-                  <tr><td>MAR3 (Zhao et al., 2026)</td><td class="col-left">Qwen3-30B-A3B</td><td class="col-left">SAM 3</td><td>56.1</td><td>68.2</td><td>62.2</td><td>72.1</td><td>80.2</td><td>76.2</td><td>64.1</td><td>74.2</td><td>69.2</td><td>-</td></tr>
-                  <tr><td>SimToken (Jin et al., 2025)</td><td class="col-left">Chat-UniVi-7B-1.5</td><td class="col-left">SAM</td><td>72.0</td><td>81.3</td><td>76.7</td><td>69.8</td><td>79.1</td><td>74.5</td><td>70.9</td><td>80.2</td><td>75.6</td><td>1.2</td></tr>
-                  <tr class="row-baseline"><td>Sa2VA-1B (Visual-Text SOTA)</td><td class="col-left">InternVL2.5-1B</td><td class="col-left">SAM 2</td><td>75.3</td><td>85.4</td><td>80.3</td><td>81.1</td><td>87.9</td><td>84.5</td><td>78.2</td><td>86.6</td><td>82.4</td><td>7.9</td></tr>
-                  <tr class="row-group"><td colspan="13">Ours</td></tr>
-                  <tr><td>MISA</td><td class="col-left">InternVL2.5-1B</td><td class="col-left">SAM 2</td><td>76.4</td><td>86.5</td><td>81.4</td><td>80.7</td><td class="best">88.4</td><td>84.6</td><td>78.6</td><td>87.5</td><td>83.0</td><td>7.0</td></tr>
-                  <tr class="row-ours"><td>MISA + CATI (Ours)</td><td class="col-left">InternVL2.5-1B</td><td class="col-left">SAM 2</td><td class="best">77.0</td><td class="best">87.0</td><td class="best">82.0</td><td class="best">81.3</td><td>88.2</td><td class="best">84.7</td><td class="best">79.1</td><td class="best">87.6</td><td class="best">83.4</td><td>1.3</td></tr>
+                  <tr class="row-group">
+                    <td colspan="13">Multimodal-Based Methods</td>
+                  </tr>
+                  <tr>
+                    <td>EEMC (Wang et al., 2024)</td>
+                    <td class="col-left">-</td>
+                    <td class="col-left">M2F</td>
+                    <td>34.2</td>
+                    <td>51.3</td>
+                    <td>42.8</td>
+                    <td>49.5</td>
+                    <td>64.8</td>
+                    <td>57.0</td>
+                    <td>41.9</td>
+                    <td>58.1</td>
+                    <td>50.0</td>
+                    <td class="best">0.7</td>
+                  </tr>
+                  <tr>
+                    <td>SAM2-LOVE (Wang et al., 2025b)</td>
+                    <td class="col-left">-</td>
+                    <td class="col-left">SAM 2</td>
+                    <td>43.5</td>
+                    <td>51.9</td>
+                    <td>47.7</td>
+                    <td>66.5</td>
+                    <td>72.3</td>
+                    <td>69.4</td>
+                    <td>55.0</td>
+                    <td>62.1</td>
+                    <td>58.5</td>
+                    <td>23.0</td>
+                  </tr>
+                  <tr>
+                    <td>TSAM (Radman &amp; Laaksonen, 2025)</td>
+                    <td class="col-left">-</td>
+                    <td class="col-left">SAM</td>
+                    <td>43.4</td>
+                    <td>56.8</td>
+                    <td>50.1</td>
+                    <td>54.6</td>
+                    <td>66.4</td>
+                    <td>60.5</td>
+                    <td>49.0</td>
+                    <td>61.6</td>
+                    <td>55.3</td>
+                    <td>1.7</td>
+                  </tr>
+                  <tr>
+                    <td>AuralSAM2 (Liu et al., 2025)</td>
+                    <td class="col-left">-</td>
+                    <td class="col-left">SAM 2</td>
+                    <td>56.2</td>
+                    <td>61.2</td>
+                    <td>58.7</td>
+                    <td>68.7</td>
+                    <td>74.4</td>
+                    <td>71.5</td>
+                    <td>62.4</td>
+                    <td>67.8</td>
+                    <td>65.1</td>
+                    <td>6.5</td>
+                  </tr>
+                  <tr>
+                    <td>PRIMED (He &amp; Zhang, 2026)</td>
+                    <td class="col-left">-</td>
+                    <td class="col-left">SAM 2</td>
+                    <td>66.0</td>
+                    <td>71.5</td>
+                    <td>68.8</td>
+                    <td>71.8</td>
+                    <td>74.3</td>
+                    <td>73.1</td>
+                    <td>68.9</td>
+                    <td>72.9</td>
+                    <td>70.9</td>
+                    <td>1.5</td>
+                  </tr>
+                  <tr class="row-group">
+                    <td colspan="13">MLLM-Based Methods</td>
+                  </tr>
+                  <tr>
+                    <td>Crab (Du et al., 2025)</td>
+                    <td class="col-left">LLaMA2-7B-Chat</td>
+                    <td class="col-left">SAM*</td>
+                    <td>40.5</td>
+                    <td>58.0</td>
+                    <td>49.3</td>
+                    <td>45.6</td>
+                    <td>63.0</td>
+                    <td>54.3</td>
+                    <td>43.1</td>
+                    <td>60.5</td>
+                    <td>46.2</td>
+                    <td>-</td>
+                  </tr>
+                  <tr>
+                    <td>OISA-1B (Ying et al., 2025)</td>
+                    <td class="col-left">InternVL2.5-1B</td>
+                    <td class="col-left">M2F*</td>
+                    <td>51.7</td>
+                    <td>58.7</td>
+                    <td>55.2</td>
+                    <td>58.3</td>
+                    <td>65.1</td>
+                    <td>61.7</td>
+                    <td>54.5</td>
+                    <td>61.4</td>
+                    <td>58.0</td>
+                    <td>9.8</td>
+                  </tr>
+                  <tr>
+                    <td>Omni-R1 (Zhong et al., 2025)</td>
+                    <td class="col-left">Qwen2.5-Omni-7B</td>
+                    <td class="col-left">SAM 2†</td>
+                    <td>43.0</td>
+                    <td>51.4</td>
+                    <td>47.2</td>
+                    <td>63.1</td>
+                    <td>69.3</td>
+                    <td>66.2</td>
+                    <td>53.1</td>
+                    <td>60.4</td>
+                    <td>56.7</td>
+                    <td>-</td>
+                  </tr>
+                  <tr>
+                    <td>TGS-Agent (Zhou et al., 2025)</td>
+                    <td class="col-left">LLaMA2-7B-Chat</td>
+                    <td class="col-left">SAM 2†</td>
+                    <td>49.5</td>
+                    <td>60.4</td>
+                    <td>54.9</td>
+                    <td>73.2</td>
+                    <td>80.6</td>
+                    <td>76.9</td>
+                    <td>61.3</td>
+                    <td>70.5</td>
+                    <td>65.9</td>
+                    <td>3.5</td>
+                  </tr>
+                  <tr>
+                    <td>AURORA (Luo et al., 2025)</td>
+                    <td class="col-left">VideoLLaMA2-7B</td>
+                    <td class="col-left">SAM</td>
+                    <td>63.2</td>
+                    <td>72.8</td>
+                    <td>68.0</td>
+                    <td>69.7</td>
+                    <td>76.4</td>
+                    <td>73.0</td>
+                    <td>66.5</td>
+                    <td>74.6</td>
+                    <td>70.1</td>
+                    <td>-</td>
+                  </tr>
+                  <tr>
+                    <td>MAR3 (Zhao et al., 2026)</td>
+                    <td class="col-left">Qwen3-30B-A3B</td>
+                    <td class="col-left">SAM 3</td>
+                    <td>56.1</td>
+                    <td>68.2</td>
+                    <td>62.2</td>
+                    <td>72.1</td>
+                    <td>80.2</td>
+                    <td>76.2</td>
+                    <td>64.1</td>
+                    <td>74.2</td>
+                    <td>69.2</td>
+                    <td>-</td>
+                  </tr>
+                  <tr>
+                    <td>SimToken (Jin et al., 2025)</td>
+                    <td class="col-left">Chat-UniVi-7B-1.5</td>
+                    <td class="col-left">SAM</td>
+                    <td>72.0</td>
+                    <td>81.3</td>
+                    <td>76.7</td>
+                    <td>69.8</td>
+                    <td>79.1</td>
+                    <td>74.5</td>
+                    <td>70.9</td>
+                    <td>80.2</td>
+                    <td>75.6</td>
+                    <td>1.2</td>
+                  </tr>
+                  <tr class="row-baseline">
+                    <td>Sa2VA-1B (Visual-Text SOTA)</td>
+                    <td class="col-left">InternVL2.5-1B</td>
+                    <td class="col-left">SAM 2</td>
+                    <td>75.3</td>
+                    <td>85.4</td>
+                    <td>80.3</td>
+                    <td>81.1</td>
+                    <td>87.9</td>
+                    <td>84.5</td>
+                    <td>78.2</td>
+                    <td>86.6</td>
+                    <td>82.4</td>
+                    <td>7.9</td>
+                  </tr>
+                  <tr class="row-group">
+                    <td colspan="13">Ours</td>
+                  </tr>
+                  <tr>
+                    <td>MISA</td>
+                    <td class="col-left">InternVL2.5-1B</td>
+                    <td class="col-left">SAM 2</td>
+                    <td>76.4</td>
+                    <td>86.5</td>
+                    <td>81.4</td>
+                    <td>80.7</td>
+                    <td class="best">88.4</td>
+                    <td>84.6</td>
+                    <td>78.6</td>
+                    <td>87.5</td>
+                    <td>83.0</td>
+                    <td>7.0</td>
+                  </tr>
+                  <tr class="row-ours">
+                    <td>MISA + CATI (Ours)</td>
+                    <td class="col-left">InternVL2.5-1B</td>
+                    <td class="col-left">SAM 2</td>
+                    <td class="best">77.0</td>
+                    <td class="best">87.0</td>
+                    <td class="best">82.0</td>
+                    <td class="best">81.3</td>
+                    <td>88.2</td>
+                    <td class="best">84.7</td>
+                    <td class="best">79.1</td>
+                    <td class="best">87.6</td>
+                    <td class="best">83.4</td>
+                    <td>1.3</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
             <p class="table-note">
-              Table 1 (Ref-AVSBench): MISA + CATI achieves the highest Mix J&amp;F (<strong>83.4</strong>) and cuts Null false-positive area from <strong>7.0 → 1.3</strong> compared to MISA without CATI.
+              Table 1 (Ref-AVSBench): MISA + CATI achieves the highest Mix J&amp;F (<strong>83.4</strong>) and cuts Null
+              false-positive area from <strong>7.0 → 1.3</strong> compared to MISA without CATI.
             </p>
           </div>
 
@@ -604,17 +974,55 @@
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><td>OISA-1B (Ying et al., 2025)</td><td>✓</td><td>✓</td><td>45.7</td><td>60.7</td></tr>
-                  <tr><td>TGS-Agent (Zhou et al., 2025)</td><td>✓</td><td>-</td><td>40.3</td><td>50.2</td></tr>
-                  <tr><td>SimToken (Jin et al., 2025)</td><td>✓</td><td>-</td><td>40.5</td><td>56.3</td></tr>
-                  <tr class="row-baseline"><td>Sa2VA-1B (Visual-Text SOTA)</td><td>✓</td><td>-</td><td>39.4</td><td>55.1</td></tr>
-                  <tr><td>MISA</td><td>✓</td><td>-</td><td>40.7</td><td>64.4</td></tr>
-                  <tr class="row-ours"><td>MISA + CATI (Ours)</td><td>✓</td><td>-</td><td class="best">58.0</td><td class="best">72.5</td></tr>
+                  <tr>
+                    <td>OISA-1B (Ying et al., 2025)</td>
+                    <td>✓</td>
+                    <td>✓</td>
+                    <td>45.7</td>
+                    <td>60.7</td>
+                  </tr>
+                  <tr>
+                    <td>TGS-Agent (Zhou et al., 2025)</td>
+                    <td>✓</td>
+                    <td>-</td>
+                    <td>40.3</td>
+                    <td>50.2</td>
+                  </tr>
+                  <tr>
+                    <td>SimToken (Jin et al., 2025)</td>
+                    <td>✓</td>
+                    <td>-</td>
+                    <td>40.5</td>
+                    <td>56.3</td>
+                  </tr>
+                  <tr class="row-baseline">
+                    <td>Sa2VA-1B (Visual-Text SOTA)</td>
+                    <td>✓</td>
+                    <td>-</td>
+                    <td>39.4</td>
+                    <td>55.1</td>
+                  </tr>
+                  <tr>
+                    <td>MISA</td>
+                    <td>✓</td>
+                    <td>-</td>
+                    <td>40.7</td>
+                    <td>64.4</td>
+                  </tr>
+                  <tr class="row-ours">
+                    <td>MISA + CATI (Ours)</td>
+                    <td>✓</td>
+                    <td>-</td>
+                    <td class="best">58.0</td>
+                    <td class="best">72.5</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
             <p class="table-note">
-              Table 3 (Zero-shot transfer on AVSBench MS3 with fixed prompt “The sounding object”, excluding 5 videos shared with Ref-AVSBench train): CATI boosts zero-shot J by <strong>+17.3</strong> over MISA and <strong>+18.6</strong> over Sa2VA-1B.
+              Table 3 (Zero-shot transfer on AVSBench MS3 with fixed prompt “The sounding object”, excluding 5 videos
+              shared with Ref-AVSBench train): CATI boosts zero-shot J by <strong>+17.3</strong> over MISA and
+              <strong>+18.6</strong> over Sa2VA-1B.
             </p>
           </div>
 
@@ -633,21 +1041,94 @@
                   </tr>
                 </thead>
                 <tbody>
-                  <tr class="row-baseline"><td>MISA (no augmentation)</td><td>81.7 ± 4.7</td><td>83.2 ± 2.7</td><td>75.0 ± 5.2</td><td>40.7 ± 8.4</td><td>64.4 ± 7.2</td></tr>
-                  <tr><td>w/ MUSIC-AVQA (Joint Training)</td><td>77.0 ± 5.1</td><td>80.7 ± 2.9</td><td>67.9 ± 5.4</td><td>47.3 ± 8.6</td><td>63.6 ± 7.8</td></tr>
-                  <tr><td>w/ TGS Generated (CoT)</td><td>82.7 ± 4.8</td><td>84.2 ± 2.5</td><td>75.0 ± 5.1</td><td>30.8 ± 7.9</td><td>46.7 ± 8.1</td></tr>
-                  <tr><td>w/ RIR Augmentation</td><td>82.8 ± 5.0</td><td>84.0 ± 2.7</td><td>75.7 ± 5.5</td><td>54.5 ± 7.8</td><td>69.8 ± 7.5</td></tr>
-                  <tr><td>w/ SNR Augmentation</td><td>83.2 ± 4.6</td><td>83.4 ± 2.7</td><td>74.3 ± 5.6</td><td>48.6 ± 8.3</td><td>67.2 ± 7.1</td></tr>
-                  <tr><td>w/ Oversample</td><td>79.8 ± 4.9</td><td>82.2 ± 2.7</td><td>70.5 ± 5.7</td><td>55.9 ± 8.0</td><td>70.5 ± 7.4</td></tr>
-                  <tr><td>CATI: SD only</td><td>83.7 ± 4.2</td><td>83.8 ± 2.7</td><td>80.4 ± 4.4</td><td>48.8 ± 8.2</td><td>67.9 ± 6.9</td></tr>
-                  <tr><td>CATI: SD + SM (original expression)</td><td>80.6 ± 4.8</td><td>82.4 ± 2.7</td><td>77.2 ± 5.1</td><td>56.6 ± 7.8</td><td>70.8 ± 7.6</td></tr>
-                  <tr><td>CATI: SD + SM (random expression)</td><td>77.2 ± 5.2</td><td>81.5 ± 2.9</td><td>72.9 ± 5.7</td><td>42.8 ± 8.4</td><td>63.9 ± 7.7</td></tr>
-                  <tr class="row-ours"><td>CATI: SD + SM + CC (Ours)</td><td class="best">86.4 ± 3.7</td><td class="best">84.8 ± 2.4</td><td class="best">81.8 ± 4.3</td><td class="best">58.0 ± 7.5</td><td class="best">72.5 ± 7.2</td></tr>
+                  <tr class="row-baseline">
+                    <td>MISA (no augmentation)</td>
+                    <td>81.7 ± 4.7</td>
+                    <td>83.2 ± 2.7</td>
+                    <td>75.0 ± 5.2</td>
+                    <td>40.7 ± 8.4</td>
+                    <td>64.4 ± 7.2</td>
+                  </tr>
+                  <tr>
+                    <td>w/ MUSIC-AVQA (Joint Training)</td>
+                    <td>77.0 ± 5.1</td>
+                    <td>80.7 ± 2.9</td>
+                    <td>67.9 ± 5.4</td>
+                    <td>47.3 ± 8.6</td>
+                    <td>63.6 ± 7.8</td>
+                  </tr>
+                  <tr>
+                    <td>w/ TGS Generated (CoT)</td>
+                    <td>82.7 ± 4.8</td>
+                    <td>84.2 ± 2.5</td>
+                    <td>75.0 ± 5.1</td>
+                    <td>30.8 ± 7.9</td>
+                    <td>46.7 ± 8.1</td>
+                  </tr>
+                  <tr>
+                    <td>w/ RIR Augmentation</td>
+                    <td>82.8 ± 5.0</td>
+                    <td>84.0 ± 2.7</td>
+                    <td>75.7 ± 5.5</td>
+                    <td>54.5 ± 7.8</td>
+                    <td>69.8 ± 7.5</td>
+                  </tr>
+                  <tr>
+                    <td>w/ SNR Augmentation</td>
+                    <td>83.2 ± 4.6</td>
+                    <td>83.4 ± 2.7</td>
+                    <td>74.3 ± 5.6</td>
+                    <td>48.6 ± 8.3</td>
+                    <td>67.2 ± 7.1</td>
+                  </tr>
+                  <tr>
+                    <td>w/ Oversample</td>
+                    <td>79.8 ± 4.9</td>
+                    <td>82.2 ± 2.7</td>
+                    <td>70.5 ± 5.7</td>
+                    <td>55.9 ± 8.0</td>
+                    <td>70.5 ± 7.4</td>
+                  </tr>
+                  <tr>
+                    <td>CATI: SD only</td>
+                    <td>83.7 ± 4.2</td>
+                    <td>83.8 ± 2.7</td>
+                    <td>80.4 ± 4.4</td>
+                    <td>48.8 ± 8.2</td>
+                    <td>67.9 ± 6.9</td>
+                  </tr>
+                  <tr>
+                    <td>CATI: SD + SM (original expression)</td>
+                    <td>80.6 ± 4.8</td>
+                    <td>82.4 ± 2.7</td>
+                    <td>77.2 ± 5.1</td>
+                    <td>56.6 ± 7.8</td>
+                    <td>70.8 ± 7.6</td>
+                  </tr>
+                  <tr>
+                    <td>CATI: SD + SM (random expression)</td>
+                    <td>77.2 ± 5.2</td>
+                    <td>81.5 ± 2.9</td>
+                    <td>72.9 ± 5.7</td>
+                    <td>42.8 ± 8.4</td>
+                    <td>63.9 ± 7.7</td>
+                  </tr>
+                  <tr class="row-ours">
+                    <td>CATI: SD + SM + CC (Ours)</td>
+                    <td class="best">86.4 ± 3.7</td>
+                    <td class="best">84.8 ± 2.4</td>
+                    <td class="best">81.8 ± 4.3</td>
+                    <td class="best">58.0 ± 7.5</td>
+                    <td class="best">72.5 ± 7.2</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
             <p class="table-note">
-              Tables 9 &amp; 10: Decoupling counterfactual audio from its matched expression (<code>SD + SM random expression</code>) drops Audio-Centric J&amp;F from 86.4 → 77.2, confirming gains require consistent audio-text intervention rather than data diversity alone. Step-matched training without CATI scores 80.8 vs. 86.4 (Table 19).
+              Tables 9 &amp; 10: Decoupling counterfactual audio from its matched expression
+              (<code>SD + SM random expression</code>) drops Audio-Centric J&amp;F from 86.4 → 77.2, confirming gains
+              require consistent audio-text intervention rather than data diversity alone. Step-matched training without
+              CATI scores 80.8 vs. 86.4 (Table 19).
             </p>
           </div>
         </div>
@@ -661,7 +1142,9 @@
           <span class="section-kicker">Direct Audio Grounding Verification</span>
           <h2 class="section-title">Does the Model Actually Flip Its Mask When Audio Changes?</h2>
           <p class="section-lead">
-            Using an independent OmniSep front-end and human validation on held-out multi-source scenes, we test whether predictions flip cleanly when the audio reverses the target referent under identical visual frames (Table 11).
+            Using an independent OmniSep front-end and human validation on held-out multi-source scenes, we test whether
+            predictions flip cleanly when the audio reverses the target referent under identical visual frames (Table
+            11).
           </p>
         </div>
 
@@ -671,8 +1154,10 @@
             <h3>Counterfactual Paired Flip Rate (Table 11)</h3>
             <p class="chart-sub" id="flip-chart-sub">Full Counterfactual Paired Test Set (83 pairs, 10 videos)</p>
             <div class="pill-group" role="group" aria-label="Select counterfactual paired test split">
-              <button type="button" class="pill-btn is-active" data-flip-split="full" aria-pressed="true">Full (83 pairs)</button>
-              <button type="button" class="pill-btn" data-flip-split="nonoverlap" aria-pressed="false">Non-overlap (49 pairs)</button>
+              <button type="button" class="pill-btn is-active" data-flip-split="full" aria-pressed="true">Full (83
+                pairs)</button>
+              <button type="button" class="pill-btn" data-flip-split="nonoverlap" aria-pressed="false">Non-overlap (49
+                pairs)</button>
               <button type="button" class="pill-btn" data-flip-split="rephrased" aria-pressed="false">Rephrased</button>
             </div>
             <div id="flip-chart-bars" class="bar-list"></div>
@@ -694,12 +1179,48 @@
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><td>EEMC</td><td>29.1 ± 7.0</td><td>0.0%</td><td>0.0%</td><td>0.0%</td></tr>
-                  <tr><td>OISA-1B</td><td>39.4 ± 3.3</td><td>0.0%</td><td>0.0%</td><td>4.1%</td></tr>
-                  <tr><td>TGS-Agent</td><td>34.3 ± 5.6</td><td>1.2%</td><td>0.0%</td><td>8.2%</td></tr>
-                  <tr><td>SimToken</td><td>42.5 ± 7.7</td><td>3.6%</td><td>6.1%</td><td>8.2%</td></tr>
-                  <tr><td>MISA</td><td>50.2 ± 6.5</td><td>15.7%</td><td>18.4%</td><td>14.3%</td></tr>
-                  <tr class="row-ours"><td>MISA + CATI</td><td class="best">66.1 ± 10.2</td><td class="best">47.0%</td><td class="best">51.0%</td><td class="best">38.8%</td></tr>
+                  <tr>
+                    <td>EEMC</td>
+                    <td>29.1 ± 7.0</td>
+                    <td>0.0%</td>
+                    <td>0.0%</td>
+                    <td>0.0%</td>
+                  </tr>
+                  <tr>
+                    <td>OISA-1B</td>
+                    <td>39.4 ± 3.3</td>
+                    <td>0.0%</td>
+                    <td>0.0%</td>
+                    <td>4.1%</td>
+                  </tr>
+                  <tr>
+                    <td>TGS-Agent</td>
+                    <td>34.3 ± 5.6</td>
+                    <td>1.2%</td>
+                    <td>0.0%</td>
+                    <td>8.2%</td>
+                  </tr>
+                  <tr>
+                    <td>SimToken</td>
+                    <td>42.5 ± 7.7</td>
+                    <td>3.6%</td>
+                    <td>6.1%</td>
+                    <td>8.2%</td>
+                  </tr>
+                  <tr>
+                    <td>MISA</td>
+                    <td>50.2 ± 6.5</td>
+                    <td>15.7%</td>
+                    <td>18.4%</td>
+                    <td>14.3%</td>
+                  </tr>
+                  <tr class="row-ours">
+                    <td>MISA + CATI</td>
+                    <td class="best">66.1 ± 10.2</td>
+                    <td class="best">47.0%</td>
+                    <td class="best">51.0%</td>
+                    <td class="best">38.8%</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
@@ -709,7 +1230,12 @@
         <div class="callout-box">
           <h3>Scope Conditions &amp; Transparent Limitations (Appendix C.5 &amp; C.7)</h3>
           <p>
-            Constructing a counterfactual pair requires at least two concurrently audible, separable sources. Accordingly, Audio-Centric gains concentrate in <strong>Musical</strong> (76.0 → 82.3) and <strong>Human</strong> (82.4 → 95.1) domains, whereas single-source scenes (e.g., 80.3% of Ref-AVSBench Unseen clips) admit few counterfactual pairs and remain unchanged (85.1 vs. 85.2 Overall). Advancing category-agnostic source separation remains an important direction to broaden counterfactual intervention beyond musical and vocal mixtures.
+            Constructing a counterfactual pair requires at least two concurrently audible, separable sources.
+            Accordingly, Audio-Centric gains concentrate in <strong>Musical</strong> (76.0 → 82.3) and
+            <strong>Human</strong> (82.4 → 95.1) domains, whereas single-source scenes (e.g., 80.3% of Ref-AVSBench
+            Unseen clips) admit few counterfactual pairs and remain unchanged (85.1 vs. 85.2 Overall). Advancing
+            category-agnostic source separation remains an important direction to broaden counterfactual intervention
+            beyond musical and vocal mixtures.
           </p>
         </div>
       </div>
@@ -722,25 +1248,24 @@
           <span class="section-kicker">Qualitative Results</span>
           <h2 class="section-title">Disambiguating Fine-Grained Temporal &amp; Rhythm Queries</h2>
           <p class="section-lead">
-            Comparing EEMC, MISA, and MISA + CATI on paired Audio-Centric expressions within the same audio-visual scenes.
+            Comparing EEMC, MISA, and MISA + CATI on paired Audio-Centric expressions within the same audio-visual
+            scenes.
           </p>
         </div>
 
         <figure class="figure-card">
-          <button
-            type="button"
-            class="figure-btn"
+          <button type="button" class="figure-btn"
             data-caption="Figure 6: Qualitative comparisons on Audio-Centric duration (Ukulele & Woman) and rhythm (Handpan & Violin) queries across EEMC, MISA, and MISA + CATI."
-            aria-label="Zoom Figure 6: Qualitative segmentation results"
-          >
-            <img
-              src="assets/figures/fig6_qualitative_results.png"
-              alt="Qualitative segmentation grids comparing EEMC, MISA, and MISA + CATI on Ukulele and Woman duration queries and Handpan and Violin rhythm queries"
-            >
+            aria-label="Zoom Figure 6: Qualitative segmentation results">
+            <img src="assets/figures/fig6_qualitative_results.png"
+              alt="Qualitative segmentation grids comparing EEMC, MISA, and MISA + CATI on Ukulele and Woman duration queries and Handpan and Violin rhythm queries">
           </button>
           <figcaption class="figure-caption">
             <strong>Figure 6: Qualitative segmentation comparisons.</strong>
-            (a) <em>Ukulele &amp; Woman</em>: distinguishing longest vs. shortest sound duration. (b) <em>Handpan &amp; Violin</em>: resolving fastest vs. slower rhythm over time. While MISA alone collapses both rhythm prompts onto the salient handpan, MISA + CATI accurately separates the handpan (blue) and violin (red) by listening to their acoustic rhythms.
+            (a) <em>Ukulele &amp; Woman</em>: distinguishing longest vs. shortest sound duration. (b) <em>Handpan &amp;
+              Violin</em>: resolving fastest vs. slower rhythm over time. While MISA alone collapses both rhythm prompts
+            onto the salient handpan, MISA + CATI accurately separates the handpan (blue) and violin (red) by listening
+            to their acoustic rhythms.
             <span class="figure-hint">(Click figure to zoom)</span>
           </figcaption>
         </figure>
@@ -779,14 +1304,16 @@ note={Under review}
     <section id="acknowledgements" class="section section-alt">
       <div class="container-narrow">
         <p class="ack-text">
-          <strong>Acknowledgements:</strong> This work was supported by the National Science and Technology Council (NSTC), Taiwan, under Grant <code>NSTC-115-2634-F-A49-011-</code>.
+          <strong>Acknowledgements:</strong> This work was supported by the National Science and Technology Council
+          (NSTC), Taiwan, under Grant <code>NSTC-115-2634-F-A49-011-</code>.
         </p>
       </div>
     </section>
   </main>
 
   <!-- Accessible Lightbox Modal -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Enlarged figure preview">
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-label="Enlarged figure preview">
     <div class="lightbox-dialog">
       <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close figure preview">×</button>
       <img id="lightbox-img" class="lightbox-img" alt="">
@@ -802,10 +1329,13 @@ note={Under review}
       <div class="footer-links">
         <a href="https://openreview.net/forum?id=J8039zf6Ym" target="_blank" rel="noopener noreferrer">OpenReview</a>
         <a href="https://github.com/kyoyachuan/CATI" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://colab.research.google.com/github/kyoyachuan/CATI/blob/main/demo/CATI_Demo.ipynb" target="_blank" rel="noopener noreferrer">Demo</a>
+        <a href="https://colab.research.google.com/github/kyoyachuan/CATI/blob/main/demo/CATI_Demo.ipynb"
+          target="_blank" rel="noopener noreferrer">Demo</a>
+        <a href="https://youtu.be/kFSzy3DD_Vs" target="_blank" rel="noopener noreferrer">Video</a>
         <a href="#top">Back to top ↑</a>
       </div>
     </div>
   </footer>
 </body>
+
 </html>
