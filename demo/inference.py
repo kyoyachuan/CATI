@@ -728,7 +728,16 @@ def resolve_checkpoint_path(
 _IGNORED_CKPT_MODULES = ("mmengine", "xtuner", "mmcv", "mmdet", "deepspeed")
 
 
-class _IgnoredCheckpointMeta:
+class _IgnoredMetaType(type):
+    """Metaclass absorbing class-level attribute lookups (e.g., HistoryBuffer.min)."""
+
+    def __getattr__(cls, name: str):
+        if name.startswith("__") and name.endswith("__"):
+            raise AttributeError(name)
+        return _IgnoredCheckpointMeta()
+
+
+class _IgnoredCheckpointMeta(metaclass=_IgnoredMetaType):
     """Harmless stub absorbing unused mmengine/xtuner metadata objects during torch.load."""
 
     def __new__(cls, *args, **kwargs):
@@ -742,6 +751,11 @@ class _IgnoredCheckpointMeta:
 
     def __setitem__(self, _key, _value) -> None:
         pass
+
+    def __getattr__(self, name: str):
+        if name.startswith("__") and name.endswith("__"):
+            raise AttributeError(name)
+        return self
 
     def append(self, _item) -> None:
         pass
