@@ -23,6 +23,7 @@ Environment variables:
 from __future__ import annotations
 
 import argparse
+import inspect
 import logging
 import os
 import shutil
@@ -112,18 +113,23 @@ def _prune_old_outputs(max_age_seconds: int = OUTPUT_TTL_SECONDS) -> None:
 
 
 def _extract_media_path(value: Any) -> Optional[str]:
-    """Normalize Gradio 4/5 file/video component inputs to a filesystem path."""
+    """Normalize Gradio 4/5/6 file/video component inputs to a filesystem path."""
     if value is None:
         return None
     if isinstance(value, str):
-        return value
+        return value or None
     if isinstance(value, Path):
         return str(value)
     if isinstance(value, dict):
         for key in ("video", "path", "name"):
-            candidate = value.get(key)
-            if isinstance(candidate, str) and candidate:
-                return candidate
+            if key in value:
+                extracted = _extract_media_path(value[key])
+                if extracted:
+                    return extracted
+        return None
+    path_attr = getattr(value, "path", None)
+    if isinstance(path_attr, (str, Path)) and str(path_attr):
+        return str(path_attr)
     return None
 
 
@@ -150,10 +156,14 @@ def run_segmentation(
     custom_audio_path = _extract_media_path(custom_audio_input)
     audio_mode = AUDIO_MODE_MAP.get(audio_mode_label, "original")
 
+    def _error_outputs(user_msg: str):
+        gr.Warning(user_msg)
+        return (None, None, [], f"Error: {user_msg}", user_msg)
+
     try:
         # TODO(security): Malware scanning of uploaded MP4/audio files is not enabled
-        # in this stateless Hugging Face Space demo; inputs are strictly validated by
-        # extension allow-list, size cap, container magic bytes, and 10 s duration limit.
+        # in this stateless demo; inputs are strictly validated by extension allow-list,
+        # size cap, container magic bytes, and 10 s duration limit.
         result = ENGINE.predict(
             video_path=video_path or "",
             expression=expression or "",
@@ -166,35 +176,45 @@ def run_segmentation(
             mask_color_name=mask_color_name,
         )
     except ValidationError as exc:
-        raise gr.Error(str(exc)) from exc
+        logger.info("Input validation rejected request: %s", exc)
+        return _error_outputs(str(exc))
     except FileNotFoundError as exc:
         logger.error("Model checkpoint configuration error: %s", exc)
-        raise gr.Error(
+        return _error_outputs(
             "Model checkpoint ('finetune.pth') is not configured on this server. "
-            "Set MISA_CHECKPOINT_REPO or MISA_CHECKPOINT_PATH in the Space settings."
-        ) from exc
+            "Set MISA_CHECKPOINT_REPO or MISA_CHECKPOINT_PATH."
+        )
     except RuntimeError as exc:
         logger.exception("Runtime error during MISA inference")
         if "CUDA" in str(exc):
-            raise gr.Error(
-                "A CUDA GPU runtime (such as L4, A10G, or ZeroGPU) is required to run MISA."
-            ) from exc
-        raise gr.Error(
-            "Video processing or model inference failed. Please verify your MP4 file and try again."
-        ) from exc
-    except Exception as exc:
+            return _error_outputs(
+                "A CUDA GPU runtime (e.g., Colab T4 GPU) is required to run MISA."
+            )
+        return _error_outputs(
+            "Video processing or model inference failed. Check the server/Colab logs for details."
+        )
+    except Exception:
         logger.exception("Unexpected error during MISA inference")
-        raise gr.Error(
-            "An internal error occurred during segmentation. Please try again."
-        ) from exc
+        return _error_outputs(
+            "An internal error occurred during segmentation. Check the server/Colab logs for details."
+        )
 
     if result.abstained:
-        status_text = "Abstained — no matching target object found (no [SEG] token)."
+        status_text = "Abstained: no matching target object found (no [SEG] token)."
     else:
         status_text = (
-            f"Segmented — target localized (mean mask area: "
+            f"Segmented: target localized (mean mask area: "
             f"{result.mean_mask_coverage_pct:.2f}%)."
         )
+
+    # Save gallery keyframes as PNG files under run_dir (inside OUTPUT_ROOT) for
+    # reliable Gradio 5/6 serving across all Pillow/WebP builds.
+    run_dir = result.overlay_video_path.parent
+    gallery_items: list[tuple[str, str]] = []
+    for idx, (frame_pil, caption) in enumerate(result.overlay_frames):
+        frame_path = run_dir / f"gallery_{idx:02d}.png"
+        frame_pil.convert("RGB").save(frame_path, format="PNG")
+        gallery_items.append((str(frame_path), caption))
 
     trim_note = " (trimmed to 10.0 s)" if result.was_trimmed else ""
     summary_lines = [
@@ -214,7 +234,7 @@ def run_segmentation(
     return (
         str(result.overlay_video_path),
         str(result.mask_video_path),
-        result.overlay_frames,
+        gallery_items,
         status_text,
         summary_text,
     )
@@ -224,17 +244,17 @@ def build_demo() -> gr.Blocks:
     max_mb = MAX_VIDEO_SIZE_BYTES // (1024 * 1024)
 
     with gr.Blocks(
-        title="CATI / MISA — Referring Audio-Visual Segmentation",
+        title="CATI / MISA: Referring Audio-Visual Segmentation",
         theme=gr.themes.Soft(),
     ) as demo:
         gr.Markdown(
-            "# CATI / MISA — Referring Audio-Visual Segmentation\n"
+            "# CATI / MISA: Referring Audio-Visual Segmentation\n"
             "Segment the visual object referred to by a natural-language expression "
             "grounded in **both video and audio**.\n\n"
             f"- **Input constraint**: MP4 video clips up to **{MAX_VIDEO_SECONDS:.0f} seconds** "
             f"(max {max_mb} MB), matching MISA's 10-second / 10-frame / 24 kHz MERT window.\n"
             "- **Audio grounding & abstention**: Try switching to **Silent audio** or uploading a "
-            "**Custom replacement audio** track to test counterfactual audio-text intervention — "
+            "**Custom replacement audio** track to test counterfactual audio-text intervention; "
             "when the audio no longer supports the referring expression, MISA can abstain."
         )
 
@@ -319,11 +339,13 @@ def build_demo() -> gr.Blocks:
                     with gr.Tab("Segmented Video (Overlay)"):
                         overlay_video_out = gr.Video(
                             label="Segmented Video (MP4 with audio)",
+                            format="mp4",
                             interactive=False,
                         )
                     with gr.Tab("Binary Mask Video"):
                         mask_video_out = gr.Video(
                             label="Binary Segmentation Mask (MP4)",
+                            format="mp4",
                             interactive=False,
                         )
                     with gr.Tab("10 Sampled Frames"):
@@ -433,15 +455,18 @@ def main() -> None:
     use_share = args.share or os.environ.get("GRADIO_SHARE", "0") == "1"
     max_file_size = f"{MAX_VIDEO_SIZE_BYTES // (1024 * 1024)}mb"
 
-    demo.launch(
-        server_name=server_name,
-        server_port=args.port,
-        share=use_share,
-        auth=_parse_optional_auth(),
-        max_file_size=max_file_size,
-        allowed_paths=[str(OUTPUT_ROOT)],
-        show_api=False,
-    )
+    launch_kwargs: dict[str, Any] = {
+        "server_name": server_name,
+        "server_port": args.port,
+        "share": use_share,
+        "auth": _parse_optional_auth(),
+        "max_file_size": max_file_size,
+        "allowed_paths": [str(OUTPUT_ROOT)],
+    }
+    if "show_api" in inspect.signature(demo.launch).parameters:
+        launch_kwargs["show_api"] = False
+
+    demo.launch(**launch_kwargs)
 
 
 if __name__ == "__main__":
