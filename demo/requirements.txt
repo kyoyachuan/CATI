@@ -1,0 +1,25 @@
+# Core model & inference stack (aligned with evaluation/requirements.txt and training/requirements.txt)
+torch>=2.3.1
+torchvision>=0.18.1
+torchaudio>=2.3.1
+transformers>=4.42.3,<4.49.0
+peft>=0.11.1,<0.15.0
+accelerate>=0.30.0
+huggingface_hub>=0.23.0
+safetensors>=0.4.3
+timm>=1.0.0,<2.0.0
+einops>=0.7.0
+sentencepiece>=0.2.0
+packaging>=23.0
+
+# Demo UI
+gradio>=5.0.0,<6.0.0
+
+# Video & audio preprocessing / rendering
+numpy>=1.24.0
+opencv-python-headless>=4.9.0
+pillow>=10.0.0
+librosa>=0.10.1
+soundfile>=0.12.1
+imageio-ffmpeg>=0.5.1
+tqdm>=4.66.0
