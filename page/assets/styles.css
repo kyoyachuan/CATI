@@ -347,6 +347,16 @@ button:focus-visible {
   flex-shrink: 0;
 }
 
+.btn-icon-brand {
+  width: 19px;
+  height: 19px;
+}
+
+.btn-icon-wide {
+  width: 24px;
+  height: 15px;
+}
+
 /* ---- Metric Highlight Strip ---- */
 .kpi-grid {
   display: grid;
