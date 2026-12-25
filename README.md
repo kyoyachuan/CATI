@@ -2,6 +2,8 @@
 
 # Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention
 
+**Published in Transactions on Machine Learning Research (TMLR'26)**
+
 [Jun-Chuan Chiew](https://kyoyachuan.github.io/)<sup>1</sup>,
 [Ching-Chun Huang](https://acm.cs.nycu.edu.tw/)<sup>1</sup>,
 [Chien-Yi Wang](https://chienyiwang.github.io/)<sup>2</sup>,
@@ -11,7 +13,7 @@
 <sup>1</sup>Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan &nbsp;&middot;&nbsp; <sup>2</sup>Amazon &nbsp;&middot;&nbsp; <sup>3</sup>Atmanity Inc.
 
 [![Project Page](https://img.shields.io/badge/Project-Page-1d4ed8?logo=githubpages&logoColor=white)](https://kyoyachuan.github.io/CATI/)
-[![Paper](https://img.shields.io/badge/Paper-OpenReview-b31b1b?logo=openreview&logoColor=white)](https://openreview.net/forum?id=J8039zf6Ym)
+[![Paper](https://img.shields.io/badge/Paper-TMLR%2726-b31b1b?logo=openreview&logoColor=white)](https://openreview.net/forum?id=J8039zf6Ym)
 [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-MISA__CATI-ffb000)](https://huggingface.co/kyoyachuan/MISA_CATI)
 [![Audio Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Audio-CATI__audio-2563eb)](https://huggingface.co/datasets/kyoyachuan/CATI_audio)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kyoyachuan/CATI/blob/main/demo/CATI_Demo.ipynb)
@@ -115,20 +117,21 @@ This codebase builds upon the following open-source projects, and we thank their
 - **Ref-AVS**: [https://github.com/GeWu-Lab/Ref-AVS](https://github.com/GeWu-Lab/Ref-AVS) (Ref-AVSBench dataset, task protocol, and evaluation metrics)
 - **OmniSep**: [https://github.com/Exgc/OmniSep](https://github.com/Exgc/OmniSep) (source separation front-end used for constructing the counterfactual paired test set)
 
-This work was supported by the National Science and Technology Council (NSTC), Taiwan, under Grant `NSTC-115-2634-F-A49-011-`.
+This work was supported by the National Science and Technology Council (NSTC), Taiwan, under Grant `NSTC-115-2634-F-A49-011-`, Grant `NSTC-115-2634-F-A49-010-`, Grant `NSTC-115-2628-E-A49-024-`.
 
-<!-- TODO: Uncomment and update BibTeX citation upon publication
 ## Citation
+
+If you find CATI, MISA, or C-Ref-AVSBench helpful in your research, please cite:
 
 ```bibtex
 @article{
-anonymous2026improving,
+chiew2026improving,
 title={Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention},
-author={Anonymous},
-journal={Submitted to Transactions on Machine Learning Research},
+author={Jun-Chuan Chiew and Ching-Chun Huang and Chien-Yi Wang and Yi-Hsuan Tsai and Wei-Chen Chiu},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
 year={2026},
 url={https://openreview.net/forum?id=J8039zf6Ym},
-note={Under review}
+note={}
 }
 ```
--->
