@@ -6,10 +6,15 @@ Static academic project website for **"Improving Audio Grounding in Referring Au
 
 | Path | Contents |
 | :-- | :-- |
-| `index.html` | Single-page project site (hero, abstract, CATI & MISA method, C-Ref-AVSBench, tabbed results, counterfactual grounding diagnostics, qualitative comparisons, BibTeX) |
+| `index.html` | Single-page project site with SEO, Open Graph, Twitter Card, Google Scholar (`citation_*`), Dublin Core, and Schema.org JSON-LD metadata |
 | `assets/styles.css` | Responsive stylesheet (zero external CDN dependencies) |
 | `assets/main.js` | Tabs, diagnostic bar charts, figure lightbox, BibTeX copy |
 | `assets/figures/` | High-resolution figures extracted from the TMLR manuscript |
+| `llms.txt` | Concise `llms.txt`-formatted summary for AI agents and LLM search engines |
+| `llms-full.txt` | Full plain-Markdown mirror of the paper, tables, limitations, and BibTeX for AI agents |
+| `citation.bib` | Machine-readable BibTeX file (`chiew2026improving`) |
+| `robots.txt` | Search engine and AI crawler allow rules with sitemap reference |
+| `sitemap.xml` | XML sitemap with Google Image Sitemap entries for all paper figures |
 | `.nojekyll` | Disables Jekyll preprocessing on GitHub Pages |
 | `serve.py` | Local preview server (`http://127.0.0.1:8000/`) |
 

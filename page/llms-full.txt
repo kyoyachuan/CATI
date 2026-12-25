@@ -1,0 +1,167 @@
+# Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention
+
+- **Short Name**: CATI & MISA
+- **Venue**: Published in *Transactions on Machine Learning Research* (TMLR, 2026), ISSN 2835-8856
+- **Canonical Project Page**: https://kyoyachuan.github.io/CATI/
+- **OpenReview Paper**: https://openreview.net/forum?id=J8039zf6Ym
+- **Direct PDF**: https://openreview.net/pdf?id=J8039zf6Ym
+- **GitHub Code**: https://github.com/kyoyachuan/CATI
+- **Google Colab Demo**: https://colab.research.google.com/github/kyoyachuan/CATI/blob/main/demo/CATI_Demo.ipynb
+- **Hugging Face Model**: https://huggingface.co/kyoyachuan/MISA_CATI
+- **Hugging Face Audio Dataset**: https://huggingface.co/datasets/kyoyachuan/CATI_audio
+- **YouTube Video**: https://youtu.be/kFSzy3DD_Vs
+- **BibTeX Endpoint**: https://kyoyachuan.github.io/CATI/citation.bib
+
+## Authors & Affiliations
+
+1. **Jun-Chuan Chiew** ([Homepage](https://kyoyachuan.github.io/)) - Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan
+2. **Ching-Chun Huang** ([Homepage](https://acm.cs.nycu.edu.tw/)) - Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan
+3. **Chien-Yi Wang** ([Homepage](https://chienyiwang.github.io/)) - Amazon
+4. **Yi-Hsuan Tsai** ([Homepage](https://sites.google.com/site/yihsuantsai/)) - Atmanity Inc.
+5. **Wei-Chen Chiu** ([Homepage](https://walonchiu.github.io/)) - Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan
+
+## Abstract
+
+Referring Audio-Visual Segmentation (Ref-AVS) aims to segment an object described by natural-language expressions in audio-visual scenes. A central challenge is **audio grounding**: even when expressions require acoustic evidence (e.g., *"the loudest sounding object"*), models may ignore audio by exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose **CATI**, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention across three stages: isolating sound sources, intervening on acoustic attributes (volume, rhythm, temporal duration/order, sounding/muted), and recombining them with matched expressions under fixed visual frames. To learn from intervened data without sacrificing performance on standard tasks, we propose **MISA**, an audio-video MLLM-based segmentation framework built on MERT and Sa2VA-1B with rejection supervision. Finally, we introduce **C-Ref-AVSBench**, a leakage-filtered benchmark splitting test expressions into Audio-Centric, AV-Grounded, and Visual-Centric subsets to diagnose modality reliance directly.
+
+## Motivation & Information-Theoretic Formulation
+
+In Ref-AVS, conventional label-preserving audio augmentations (such as RIR, SNR noise injection, or oversampling) and LLM Chain-of-Thought (CoT) curation leave the pairing between visual frames `V`, referring expression `E`, and target mask `M` unchanged. Consequently, models can still achieve high accuracy via visual-text shortcuts while ignoring the audio signal `S`.
+
+CATI holds the visual frames `V` fixed while intervening jointly on the audio `S` and referring expression `E` so that the ground-truth mask `M` changes solely as a function of the acoustic state. This directly raises the conditional mutual information `I(M; S | V, E)` between the target mask and the audio conditioned on visual and textual inputs, breaking spurious visual-text shortcuts.
+
+## Method
+
+### 1. CATI: Counterfactual Audio-Text Intervention
+
+CATI draws on 1,874 Ref-AVS training samples (710 via `ht-demucs` vocal/non-vocal separation `D_sep` and 1,164 via `MUSIC21` solo instrument sampling `D_samp`) and applies asymmetric keyword-conditioned acoustic operators to produce **16,559 counterfactual samples** (**30,672 total** when combined with Ref-AVS):
+
+1. **Source Decomposition (SD)**: Isolates individual sound stems via `ht-demucs` vocal/non-vocal separation (`D_sep`, 710 samples) or clean solo instrument stems from `MUSIC21` (`D_samp`, 1,164 samples).
+2. **State Manipulation (SM)**: Applies keyword-conditioned acoustic transformations across four attribute families: volume scaling (loudest/quietest), rhythm stretching (fastest/slowest), temporal masking (longest/shortest duration, first/last appearance), and sounding/muted states.
+3. **Counterfactual Composition (CC)**: Recombines the manipulated stems into a new mixture under the original fixed visual frames and pairs each counterfactual audio track with its causally matched referring expression and target mask.
+
+### 2. MISA: MERT-based Instructed Segmentation Assistant
+
+MISA builds on `ByteDance/Sa2VA-1B` (`InternVL2.5-1B` + `SAM 2` mask decoder) by integrating `m-a-p/MERT-v1-330M` as a dedicated acoustic encoder (24 kHz mono, 10-second clip window projected into 749 audio tokens). Training proceeds in two stages:
+
+1. **Stage 1 (Audio-Text Alignment)**: Aligns MERT acoustic features with the LLM token space on AudioCaps and MusicQA while keeping the vision-language backbone frozen (`pretrain.pth`).
+2. **Stage 2 (Audio-Conditioned Instruction Tuning)**: Fine-tunes with LoRA and the SAM 2 mask decoder on Ref-AVSBench + CATI counterfactual samples, incorporating text-based **Rejection Supervision** so the model abstains from emitting `[SEG]` tokens on null/absent-referent queries (`finetune.pth`).
+
+## C-Ref-AVSBench Diagnostic Benchmark
+
+Roughly **60% of original Ref-AVSBench Seen test clips** share their source YouTube ID with training clips (for example, source video `Pe1LuVFTczE` appears in both train and test splits at nearby timestamps). Removing all shared YouTube IDs reduces Seen from 273 videos (2,288 expressions) to **115 unique leakage-free test videos** and **918 expressions**, partitioned by modality requirement with **96% agreement** on 100 blind human-validated samples:
+
+- **Audio-Centric** (308 expressions; Volume: 31, Temporal: 62, Rhythm: 20): Contains acoustic keywords without explicit object names or spatial cues (e.g., *"The object making the loudest sound."*, *"The object making the shortest sound duration."*).
+- **AV-Grounded** (432 expressions): Combines acoustic keywords with explicit object categories or spatial relations (e.g., *"The object making louder sound than the piano."*, *"The sounding object on the left of the woman."*).
+- **Visual-Centric** (178 expressions): Lacks acoustic keywords and is resolvable from vision and text alone (e.g., *"The yellow guitar."*, *"The object wearing black clothes."*).
+
+## Benchmark Results
+
+### C-Ref-AVSBench (Tables 2 & 4)
+
+| Method | MLLM Arch. | Seg. | Audio-Centric J | Audio-Centric F | Audio-Centric J&F | AV-Grounded J | AV-Grounded F | AV-Grounded J&F | Visual-Centric J | Visual-Centric F | Visual-Centric J&F | Overall J | Overall F | Overall J&F |
+| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| EEMC (Wang et al., 2024) | - | M2F | 45.7 | 67.2 | 56.5 | 43.1 | 63.1 | 53.1 | 35.7 | 54.7 | 45.2 | 42.5 | 62.9 | 52.7 |
+| Crab (Du et al., 2025) | LLaMA2-7B-Chat | SAM* | 39.9 | 61.3 | 50.6 | 22.5 | 43.4 | 32.9 | 21.5 | 40.7 | 31.1 | 28.0 | 48.7 | 38.4 |
+| OISA-1B (Ying et al., 2025) | InternVL2.5-1B | M2F* | 65.5 | 72.6 | 69.1 | 66.3 | 72.5 | 69.4 | 62.9 | 69.7 | 66.3 | 65.4 | 72.0 | 68.7 |
+| TGS-Agent (Zhou et al., 2025) | LLaMA2-7B-Chat | SAM 2 | 62.0 | 73.7 | 67.8 | 49.8 | 61.1 | 55.5 | 53.0 | 63.7 | 58.3 | 54.5 | 65.8 | 60.2 |
+| SimToken (Jin et al., 2025) | Chat-UniVi-7B-1.5 | SAM | 66.6 | 79.4 | 73.0 | 74.9 | 83.2 | 79.0 | 73.4 | 83.0 | 78.2 | 71.8 | 81.9 | 76.8 |
+| Sa2VA-1B (Visual-Text SOTA) | InternVL2.5-1B | SAM 2 | 70.9 | 84.2 | 77.6 | 79.3 | 88.4 | 83.9 | 79.8 | 88.3 | 84.0 | 76.6 | 87.0 | 81.8 |
+| MISA | InternVL2.5-1B | SAM 2 | 76.2 | 87.2 | 81.7 | 79.3 | 89.3 | 84.3 | 78.2 | 87.5 | 82.9 | 78.1 | 88.3 | 83.2 |
+| **MISA + CATI (Ours)** | InternVL2.5-1B | SAM 2 | **81.6** | **91.2** | **86.4** | **79.3** | **89.3** | **84.3** | 78.6 | 88.1 | 83.4 | **79.9** | **89.7** | **84.8** |
+
+Note: Paired 3-seed Audio-Centric gain of MISA + CATI over MISA is +7.2 +/- 3.9 J&F.
+
+### Ref-AVSBench (Table 1)
+
+| Method | MLLM Arch. | Seg. | Seen J | Seen F | Seen J&F | Unseen J | Unseen F | Unseen J&F | Mix (S+U) J | Mix (S+U) F | Mix (S+U) J&F | Null S (lower is better) |
+| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| EEMC (Wang et al., 2024) | - | M2F | 34.2 | 51.3 | 42.8 | 49.5 | 64.8 | 57.0 | 41.9 | 58.1 | 50.0 | 0.7 |
+| SAM2-LOVE (Wang et al., 2025b) | - | SAM 2 | 43.5 | 51.9 | 47.7 | 66.5 | 72.3 | 69.4 | 55.0 | 62.1 | 58.5 | 23.0 |
+| TSAM (Radman & Laaksonen, 2025) | - | SAM | 43.4 | 56.8 | 50.1 | 54.6 | 66.4 | 60.5 | 49.0 | 61.6 | 55.3 | 1.7 |
+| AuralSAM2 (Liu et al., 2025) | - | SAM 2 | 56.2 | 61.2 | 58.7 | 68.7 | 74.4 | 71.5 | 62.4 | 67.8 | 65.1 | 6.5 |
+| PRIMED (He & Zhang, 2026) | - | SAM 2 | 66.0 | 71.5 | 68.8 | 71.8 | 74.3 | 73.1 | 68.9 | 72.9 | 70.9 | 1.5 |
+| Crab (Du et al., 2025) | LLaMA2-7B-Chat | SAM* | 40.5 | 58.0 | 49.3 | 45.6 | 63.0 | 54.3 | 43.1 | 60.5 | 46.2 | - |
+| OISA-1B (Ying et al., 2025) | InternVL2.5-1B | M2F* | 51.7 | 58.7 | 55.2 | 58.3 | 65.1 | 61.7 | 54.5 | 61.4 | 58.0 | 9.8 |
+| Omni-R1 (Zhong et al., 2025) | Qwen2.5-Omni-7B | SAM 2 | 43.0 | 51.4 | 47.2 | 63.1 | 69.3 | 66.2 | 53.1 | 60.4 | 56.7 | - |
+| TGS-Agent (Zhou et al., 2025) | LLaMA2-7B-Chat | SAM 2 | 49.5 | 60.4 | 54.9 | 73.2 | 80.6 | 76.9 | 61.3 | 70.5 | 65.9 | 3.5 |
+| AURORA (Luo et al., 2025) | VideoLLaMA2-7B | SAM | 63.2 | 72.8 | 68.0 | 69.7 | 76.4 | 73.0 | 66.5 | 74.6 | 70.1 | - |
+| MAR3 (Zhao et al., 2026) | Qwen3-30B-A3B | SAM 3 | 56.1 | 68.2 | 62.2 | 72.1 | 80.2 | 76.2 | 64.1 | 74.2 | 69.2 | - |
+| SimToken (Jin et al., 2025) | Chat-UniVi-7B-1.5 | SAM | 72.0 | 81.3 | 76.7 | 69.8 | 79.1 | 74.5 | 70.9 | 80.2 | 75.6 | 1.2 |
+| Sa2VA-1B (Visual-Text SOTA) | InternVL2.5-1B | SAM 2 | 75.3 | 85.4 | 80.3 | 81.1 | 87.9 | 84.5 | 78.2 | 86.6 | 82.4 | 7.9 |
+| MISA | InternVL2.5-1B | SAM 2 | 76.4 | 86.5 | 81.4 | 80.7 | 88.4 | 84.6 | 78.6 | 87.5 | 83.0 | 7.0 |
+| **MISA + CATI (Ours)** | InternVL2.5-1B | SAM 2 | **77.0** | **87.0** | **82.0** | **81.3** | 88.2 | **84.7** | **79.1** | **87.6** | **83.4** | 1.3 |
+
+### Cross-Dataset Zero-Shot Evaluation on AVSBench-MS3 (Table 3)
+
+| Method | Ref-AVSBench Sup. | Extra Sup. | MS3 J | MS3 F |
+| :--- | :---: | :---: | ---: | ---: |
+| OISA-1B (Ying et al., 2025) | Yes | Yes | 45.7 | 60.7 |
+| TGS-Agent (Zhou et al., 2025) | Yes | No | 40.3 | 50.2 |
+| SimToken (Jin et al., 2025) | Yes | No | 40.5 | 56.3 |
+| Sa2VA-1B (Visual-Text SOTA) | Yes | No | 39.4 | 55.1 |
+| MISA | Yes | No | 40.7 | 64.4 |
+| **MISA + CATI (Ours)** | Yes | No | **58.0** | **72.5** |
+
+### Data-Centric Comparisons & CATI Stage Ablation (Tables 9-10)
+
+| Data-Centric Method (w/ MISA) | Audio-Centric J&F | Overall J&F | Rephrased Audio-Centric | MS3 J | MS3 F |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| MISA (no augmentation) | 81.7 +/- 4.7 | 83.2 +/- 2.7 | 75.0 +/- 5.2 | 40.7 +/- 8.4 | 64.4 +/- 7.2 |
+| w/ MUSIC-AVQA (Joint Training) | 77.0 +/- 5.1 | 80.7 +/- 2.9 | 67.9 +/- 5.4 | 47.3 +/- 8.6 | 63.6 +/- 7.8 |
+| w/ TGS Generated (CoT) | 82.7 +/- 4.8 | 84.2 +/- 2.5 | 75.0 +/- 5.1 | 30.8 +/- 7.9 | 46.7 +/- 8.1 |
+| w/ RIR Augmentation | 82.8 +/- 5.0 | 84.0 +/- 2.7 | 75.7 +/- 5.5 | 54.5 +/- 7.8 | 69.8 +/- 7.5 |
+| w/ SNR Augmentation | 83.2 +/- 4.6 | 83.4 +/- 2.7 | 74.3 +/- 5.6 | 48.6 +/- 8.3 | 67.2 +/- 7.1 |
+| w/ Oversample | 79.8 +/- 4.9 | 82.2 +/- 2.7 | 70.5 +/- 5.7 | 55.9 +/- 8.0 | 70.5 +/- 7.4 |
+| CATI: SD only | 83.7 +/- 4.2 | 83.8 +/- 2.7 | 80.4 +/- 4.4 | 48.8 +/- 8.2 | 67.9 +/- 6.9 |
+| CATI: SD + SM (original expression) | 80.6 +/- 4.8 | 82.4 +/- 2.7 | 77.2 +/- 5.1 | 56.6 +/- 7.8 | 70.8 +/- 7.6 |
+| CATI: SD + SM (random expression) | 77.2 +/- 5.2 | 81.5 +/- 2.9 | 72.9 +/- 5.7 | 42.8 +/- 8.4 | 63.9 +/- 7.7 |
+| **CATI: SD + SM + CC (Ours)** | **86.4 +/- 3.7** | **84.8 +/- 2.4** | **81.8 +/- 4.3** | **58.0 +/- 7.5** | **72.5 +/- 7.2** |
+
+### Counterfactual Paired Testing (Table 11)
+
+Evaluated over 83 counterfactual pairs (166 samples) across 10 held-out videos (with a 49-pair non-overlapping YouTube-ID subset and rephrased expressions), where visual frames and expressions stay identical and only the audio swaps which object satisfies the query:
+
+| Method | Full J&F | Full Flip Rate | Non-overlap Flip Rate (49 pairs) | Rephrased Flip Rate |
+| :--- | ---: | ---: | ---: | ---: |
+| EEMC | 29.1 +/- 7.0 | 0.0% | 0.0% | 0.0% |
+| OISA-1B | 39.4 +/- 3.3 | 0.0% | 0.0% | 4.1% |
+| TGS-Agent | 34.3 +/- 5.6 | 1.2% | 0.0% | 8.2% |
+| SimToken | 42.5 +/- 7.7 | 3.6% | 6.1% | 8.2% |
+| MISA | 50.2 +/- 6.5 | 15.7% | 18.4% | 14.3% |
+| **MISA + CATI (Ours)** | **66.1 +/- 10.2** | **47.0%** | **51.0%** | **38.8%** |
+
+## Scope Conditions & Limitations (Appendix C.5 & C.7)
+
+Constructing a counterfactual pair requires at least two concurrently audible, separable sources. Accordingly, Audio-Centric gains concentrate in **Musical** (76.0 -> 82.3) and **Human** (82.4 -> 95.1) domains, whereas single-source scenes (e.g., 80.3% of Ref-AVSBench Unseen clips) admit few counterfactual pairs and remain unchanged (85.1 vs. 85.2 Overall). Advancing category-agnostic source separation remains an important direction to broaden counterfactual intervention beyond musical and vocal mixtures.
+
+## Repository Layout
+
+- `data/`: Metadata CSVs for Ref-AVSBench, C-Ref-AVSBench, CATI, and counterfactual paired testing
+- `benchmark/`: Scripts to build C-Ref-AVSBench from Ref-AVSBench metadata
+- `cati/`: Counterfactual audio generation (`ht-demucs` separation, `MUSIC21` sampling, `OmniSep` paired test stems)
+- `training/`: Two-stage MISA pretraining and LoRA instruction tuning
+- `evaluation/`: Inference, J/F/S metrics, and bootstrap confidence-interval analysis
+- `demo/`: Free Google Colab notebook (`CATI_Demo.ipynb`), Gradio UI, and CLI for 10-second MP4 segmentation
+- `page/`: Static project page deployed via GitHub Pages
+
+## Acknowledgements
+
+This codebase builds upon [Sa2VA](https://github.com/bytedance/Sa2VA), [Ref-AVS](https://github.com/GeWu-Lab/Ref-AVS), and [OmniSep](https://github.com/Exgc/OmniSep).
+
+This work was supported by the National Science and Technology Council (NSTC), Taiwan, under Grant `NSTC-115-2634-F-A49-011-`, Grant `NSTC-115-2634-F-A49-010-`, Grant `NSTC-115-2628-E-A49-024-`.
+
+## BibTeX
+
+```bibtex
+@article{
+chiew2026improving,
+title={Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention},
+author={Jun-Chuan Chiew and Ching-Chun Huang and Chien-Yi Wang and Yi-Hsuan Tsai and Wei-Chen Chiu},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
+year={2026},
+url={https://openreview.net/forum?id=J8039zf6Ym},
+note={}
+}
+```

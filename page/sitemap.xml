@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://kyoyachuan.github.io/CATI/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://kyoyachuan.github.io/CATI/assets/figures/fig1_modality_scenarios.png</image:loc>
+      <image:title>Figure 1: Modality-specific scenarios for audio grounding in Referring Audio-Visual Segmentation</image:title>
+      <image:caption>Comparison of EEMC, Sa2VA-1B, MISA + CATI, and ground truth across Audio-Centric, AV-Grounded, and Visual-Centric expressions.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kyoyachuan.github.io/CATI/assets/figures/fig2_approach_comparison.png</image:loc>
+      <image:title>Figure 2: CATI counterfactual intervention vs. conventional augmentation</image:title>
+      <image:caption>Comparison of label-preserving audio augmentation and CoT curation against Counterfactual Audio-Text Intervention (CATI).</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kyoyachuan.github.io/CATI/assets/figures/fig3_cati_pipeline.png</image:loc>
+      <image:title>Figure 3: Three-stage CATI pipeline</image:title>
+      <image:caption>Source Decomposition, State Manipulation, and Counterfactual Composition generating 16,559 counterfactual training samples.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kyoyachuan.github.io/CATI/assets/figures/fig9_cati_examples.png</image:loc>
+      <image:title>Figure 9: Concrete CATI separation and sampling workflows</image:title>
+      <image:caption>Separation via ht-demucs with volume scaling and MUSIC21 solo sampling with muting.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kyoyachuan.github.io/CATI/assets/figures/fig4_misa_architecture.png</image:loc>
+      <image:title>Figure 4: MISA model architecture and two-stage training paradigm</image:title>
+      <image:caption>MERT-v1-330M integrated into Sa2VA-1B with Audio-Text Alignment and Audio-Conditioned Instruction Tuning with Rejection Supervision.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kyoyachuan.github.io/CATI/assets/figures/fig10_data_leakage.png</image:loc>
+      <image:title>Figure 10: Source-video leakage in Ref-AVSBench</image:title>
+      <image:caption>Example of train-test YouTube-ID overlap (Pe1LuVFTczE) filtered when constructing C-Ref-AVSBench.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kyoyachuan.github.io/CATI/assets/figures/fig6_qualitative_results.png</image:loc>
+      <image:title>Figure 6: Qualitative Audio-Centric duration and rhythm results</image:title>
+      <image:caption>Qualitative comparisons across EEMC, MISA, and MISA + CATI on Ukulele/Woman duration and Handpan/Violin rhythm queries.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kyoyachuan.github.io/CATI/llms.txt</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kyoyachuan.github.io/CATI/llms-full.txt</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kyoyachuan.github.io/CATI/citation.bib</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

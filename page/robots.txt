@@ -1,0 +1,9 @@
+# Allow all search engines, academic indexers, and AI research agents
+User-agent: *
+Allow: /
+
+Sitemap: https://kyoyachuan.github.io/CATI/sitemap.xml
+
+# Machine-readable LLM summaries:
+# https://kyoyachuan.github.io/CATI/llms.txt
+# https://kyoyachuan.github.io/CATI/llms-full.txt

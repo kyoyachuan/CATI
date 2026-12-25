@@ -6,14 +6,318 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy"
     content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>CATI &amp; MISA: Improving Audio Grounding in Referring Audio-Visual Segmentation (TMLR 2026)</title>
   <meta name="description"
-    content="CATI & MISA: Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention and C-Ref-AVSBench.">
-  <meta property="og:title" content="CATI / MISA: Improving Audio Grounding in Referring Audio-Visual Segmentation">
+    content="Published in TMLR 2026. CATI (Counterfactual Audio-Text Intervention), MISA (MERT + Sa2VA-1B), and C-Ref-AVSBench eliminate visual-text shortcuts in Referring Audio-Visual Segmentation (86.4 J&amp;F Audio-Centric, 47.0% counterfactual flip rate).">
+  <meta name="author" content="Jun-Chuan Chiew, Ching-Chun Huang, Chien-Yi Wang, Yi-Hsuan Tsai, Wei-Chen Chiu">
+  <meta name="keywords"
+    content="Referring Audio-Visual Segmentation, Ref-AVS, Audio Grounding, Counterfactual Audio-Text Intervention, CATI, MISA, C-Ref-AVSBench, Multimodal Large Language Models, MLLM, Audio-Visual Segmentation, MERT, Sa2VA, SAM 2, TMLR 2026">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <link rel="canonical" href="https://kyoyachuan.github.io/CATI/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+  <link rel="alternate" type="text/markdown" title="LLM-friendly project summary" href="llms.txt">
+  <link rel="alternate" type="text/markdown" title="Full LLM-friendly paper and benchmark reference" href="llms-full.txt">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX citation" href="citation.bib">
+
+  <!-- Open Graph / Social Previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CATI &amp; MISA (TMLR 2026)">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://kyoyachuan.github.io/CATI/">
+  <meta property="og:title"
+    content="Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention">
   <meta property="og:description"
-    content="Counterfactual Audio-Text Intervention (CATI), MERT-based Instructed Segmentation Assistant (MISA), and C-Ref-AVSBench.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/figures/fig1_modality_scenarios.png">
-  <title>CATI / MISA: Improving Audio Grounding in Referring Audio-Visual Segmentation</title>
+    content="Published in TMLR 2026. CATI, MISA, and C-Ref-AVSBench break visual-text shortcuts in Referring Audio-Visual Segmentation (86.4 J&amp;F Audio-Centric, 47.0% counterfactual flip rate, 58.0/72.5 zero-shot MS3).">
+  <meta property="og:image" content="https://kyoyachuan.github.io/CATI/assets/figures/fig1_modality_scenarios.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1473">
+  <meta property="og:image:height" content="778">
+  <meta property="og:image:alt"
+    content="Modality-specific scenarios for audio grounding across Audio-Centric, AV-Grounded, and Visual-Centric Referring Audio-Visual Segmentation queries">
+  <meta property="article:published_time" content="2026-12">
+  <meta property="article:author" content="Jun-Chuan Chiew">
+  <meta property="article:author" content="Ching-Chun Huang">
+  <meta property="article:author" content="Chien-Yi Wang">
+  <meta property="article:author" content="Yi-Hsuan Tsai">
+  <meta property="article:author" content="Wei-Chen Chiu">
+  <meta property="article:tag" content="Referring Audio-Visual Segmentation">
+  <meta property="article:tag" content="Audio Grounding">
+  <meta property="article:tag" content="Counterfactual Audio-Text Intervention">
+  <meta property="article:tag" content="Multimodal Large Language Models">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title"
+    content="CATI &amp; MISA: Improving Audio Grounding in Referring Audio-Visual Segmentation (TMLR 2026)">
+  <meta name="twitter:description"
+    content="CATI counterfactual audio-text intervention, MISA (MERT + Sa2VA-1B), and C-Ref-AVSBench: 86.4 J&amp;F Audio-Centric and 47.0% counterfactual flip rate.">
+  <meta name="twitter:image" content="https://kyoyachuan.github.io/CATI/assets/figures/fig1_modality_scenarios.png">
+  <meta name="twitter:image:alt"
+    content="Comparison of EEMC, Sa2VA-1B, MISA + CATI, and ground truth across Audio-Centric, AV-Grounded, and Visual-Centric queries">
+
+  <!-- Google Scholar / Highwire Press Academic Citation Metadata -->
+  <meta name="citation_title"
+    content="Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention">
+  <meta name="citation_author" content="Jun-Chuan Chiew">
+  <meta name="citation_author_institution"
+    content="Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan">
+  <meta name="citation_author" content="Ching-Chun Huang">
+  <meta name="citation_author_institution"
+    content="Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan">
+  <meta name="citation_author" content="Chien-Yi Wang">
+  <meta name="citation_author_institution" content="Amazon">
+  <meta name="citation_author" content="Yi-Hsuan Tsai">
+  <meta name="citation_author_institution" content="Atmanity Inc.">
+  <meta name="citation_author" content="Wei-Chen Chiu">
+  <meta name="citation_author_institution"
+    content="Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_online_date" content="2026/12">
+  <meta name="citation_journal_title" content="Transactions on Machine Learning Research">
+  <meta name="citation_journal_abbrev" content="TMLR">
+  <meta name="citation_issn" content="2835-8856">
+  <meta name="citation_abstract_html_url" content="https://openreview.net/forum?id=J8039zf6Ym">
+  <meta name="citation_pdf_url" content="https://openreview.net/pdf?id=J8039zf6Ym">
+  <meta name="citation_public_url" content="https://kyoyachuan.github.io/CATI/">
+  <meta name="citation_language" content="en">
+  <meta name="citation_keywords"
+    content="Referring Audio-Visual Segmentation; Ref-AVS; Audio Grounding; Counterfactual Audio-Text Intervention; CATI; MISA; C-Ref-AVSBench; TMLR">
+
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title"
+    content="Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention">
+  <meta name="DC.creator" content="Jun-Chuan Chiew">
+  <meta name="DC.creator" content="Ching-Chun Huang">
+  <meta name="DC.creator" content="Chien-Yi Wang">
+  <meta name="DC.creator" content="Yi-Hsuan Tsai">
+  <meta name="DC.creator" content="Wei-Chen Chiu">
+  <meta name="DC.date" content="2026">
+  <meta name="DC.publisher" content="Transactions on Machine Learning Research">
+  <meta name="DC.identifier" content="https://openreview.net/forum?id=J8039zf6Ym">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+
+  <!-- Structured Data (Schema.org JSON-LD for Search Engines & AI Agents) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://kyoyachuan.github.io/CATI/#webpage",
+        "url": "https://kyoyachuan.github.io/CATI/",
+        "name": "CATI & MISA: Improving Audio Grounding in Referring Audio-Visual Segmentation (TMLR 2026)",
+        "description": "Project page for CATI, MISA, and C-Ref-AVSBench, published in Transactions on Machine Learning Research (TMLR 2026).",
+        "inLanguage": "en",
+        "mainEntity": { "@id": "https://kyoyachuan.github.io/CATI/#paper" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://kyoyachuan.github.io/CATI/assets/figures/fig1_modality_scenarios.png",
+          "width": 1473,
+          "height": 778
+        }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://kyoyachuan.github.io/CATI/#paper",
+        "headline": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+        "name": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+        "alternateName": ["CATI", "MISA", "C-Ref-AVSBench"],
+        "url": "https://kyoyachuan.github.io/CATI/",
+        "sameAs": [
+          "https://openreview.net/forum?id=J8039zf6Ym",
+          "https://github.com/kyoyachuan/CATI"
+        ],
+        "datePublished": "2026",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "abstract": "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment an object described by natural-language expressions in audio-visual scenes. To mitigate visual-text shortcut learning and improve audio grounding, we propose CATI (Counterfactual Audio-Text Intervention), MISA (MERT-based Instructed Segmentation Assistant built on MERT-v1-330M and Sa2VA-1B with rejection supervision), and C-Ref-AVSBench (a leakage-filtered modality-split benchmark). MISA + CATI achieves 86.4 J&F on C-Ref-AVSBench Audio-Centric queries, 47.0% flip rate (51.0% non-overlapping) in counterfactual paired testing, and 58.0 J / 72.5 F zero-shot on AVSBench-MS3.",
+        "keywords": [
+          "Referring Audio-Visual Segmentation",
+          "Ref-AVS",
+          "Audio Grounding",
+          "Counterfactual Audio-Text Intervention",
+          "CATI",
+          "MISA",
+          "C-Ref-AVSBench",
+          "Multimodal Large Language Models",
+          "MERT",
+          "Sa2VA",
+          "SAM 2"
+        ],
+        "author": [
+          {
+            "@type": "Person",
+            "name": "Jun-Chuan Chiew",
+            "url": "https://kyoyachuan.github.io/",
+            "affiliation": {
+              "@type": "Organization",
+              "name": "Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan"
+            }
+          },
+          {
+            "@type": "Person",
+            "name": "Ching-Chun Huang",
+            "url": "https://acm.cs.nycu.edu.tw/",
+            "affiliation": {
+              "@type": "Organization",
+              "name": "Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan"
+            }
+          },
+          {
+            "@type": "Person",
+            "name": "Chien-Yi Wang",
+            "url": "https://chienyiwang.github.io/",
+            "affiliation": { "@type": "Organization", "name": "Amazon" }
+          },
+          {
+            "@type": "Person",
+            "name": "Yi-Hsuan Tsai",
+            "url": "https://sites.google.com/site/yihsuantsai/",
+            "affiliation": { "@type": "Organization", "name": "Atmanity Inc." }
+          },
+          {
+            "@type": "Person",
+            "name": "Wei-Chen Chiu",
+            "url": "https://walonchiu.github.io/",
+            "affiliation": {
+              "@type": "Organization",
+              "name": "Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan"
+            }
+          }
+        ],
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Transactions on Machine Learning Research",
+          "alternateName": "TMLR",
+          "issn": "2835-8856"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Transactions on Machine Learning Research"
+        },
+        "encoding": {
+          "@type": "MediaObject",
+          "encodingFormat": "application/pdf",
+          "contentUrl": "https://openreview.net/pdf?id=J8039zf6Ym"
+        },
+        "funding": [
+          {
+            "@type": "Grant",
+            "identifier": "NSTC-115-2634-F-A49-011-",
+            "funder": { "@type": "Organization", "name": "National Science and Technology Council (NSTC), Taiwan" }
+          },
+          {
+            "@type": "Grant",
+            "identifier": "NSTC-115-2634-F-A49-010-",
+            "funder": { "@type": "Organization", "name": "National Science and Technology Council (NSTC), Taiwan" }
+          },
+          {
+            "@type": "Grant",
+            "identifier": "NSTC-115-2628-E-A49-024-",
+            "funder": { "@type": "Organization", "name": "National Science and Technology Council (NSTC), Taiwan" }
+          }
+        ],
+        "image": [
+          "https://kyoyachuan.github.io/CATI/assets/figures/fig1_modality_scenarios.png",
+          "https://kyoyachuan.github.io/CATI/assets/figures/fig3_cati_pipeline.png",
+          "https://kyoyachuan.github.io/CATI/assets/figures/fig4_misa_architecture.png",
+          "https://kyoyachuan.github.io/CATI/assets/figures/fig6_qualitative_results.png"
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://kyoyachuan.github.io/CATI/#code",
+        "name": "CATI & MISA Official Codebase and Model Weights",
+        "description": "Official PyTorch implementation of CATI counterfactual audio-text intervention, MISA (MERT-v1-330M + Sa2VA-1B), C-Ref-AVSBench construction, evaluation scripts, and interactive Google Colab demo.",
+        "codeRepository": "https://github.com/kyoyachuan/CATI",
+        "url": "https://github.com/kyoyachuan/CATI",
+        "programmingLanguage": "Python",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "sameAs": [
+          "https://huggingface.co/kyoyachuan/MISA_CATI",
+          "https://colab.research.google.com/github/kyoyachuan/CATI/blob/main/demo/CATI_Demo.ipynb"
+        ],
+        "author": { "@id": "https://kyoyachuan.github.io/CATI/#paper" }
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://kyoyachuan.github.io/CATI/#dataset",
+        "name": "C-Ref-AVSBench and CATI Counterfactual Audio Dataset (CATI_audio)",
+        "description": "C-Ref-AVSBench removes ~60% source-video train/test YouTube-ID leakage from Ref-AVSBench (115 unique test videos, 918 expressions split into Audio-Centric, AV-Grounded, and Visual-Centric). CATI_audio provides 16,559 counterfactual training audio mixtures and 83 counterfactual paired test mixtures.",
+        "url": "https://huggingface.co/datasets/kyoyachuan/CATI_audio",
+        "sameAs": "https://github.com/kyoyachuan/CATI/tree/main/data",
+        "isAccessibleForFree": true,
+        "keywords": ["C-Ref-AVSBench", "CATI_audio", "Ref-AVS", "Referring Audio-Visual Segmentation", "Counterfactual Audio"],
+        "creator": [
+          { "@type": "Person", "name": "Jun-Chuan Chiew", "url": "https://kyoyachuan.github.io/" },
+          { "@type": "Person", "name": "Ching-Chun Huang", "url": "https://acm.cs.nycu.edu.tw/" },
+          { "@type": "Person", "name": "Chien-Yi Wang", "url": "https://chienyiwang.github.io/" },
+          { "@type": "Person", "name": "Yi-Hsuan Tsai", "url": "https://sites.google.com/site/yihsuantsai/" },
+          { "@type": "Person", "name": "Wei-Chen Chiu", "url": "https://walonchiu.github.io/" }
+        ]
+      },
+      {
+        "@type": "VideoObject",
+        "@id": "https://kyoyachuan.github.io/CATI/#video",
+        "name": "CATI & MISA: Improving Audio Grounding in Referring Audio-Visual Segmentation (TMLR 2026)",
+        "description": "Research video presentation for CATI, MISA, and C-Ref-AVSBench.",
+        "embedUrl": "https://www.youtube.com/embed/kFSzy3DD_Vs",
+        "contentUrl": "https://youtu.be/kFSzy3DD_Vs",
+        "thumbnailUrl": "https://kyoyachuan.github.io/CATI/assets/figures/fig1_modality_scenarios.png",
+        "uploadDate": "2026-12-14"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://kyoyachuan.github.io/CATI/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is CATI (Counterfactual Audio-Text Intervention)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CATI is a three-stage data-centric counterfactual augmentation pipeline (Source Decomposition via ht-demucs or MUSIC21 sampling, keyword-conditioned State Manipulation over volume, rhythm, temporal, and sounding/muted attributes, and Counterfactual Composition) that holds visual frames fixed while jointly modifying audio and referring expressions to break visual-text shortcuts in Referring Audio-Visual Segmentation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is MISA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MISA (MERT-based Instructed Segmentation Assistant) integrates the MERT-v1-330M audio encoder into Sa2VA-1B (InternVL2.5-1B + SAM 2) using two-stage audio-text alignment and LoRA instruction tuning with rejection supervision for null queries."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is C-Ref-AVSBench?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "C-Ref-AVSBench is a leakage-filtered evaluation benchmark that removes ~60% shared YouTube-ID train/test video overlap from Ref-AVSBench Seen, yielding 115 unique test videos and 918 expressions split into Audio-Centric (308), AV-Grounded (432), and Visual-Centric (178) subsets with 96% human agreement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the main quantitative results of MISA + CATI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MISA + CATI reaches 86.4 J&F on C-Ref-AVSBench Audio-Centric (+8.8 over Sa2VA-1B and +4.7 over MISA; 84.8 Overall J&F), 47.0% mask flip rate in counterfactual paired testing (51.0% on non-overlapping videos vs. at most 3.6% for prior Ref-AVS baselines), and 58.0 J / 72.5 F zero-shot on AVSBench-MS3."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I download the MISA + CATI checkpoint, dataset, or run an interactive demo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Model weights are hosted on Hugging Face (kyoyachuan/MISA_CATI), generated counterfactual audio is on Hugging Face Datasets (kyoyachuan/CATI_audio), source code is on GitHub (kyoyachuan/CATI), and a free T4 GPU demo notebook is available on Google Colab."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <link rel="stylesheet" href="assets/styles.css">
   <script defer src="assets/main.js"></script>
 </head>
@@ -199,7 +503,8 @@
           <button type="button" class="figure-btn"
             data-caption="Figure 1: Modality-specific scenarios for audio grounding across Audio-Centric (Volume, Rhythm, Temporal), AV-Grounded, and Visual-Centric expressions."
             aria-label="Zoom Figure 1: Modality-specific scenarios for audio grounding">
-            <img src="assets/figures/fig1_modality_scenarios.png"
+            <img src="assets/figures/fig1_modality_scenarios.png" width="1473" height="778" fetchpriority="high"
+              decoding="async"
               alt="Comparison of EEMC, Sa2VA-1B finetuned, MISA + CATI, and ground truth across Audio-Centric Volume, Rhythm, Temporal, AV-Grounded, and Visual-Centric queries">
           </button>
           <figcaption class="figure-caption">
@@ -291,7 +596,8 @@
           <button type="button" class="figure-btn"
             data-caption="Figure 2: Conventional label-preserving audio augmentation and CoT/LLM curation keep visual-target correlations intact, whereas CATI decorrelates them via joint audio-text counterfactuals."
             aria-label="Zoom Figure 2: Comparisons with conventional approaches">
-            <img src="assets/figures/fig2_approach_comparison.png"
+            <img src="assets/figures/fig2_approach_comparison.png" width="1477" height="821" loading="lazy"
+              decoding="async"
               alt="Diagram contrasting conventional audio augmentation and LLM CoT curation against CATI counterfactual audio-text intervention and testing outcomes">
           </button>
           <figcaption class="figure-caption">
@@ -320,20 +626,23 @@
         <!-- CATI Sub-section with Pipeline / Concrete Examples Tabs -->
         <div data-tabs="cati-views">
           <div class="tabs-bar" role="tablist" aria-label="CATI diagrams">
-            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="cati-fig3">
+            <button type="button" id="tab-btn-cati-fig3" class="tab-btn is-active" role="tab" aria-selected="true"
+              aria-controls="cati-fig3" data-tab-target="cati-fig3">
               CATI Three-Stage Pipeline (Fig. 3)
             </button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="cati-fig9">
+            <button type="button" id="tab-btn-cati-fig9" class="tab-btn" role="tab" aria-selected="false"
+              aria-controls="cati-fig9" data-tab-target="cati-fig9">
               Separation &amp; Sampling Walkthrough (Fig. 9)
             </button>
           </div>
 
-          <div id="cati-fig3" class="tab-panel is-active" role="tabpanel">
+          <div id="cati-fig3" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-btn-cati-fig3">
             <figure class="figure-card">
               <button type="button" class="figure-btn"
                 data-caption="Figure 3: Three stages of CATI: Source Decomposition (ht-demucs separation & MUSIC21 sampling), State Manipulation (volume, rhythm, temporal, sounding/muted), and Counterfactual Composition."
                 aria-label="Zoom Figure 3: CATI pipeline">
-                <img src="assets/figures/fig3_cati_pipeline.png"
+                <img src="assets/figures/fig3_cati_pipeline.png" width="1464" height="740" loading="lazy"
+                  decoding="async"
                   alt="CATI three-stage counterfactual audio-text intervention pipeline: Source Decomposition, State Manipulation, and Counterfactual Composition">
               </button>
               <figcaption class="figure-caption">
@@ -347,12 +656,13 @@
             </figure>
           </div>
 
-          <div id="cati-fig9" class="tab-panel" role="tabpanel" hidden>
+          <div id="cati-fig9" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-cati-fig9" hidden>
             <figure class="figure-card">
               <button type="button" class="figure-btn"
                 data-caption="Figure 9: Concrete examples of (a) Separation -> Volume Scaling -> Mix using ht-demucs and (b) Sampling -> Sounding -> Mix using MUSIC21."
                 aria-label="Zoom Figure 9: Qualitative CATI workflow examples">
-                <img src="assets/figures/fig9_cati_examples.png"
+                <img src="assets/figures/fig9_cati_examples.png" width="1330" height="745" loading="lazy"
+                  decoding="async"
                   alt="Two concrete CATI workflow examples showing vocal/non-vocal separation with volume scaling and MUSIC21 sampling with muting">
               </button>
               <figcaption class="figure-caption">
@@ -402,7 +712,8 @@
           <button type="button" class="figure-btn"
             data-caption="Figure 4: MISA two-stage training paradigm: (a) Audio-Text Alignment on AudioCaps & MusicQA, and (b) Audio-Conditioned Instruction Tuning with LoRA, SAM 2 decoder, and Rejection Supervision."
             aria-label="Zoom Figure 4: MISA model architecture and training">
-            <img src="assets/figures/fig4_misa_architecture.png"
+            <img src="assets/figures/fig4_misa_architecture.png" width="1476" height="762" loading="lazy"
+              decoding="async"
               alt="MISA architecture diagram showing stage 1 Audio-Text Alignment with MERT and stage 2 Audio-conditioned Instruction Tuning with LoRA, SAM 2, and text rejection branch">
           </button>
           <figcaption class="figure-caption">
@@ -486,7 +797,7 @@
           <button type="button" class="figure-btn"
             data-caption="Figure 10: Video leakage example (Pe1LuVFTczE) appearing in both Ref-AVSBench training and testing splits with near-identical scenes and semantically equivalent expressions."
             aria-label="Zoom Figure 10: Example of train-test video leakage">
-            <img src="assets/figures/fig10_data_leakage.png"
+            <img src="assets/figures/fig10_data_leakage.png" width="1165" height="446" loading="lazy" decoding="async"
               alt="Side-by-side comparison of training set and testing set frames from the same source video Pe1LuVFTczE showing near-identical guitar and pipa players">
           </button>
           <figcaption class="figure-caption">
@@ -514,23 +825,26 @@
 
         <div data-tabs="results-tables">
           <div class="tabs-bar" role="tablist" aria-label="Benchmark tables">
-            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true"
-              data-tab-target="tab-crefavs">
+            <button type="button" id="tab-btn-crefavs" class="tab-btn is-active" role="tab" aria-selected="true"
+              aria-controls="tab-crefavs" data-tab-target="tab-crefavs">
               C-Ref-AVSBench (Tables 2 &amp; 4)
             </button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="tab-refavs">
+            <button type="button" id="tab-btn-refavs" class="tab-btn" role="tab" aria-selected="false"
+              aria-controls="tab-refavs" data-tab-target="tab-refavs">
               Ref-AVSBench (Table 1)
             </button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="tab-ms3">
+            <button type="button" id="tab-btn-ms3" class="tab-btn" role="tab" aria-selected="false"
+              aria-controls="tab-ms3" data-tab-target="tab-ms3">
               Zero-Shot MS3 (Table 3)
             </button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="tab-datacentric">
+            <button type="button" id="tab-btn-datacentric" class="tab-btn" role="tab" aria-selected="false"
+              aria-controls="tab-datacentric" data-tab-target="tab-datacentric">
               Data-Centric &amp; Rephrased (Tables 9–10)
             </button>
           </div>
 
           <!-- Tab 1: C-Ref-AVSBench -->
-          <div id="tab-crefavs" class="tab-panel is-active" role="tabpanel">
+          <div id="tab-crefavs" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-btn-crefavs">
             <div class="table-wrap">
               <table class="results-table">
                 <thead>
@@ -714,7 +1028,7 @@
           </div>
 
           <!-- Tab 2: Ref-AVSBench -->
-          <div id="tab-refavs" class="tab-panel" role="tabpanel" hidden>
+          <div id="tab-refavs" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-refavs" hidden>
             <div class="table-wrap">
               <table class="results-table">
                 <thead>
@@ -985,7 +1299,7 @@
           </div>
 
           <!-- Tab 3: Cross-dataset MS3 -->
-          <div id="tab-ms3" class="tab-panel" role="tabpanel" hidden>
+          <div id="tab-ms3" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-ms3" hidden>
             <div class="table-wrap">
               <table class="results-table">
                 <thead>
@@ -1051,7 +1365,7 @@
           </div>
 
           <!-- Tab 4: Data-Centric & Rephrased -->
-          <div id="tab-datacentric" class="tab-panel" role="tabpanel" hidden>
+          <div id="tab-datacentric" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-datacentric" hidden>
             <div class="table-wrap">
               <table class="results-table">
                 <thead>
@@ -1281,7 +1595,8 @@
           <button type="button" class="figure-btn"
             data-caption="Figure 6: Qualitative comparisons on Audio-Centric duration (Ukulele & Woman) and rhythm (Handpan & Violin) queries across EEMC, MISA, and MISA + CATI."
             aria-label="Zoom Figure 6: Qualitative segmentation results">
-            <img src="assets/figures/fig6_qualitative_results.png"
+            <img src="assets/figures/fig6_qualitative_results.png" width="1476" height="650" loading="lazy"
+              decoding="async"
               alt="Qualitative segmentation grids comparing EEMC, MISA, and MISA + CATI on Ukulele and Woman duration queries and Handpan and Violin rhythm queries">
           </button>
           <figcaption class="figure-caption">

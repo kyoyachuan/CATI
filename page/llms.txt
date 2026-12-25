@@ -1,0 +1,54 @@
+# Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention (CATI & MISA)
+
+> Published in Transactions on Machine Learning Research (TMLR, 2026). This project introduces **CATI** (Counterfactual Audio-Text Intervention), **MISA** (MERT-based Instructed Segmentation Assistant), and **C-Ref-AVSBench** (a leakage-filtered modality-split evaluation benchmark) to eliminate spurious visual-text shortcuts and improve genuine audio grounding in Referring Audio-Visual Segmentation (Ref-AVS).
+
+## Metadata
+
+- **Title**: Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention
+- **Venue**: Transactions on Machine Learning Research (TMLR), 2026 (ISSN: 2835-8856)
+- **Authors**:
+  - [Jun-Chuan Chiew](https://kyoyachuan.github.io/) (Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan)
+  - [Ching-Chun Huang](https://acm.cs.nycu.edu.tw/) (Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan)
+  - [Chien-Yi Wang](https://chienyiwang.github.io/) (Amazon)
+  - [Yi-Hsuan Tsai](https://sites.google.com/site/yihsuantsai/) (Atmanity Inc.)
+  - [Wei-Chen Chiu](https://walonchiu.github.io/) (Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan)
+- **Funding**: National Science and Technology Council (NSTC), Taiwan, under Grant `NSTC-115-2634-F-A49-011-`, Grant `NSTC-115-2634-F-A49-010-`, Grant `NSTC-115-2628-E-A49-024-`.
+
+## Primary Resources
+
+- [Project Page](https://kyoyachuan.github.io/CATI/): Interactive academic project page with figures, tabbed benchmark results, and diagnostics
+- [Full Machine-Readable Reference](https://kyoyachuan.github.io/CATI/llms-full.txt): Complete plain-Markdown paper summary, benchmark tables, methodology, limitations, and citation
+- [Paper (OpenReview)](https://openreview.net/forum?id=J8039zf6Ym): Official TMLR 2026 publication page
+- [Paper PDF](https://openreview.net/pdf?id=J8039zf6Ym): Direct PDF on OpenReview
+- [Code Repository (GitHub)](https://github.com/kyoyachuan/CATI): Full codebase for CATI generation, MISA training, C-Ref-AVSBench construction, evaluation, and demo
+- [Interactive Demo (Google Colab)](https://colab.research.google.com/github/kyoyachuan/CATI/blob/main/demo/CATI_Demo.ipynb): Free T4 GPU notebook for 10-second MP4 audio-visual segmentation
+- [Pretrained & Fine-Tuned Model (Hugging Face)](https://huggingface.co/kyoyachuan/MISA_CATI): Stage 1 (`pretrain.pth`) and Stage 2 (`finetune.pth`) MISA + CATI weights
+- [Generated Audio Dataset (Hugging Face)](https://huggingface.co/datasets/kyoyachuan/CATI_audio): Counterfactual training augmentation audio and paired counterfactual test audio
+- [Video Presentation (YouTube)](https://youtu.be/kFSzy3DD_Vs): Research overview video
+- [BibTeX Citation](https://kyoyachuan.github.io/CATI/citation.bib): Machine-readable BibTeX entry
+
+## Key Contributions & Headline Results
+
+1. **CATI (Counterfactual Audio-Text Intervention)**: A three-stage data-centric counterfactual pipeline (Source Decomposition via `ht-demucs` or `MUSIC21` sampling, keyword-conditioned State Manipulation over volume/rhythm/temporal/sounding-muted attributes, and Counterfactual Composition) that holds visual frames fixed while jointly manipulating audio and referring expressions, generating 16,559 counterfactual samples (30,672 total with Ref-AVS) to raise conditional mutual information `I(M; S | V, E)`.
+2. **MISA (MERT-based Instructed Segmentation Assistant)**: Integrates `m-a-p/MERT-v1-330M` (24 kHz mono, 10 s window = 749 audio tokens) into `ByteDance/Sa2VA-1B` (`InternVL2.5-1B` + `SAM 2`) via two-stage training (Stage 1 Audio-Text Alignment on AudioCaps & MusicQA; Stage 2 Audio-Conditioned Instruction Tuning with LoRA and text-based Rejection Supervision for null queries).
+3. **C-Ref-AVSBench**: Removes ~60% source-video train/test YouTube-ID leakage from Ref-AVSBench Seen (reducing 273 videos / 2,288 expressions to 115 unique videos / 918 expressions) and splits queries into **Audio-Centric** (308), **AV-Grounded** (432), and **Visual-Centric** (178) subsets (96% human agreement on 100 blind-validated samples).
+4. **Headline Quantitative Gains**:
+   - **C-Ref-AVSBench Audio-Centric**: **86.4 J&F** (+8.8 over visual-text `Sa2VA-1B` at 77.6; +4.7 over `MISA` alone at 81.7; +7.2 +/- 3.9 paired 3-seed gain), **84.8 Overall J&F**.
+   - **Counterfactual Paired Testing (Table 11)**: **47.0%** mask flip rate across 83 pairs (**51.0%** on 49 non-overlapping pairs; **38.8%** on rephrased queries) vs. <= 3.6% for prior Ref-AVS baselines (`EEMC`, `OISA-1B`, `TGS-Agent`, `SimToken`).
+   - **Cross-Dataset Zero-Shot AVSBench-MS3**: **58.0 J / 72.5 F** (+17.3 J over `MISA` without MS3 supervision).
+   - **Ref-AVSBench**: **82.0 Seen / 84.7 Unseen / 83.4 Mix J&F** and **1.3 S** (lower is better) on Null queries.
+
+## Citation
+
+```bibtex
+@article{
+chiew2026improving,
+title={Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention},
+author={Jun-Chuan Chiew and Ching-Chun Huang and Chien-Yi Wang and Yi-Hsuan Tsai and Wei-Chen Chiu},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
+year={2026},
+url={https://openreview.net/forum?id=J8039zf6Ym},
+note={}
+}
+```
