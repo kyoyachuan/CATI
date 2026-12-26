@@ -41,14 +41,13 @@
 ## Citation
 
 ```bibtex
-@article{
-chiew2026improving,
-title={Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention},
-author={Jun-Chuan Chiew and Ching-Chun Huang and Chien-Yi Wang and Yi-Hsuan Tsai and Wei-Chen Chiu},
-journal={Transactions on Machine Learning Research},
-issn={2835-8856},
-year={2026},
-url={https://openreview.net/forum?id=J8039zf6Ym},
-note={}
+@article{chiew2026improving,
+  title   = {Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention},
+  author  = {Jun-Chuan Chiew and Ching-Chun Huang and Chien-Yi Wang and Yi-Hsuan Tsai and Wei-Chen Chiu},
+  journal = {Transactions on Machine Learning Research},
+  issn    = {2835-8856},
+  year    = {2026},
+  url     = {https://openreview.net/forum?id=J8039zf6Ym},
+  note    = {}
 }
 ```
